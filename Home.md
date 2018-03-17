@@ -10,6 +10,9 @@ It is designed to be used as a Service where a Customer has to register first an
 
 Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMs is designed to easily be integrated with any other encoding platform.
 
+CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity on the platform.
+Even a GUI/APP can be built based on the APIs.
+
 Here follows the features already implemented:
 1. the platform is able to manage **multiple Customers**. Every Customer will manage his own repository and be able to work only with his contents.
 2. **Ingestion**. A content can be ingested using two options: pull or push.
