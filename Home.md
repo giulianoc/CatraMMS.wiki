@@ -13,11 +13,9 @@ Media content could be a video, an audio, an image, a playlist.
 It is designed to be used as a Service where a Customer is able to register itself before using all the features of the platform.
 
 Here follows the features already implemented:
-1. the platform is able to manage multiple Customers. Every Customer has his own repository and it is able to work only with his contents.
-
-Ingestion
-1. A content can be ingested using two options: pull or push.
-2. Pull: the platform will download the content through a URL (http/https/ftp/ftps) provided by the Customer. This option supports the Resume in case of a fault during the download of the content.
-3. Push: the content is uploaded by the Customer through HTTP. Push supports two options: single request and multiple chunks.
-4. Push -> single request: use this option if the file is small enough to upload again in its entirety if the connection fails. This approach is usually best, since it requires fewer requests and thus has better performance.
-5. Push -> multiple chunks: use this option for larger files or less reliable network connections. Use this approach even in case you need to reduce the amount of data transferred in any single request. You might need to do this when there is a fixed time limit for individual requests.
+1. the platform is able to manage **multiple Customers**. Every Customer has his own repository and it is able to work only with his contents.
+2. **Ingestion**. A content can be ingested using two options: pull or push.
+3. **Pull**: the platform will download the content through a URL (http/https/ftp/ftps) provided by the Customer. This option supports the Resume in case of a fault during the download of the content.
+4. Push: the content is uploaded by the Customer through HTTP. Push supports two options: single request and multiple chunks.
+5. **Push -> single request**: use this option if the file is small enough to upload again in its entirety if the connection fails. This approach is usually best, since it requires fewer requests and thus has better performance.
+6. **Push -> multiple chunks**: use this option for larger files or less reliable network connections. Use this approach even in case you need to reduce the amount of data transferred in any single request. You might need to do this when there is a fixed time limit for individual requests.
