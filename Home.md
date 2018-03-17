@@ -3,14 +3,16 @@ Welcome to the CatraMMS wiki!
 ## Project overview
 
 CatraMMS, Media Management System, is a platform where it is possible:
-* to ingest media content
-* to process media content
-* to encode media content
-* to deliver media content
+* ingest media content
+* process media content
+* encode media content
+* deliver media content
 
-Media content could be a video, an audio, an image, a playlist.
+Media content might be a video, an audio, an image, a playlist.
 
-It is designed to be used as a Service where a Customer is able to register itself before using all the features of the platform.
+It is designed to be used as a Service where a Customer has to register first and then will be able to use all the features of the platform.
+
+Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMs is designed to easily be integrated with any other encoding platform.
 
 Here follows the features already implemented:
 1. the platform is able to manage **multiple Customers**. Every Customer has his own repository and it is able to work only with his contents.
