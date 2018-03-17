@@ -1,6 +1,6 @@
 Welcome to the CatraMMS wiki!
 
-## Project overview
+## Project overview: Media Management System
 
 CatraMMS, Media Management System, is a platform from which it is possible to ingest, process, encode and deliver media content.
 
