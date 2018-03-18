@@ -1,61 +1,61 @@
-`{`
-        `// mandatory`
-        `"Type": "ContentIngestion",`
+{
+        // mandatory
+        "Type": "ContentIngestion",
 
-        `// mandatory`
-        `"Version": "1.0",`
+        // mandatory
+        "Version": "1.0",
 
-        `"ContentIngestion": {`
-                `// mandatory`
-                `"Title": "RiscaldamentoDiMaradona.mpg",`
+        "ContentIngestion": {
+                // mandatory
+                "Title": "RiscaldamentoDiMaradona.mpg",
 
-                `// optional`
-                `"SubTitle": "aaaa",`
+                // optional
+                "SubTitle": "aaaa",
 
-                `// optional`
-                `"Ingester": "aaaa",`
+                // optional
+                "Ingester": "aaaa",
 
-                `// optional`
-                `"Keywords": "aaa",`
+                // optional
+                "Keywords": "aaa",
 
-                `// optional`
-                `"Description": "aaa",`
+                // optional
+                "Description": "aaa",
 
-                `// mandatory in case of a pull (http/https/ftp/ftps/move/copy)`
-                `"SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/02/15/2523221.mp4",`
+                // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
+                "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/02/15/2523221.mp4",
 
-                `// mandatory`
-                `"SourceFileName": "2523221.mp4",`
+                // mandatory
+                "SourceFileName": "2523221.mp4",
 
-                `// mandatory: "video" or "audio" or "image"`
-                `"ContentType": "video",`
+                // mandatory: "video" or "audio" or "image"
+                "ContentType": "video",
 
-                `// optional`
-                `"LogicalType": "Advertising",`
+                // optional
+                "LogicalType": "Advertising",
 
-                `// optional`
-                `"MD5FileCheckSum": null,`
+                // optional
+                "MD5FileCheckSum": null,
 
-                `// optional`
-                `"FileSizeInBytes": null,`
+                // optional
+                "FileSizeInBytes": null,
 
-                `// mandatory: "systemDefault" or "customerDefault" or <custom name>`
-                `"EncodingProfilesSet": "customerDefault",`
+                // mandatory: "systemDefault" or "customerDefault" or <custom name>
+                "EncodingProfilesSet": "customerDefault",
 
-                `// optional: "low", "default", "high"`
-                `"EncodingPriority": "low",`
+                // optional: "low", "default", "high"
+                "EncodingPriority": "low",
 
-                `// optional`
-                `"ContentProviderName": "default",`
+                // optional
+                "ContentProviderName": "default",
 
-                `"Territories": {`
-                        `"default": {`
-                        `"startPublishing": "NOW",`
-                        `"endPublishing": "FOREVER"`
-                        `}`
-                `}`
-       `}`
-`}`
+                "Territories": {
+                        "default": {
+                        "startPublishing": "NOW",
+                        "endPublishing": "FOREVER"
+                        }
+                }
+       }
+}
 
 * **Bold** is used to specify the field is mandatory
 * **ContentType** is “video”, “audio” or “image”
