@@ -1,5 +1,11 @@
 Welcome to the CatraMMS wiki!
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](giulianoc@catrasoftware.it)
+
+aaa
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](giulianoc@catrasoftware.it)
+
 ## Media Management System
 
 CatraMMS, Media Management System, is a platform from which it is possible to ingest, process, encode and deliver media contents.
