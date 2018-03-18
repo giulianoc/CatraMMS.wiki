@@ -30,20 +30,6 @@
                 // mandatory: "video" or "audio" or "image"
                 "ContentType": "video",
 
-                // optional, if present only in case of video
-                "Screenshots": [
-                        {
-                                // mandatory
-                                "TimePositionInSeconds": 123.34,
-                                // mandatory
-                                "EncodingProfilesSet": "customerDefault",
-                                // mandatory
-                                "SourceImageWidth": 176,
-                                // mandatory
-                                "SourceImageHeight": 144
-                        }
-                ],
-
                 // optional
                 "LogicalType": "Advertising",
 
@@ -67,32 +53,8 @@
                         "startPublishing": "NOW",
                         "endPublishing": "FOREVER"
                         }
-                },
-
-                // optional: "FTP"
-                "Delivery": "FTP",
-
-                // mandatory only if "Delivery" is "FTP"
-                "FTP": {
-                        // mandatory only if "Delivery" is "FTP": hostname or IP address
-                        "Hostname": "aaa",
-                        // optional
-                        "Port": null,
-                        // mandatory only if "Delivery" is "FTP"
-                        "User": "aaa",
-                        // mandatory only if "Delivery" is "FTP"
-                        "Password": "bbb"
-                },
-
-                // optional: "EMail
-                "Notification": "EMail",
-
-                // mandatory only if "Notification" is "EMail"
-                "EMail": {
-                        // mandatory only if "Notification" is "EMail"
-                        "Address": "giulianoc@catrasoftware.it"
                 }
-        }
+       }
 }
 
 * Bold is used to specify the field is mandatory
