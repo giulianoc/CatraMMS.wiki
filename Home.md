@@ -2,7 +2,7 @@ Welcome to the CatraMMS wiki!
 
 ## Media Management System
 
-CatraMMS, Media Management System, is a platform from which it is possible to ingest, process, encode and deliver media contents.
+CatraMMS, Media Management System, is a platform by which it is possible to ingest, process, encode and deliver media contents.
 
 Media content might be a video, an audio, an image, a playlist.
 
