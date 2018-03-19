@@ -6,6 +6,9 @@
         "Version": "1.0",
 
         "ContentIngestion": {
+                // optional. It is a unique name that a Customer can specify for the Content.
+                "UniqueName": "",
+
                 // mandatory
                 "Title": "RiscaldamentoDiMaradona.mpg",
 
