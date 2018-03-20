@@ -42,7 +42,8 @@
                 // optional
                 "FileSizeInBytes": null,
 
-                // mandatory: "systemDefault" or "customerDefault" or <custom name>
+                // optional: "systemDefault" or "customerDefault" or <custom name>
+                // if not present, "customerDefault" is used
                 "EncodingProfilesSet": "customerDefault",
 
                 // optional: "low", "default", "high"
