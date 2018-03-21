@@ -3,9 +3,6 @@
         // mandatory
         "Type": "Screenshot",
 
-        // mandatory
-        "Version": "1.0",
-
         "Screenshot": {
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "UniqueName": "",
