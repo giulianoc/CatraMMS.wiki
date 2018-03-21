@@ -1,3 +1,4 @@
+
 {
         // mandatory
         "Type": "ContentIngestion",
