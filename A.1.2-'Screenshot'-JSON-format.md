@@ -1,7 +1,7 @@
-
-`{`
-        `// mandatory`
-        `"Type": "Screenshot",`
+```json
+{
+        // mandatory
+        "Type": "Screenshot",
 
         // mandatory
         "Version": "1.0",
@@ -48,6 +48,7 @@
                 }
        }
 }
+```
 
 * **Bold** is used to specify the field is mandatory
 * **EncodingProfilesSet** is:
