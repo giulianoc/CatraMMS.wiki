@@ -7,26 +7,8 @@
         "Version": "1.0",
 
         "ContentIngestion": {
-                // optional. It is a unique name that a Customer can specify for the Content.
-                "UniqueName": "",
-
-                // mandatory
-                "Title": "RiscaldamentoDiMaradona.mpg",
-
-                // optional
-                "SubTitle": "aaaa",
-
-                // optional
-                "Ingester": "aaaa",
-
-                // optional
-                "Keywords": "aaa",
-
-                // optional
-                "Description": "aaa",
-
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
-                "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/02/15/2523221.mp4",
+                "SourceURL": "http://myhost/example.mp4",
 
                 // mandatory
                 "SourceFileName": "2523221.mp4",
@@ -34,8 +16,17 @@
                 // mandatory: "video" or "audio" or "image"
                 "ContentType": "video",
 
+                // optional. It is a unique name that a Customer can specify for the Content.
+                "UniqueName": "",
+
                 // optional
-                "LogicalType": "Advertising",
+                "Title": "Maradona.mpg",
+
+                // optional
+                "Ingester": "aaaa",
+
+                // optional
+                "Keywords": "aaa",
 
                 // optional
                 "MD5FileCheckSum": null,
