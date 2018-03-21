@@ -1,7 +1,7 @@
 
 `{`
-        // mandatory
-        "Type": "Screenshot",
+        `// mandatory`
+        `"Type": "Screenshot",`
 
         // mandatory
         "Version": "1.0",
