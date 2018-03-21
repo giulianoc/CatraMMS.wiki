@@ -17,7 +17,7 @@
                 "ContentType": "video",
 
                 // optional: it could contain any kind of user data (json format).
-                // The platform saves them and returns to the user every time.
+                // The platform saves them and returns to the Customer every time.
                 // The UserData are involved in searches as well
                 "userData": { },
 
