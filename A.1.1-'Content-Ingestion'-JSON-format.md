@@ -3,9 +3,6 @@
         // mandatory
         "Type": "ContentIngestion",
 
-        // mandatory
-        "Version": "1.0",
-
         "ContentIngestion": {
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
                 "SourceURL": "http://myhost/example.mp4",
