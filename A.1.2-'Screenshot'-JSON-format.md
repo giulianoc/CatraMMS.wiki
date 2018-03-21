@@ -1,5 +1,5 @@
 
-{
+`{`
         // mandatory
         "Type": "Screenshot",
 
