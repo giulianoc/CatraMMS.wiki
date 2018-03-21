@@ -7,31 +7,20 @@
         "Version": "1.0",
 
         "Screenshot": {
-                // One between "UniqueName" and "MediaItemKey" fields has to exist.
-                // It is the key used to identify the video by which retrieve the image (screenshot)
+                // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "UniqueName": "",
-                "MediaItemKey": 1234,
 
                 // mandatory
-                "Title": "RiscaldamentoDiMaradona.mpg",
+                "SourceFileName": "2523221.jpg",
 
                 // optional
-                "SubTitle": "aaaa",
+                "Title": "RiscaldamentoDiMaradona.mpg",
 
                 // optional
                 "Ingester": "aaaa",
 
                 // optional
                 "Keywords": "aaa",
-
-                // optional
-                "Description": "aaa",
-
-                // mandatory
-                "SourceFileName": "2523221.jpg",
-
-                // optional
-                "LogicalType": "Advertising",
 
                 // optional: "systemDefault" or "customerDefault" or <custom name>
                 // if not present, "customerDefault" is used
