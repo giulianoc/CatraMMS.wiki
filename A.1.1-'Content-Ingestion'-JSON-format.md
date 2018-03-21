@@ -1,4 +1,4 @@
-
+```javascript
 {
         // mandatory
         "Type": "ContentIngestion",
@@ -57,7 +57,7 @@
                 }
        }
 }
-
+```
 * **Bold** is used to specify the field is mandatory
 * **ContentType** is “video”, “audio” or “image”
 * **EncodingProfilesSet** is:
