@@ -10,8 +10,9 @@
                 // mandatory
                 "SourceFileName": "2523221.jpg",
 
-                // optional: it could contain any kind of user data (json format).
-                // The platform saves them and returns to the Customer every time.
+                // optional: it might contain any kind of user data (json format).
+                // The platform stores them and returns this data to the Customer 
+                // every time is requested.
                 // The UserData are involved in searches as well
                 "userData": { },
 
