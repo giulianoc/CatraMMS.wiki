@@ -16,6 +16,11 @@
                 // mandatory: "video" or "audio" or "image"
                 "ContentType": "video",
 
+                // optional: it could contain any kind of user data.
+                // The platform saves them and returns to the user every time.
+                // The UserData are involved in searches as well
+                "userData": { },
+
                 // optional. It is a unique name that a Customer can specify for the Content.
                 "UniqueName": "",
 
