@@ -1,4 +1,4 @@
-```json
+```javascript
 {
         // mandatory
         "Type": "Screenshot",
