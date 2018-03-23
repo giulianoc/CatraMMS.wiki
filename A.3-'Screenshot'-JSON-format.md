@@ -8,6 +8,9 @@
                 "UniqueName": "",
 
                 // mandatory
+                "TimePositionInSeconds": 3,
+
+                // mandatory
                 "SourceFileName": "2523221.jpg",
 
                 // optional: it might contain any kind of user data (json format).
