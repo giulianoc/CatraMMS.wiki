@@ -63,7 +63,7 @@
 * **EncodingProfilesSet**
    * systemDefault
    * customerDefault
-   * \<custom EncodingProfilesSet name\>: a customer could associate a set of encoding profiles to a name defined by him
+   * \<custom EncodingProfilesSet name\>: name associated by the customer to a set of encoding profiles
 * **EncodingPriority** (in case the selected Encoding Priority overcomes the * MaxEncodingPriority of the Customer, this one will be used)
    * low
    * medium
