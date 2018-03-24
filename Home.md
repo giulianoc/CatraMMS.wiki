@@ -8,7 +8,7 @@ Media content might be a video, an audio, an image, a playlist.
 
 It is designed to be used as a Service where a Customer has to register first and then will be able to use all the features of the platform.
 
-Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMs is designed to easily be integrated with any other encoding platform.
+Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMS is designed to easily be integrated with any other encoding platform.
 
 CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity on the platform.
 Even a GUI/APP can be built based on the APIs.
