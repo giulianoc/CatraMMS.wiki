@@ -56,7 +56,6 @@
        }
 }
 ```
-* **Bold** is used to specify the field is mandatory
 * **ContentType** is “video”, “audio” or “image”
 * **EncodingProfilesSet** is:
 “systemDefault": the system default encoding profiles will be used
