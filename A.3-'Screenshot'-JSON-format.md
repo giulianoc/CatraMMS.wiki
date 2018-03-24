@@ -5,7 +5,7 @@
 
         "Screenshot": {
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
-                "UniqueName": "",
+                "ReferenceUniqueName": "",
 
                 // mandatory
                 "TimePositionInSeconds": 3,
