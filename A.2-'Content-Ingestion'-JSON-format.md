@@ -61,7 +61,10 @@
    * audio
    * image
 * **EncodingProfilesSet**
-“systemDefault": the system default encoding profiles will be used
-"customerDefault": the customer default encoding profiles will be used
-“<custom name>”: the encoding profiles identified by <custom name> will be used. A customer could associate a set of encoding profiles to a name defined by him (what here is specified by <custom name>).
-* **EncodingPriority** could be “low”, “medium” and “high”. In case the Encoding Priority defined here overcomes the * MaxEncodingPriority of the Customer, this one will be used.
+   * systemDefault
+   * customerDefault
+   * <custom EncodingProfilesSet name>: a customer could associate a set of encoding profiles to a name defined by him
+* **EncodingPriority** (in case the selected Encoding Priority overcomes the * MaxEncodingPriority of the Customer, this one will be used)
+   * low
+   * medium
+   * high
