@@ -15,7 +15,7 @@ Even a GUI/APP can be built based on the APIs.
 
 Here follows the **features** already implemented:
 1. the platform is able to manage **multiple Customers**. Every Customer will manage his own repository and be able to work only with his contents.
-2. **Ingestion** od a content. Two options are available: pull or push.
+2. **Ingestion of a content**. Two options are available: pull or push.
    1. **Pull**: the platform will download the content through a URL provided by the Customer. The protocols supported are: http, https, ftp and ftps. The pull option supports the _Resume_ in case of a fault during the download of the content.
    2. **Push**: the content is uploaded by the Customer through HTTP. Push supports two options: single request and multiple chunks.
       1. **Push -> single request**: the Customer should use this option if the file is small enough to upload again in its entirety if the connection fails. This approach is usually best, since it requires fewer requests and thus has better performance.
