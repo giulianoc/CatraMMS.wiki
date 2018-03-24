@@ -1,7 +1,7 @@
 ```javascript
 {
         // mandatory
-        "Type": "ContentIngestion",
+        "**Type**": "ContentIngestion",
 
         "ContentIngestion": {
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
