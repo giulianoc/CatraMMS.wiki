@@ -1,9 +1,9 @@
 ```javascript
 {
         // mandatory
-        "Type": "Screenshot",
+        "Type": "Screenshots",
 
-        "Screenshot": {
+        "Screenshots": {
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "ReferenceUniqueName": "video id",
 
@@ -21,6 +21,11 @@
 
                 // mandatory
                 "SourceFileName": "2523221.jpg",
+
+                // optional
+                // if false (default), several files (images) are generated
+                // if true one unique m-jpeg video is generated
+                "M-JPEG": false,
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
