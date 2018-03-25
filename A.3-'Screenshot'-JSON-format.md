@@ -11,7 +11,7 @@
                 "Type": "SingleFrame",
 
                 // mandatory in case Type is 'SingleFrame'
-                "TimePositionInSeconds": 3,
+                "TimePositionInSeconds": 3.5,
 
                 // mandatory in case Type is 'PeriodicFrame'
                 "PeriodInSeconds": 5,
