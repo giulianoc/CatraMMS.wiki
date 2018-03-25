@@ -7,7 +7,10 @@
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "ReferenceUniqueName": "video id",
 
-                // mandatory 
+                // mandatory
+                "SourceFileName": "2523221.jpg",
+
+                // optional. default is 0 
                 "StartTimeInSeconds": 3.5,
 
                 // optional
@@ -19,9 +22,6 @@
                 // optional
                 // If not present, it will be generated screenshots up to the end of the video
                 "FramesNumber": 5,
-
-                // mandatory
-                "SourceFileName": "2523221.jpg",
 
                 // optional
                 // if false (default), several files (images) are generated
