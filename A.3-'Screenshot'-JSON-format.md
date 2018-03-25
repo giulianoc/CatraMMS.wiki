@@ -5,10 +5,16 @@
 
         "Screenshot": {
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
-                "ReferenceUniqueName": "",
+                "ReferenceUniqueName": "video id",
 
                 // mandatory
+                "Type": "SingleFrame",
+
+                // mandatory in case Type is 'SingleFrame'
                 "TimePositionInSeconds": 3,
+
+                // mandatory in case Type is 'PeriodicFrame'
+                "PeriodInSeconds": 5,
 
                 // mandatory
                 "SourceFileName": "2523221.jpg",
@@ -45,6 +51,10 @@
 }
 ```
 
+* **Screenshot->Type**
+   * SingleFrame
+   * PeriodicFrame
+   * All-I-Frames
 * **EncodingProfilesSet**
    * systemDefault
    * customerDefault
