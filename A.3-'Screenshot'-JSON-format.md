@@ -7,13 +7,16 @@
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "ReferenceUniqueName": "video id",
 
-                // mandatory
-                "Type": "SingleFrame",
+                // mandatory 
+                "StartTimeInSeconds": 3.5,
 
-                // mandatory in case Type is 'SingleFrame'
-                "TimePositionInSeconds": 3.5,
+                // mandatory 
+                "FramesNumber": 5,
 
-                // mandatory in case Type is 'PeriodicFrame'
+                // optional
+                "VideoFilter": "PeriodicFrame",
+
+                // mandatory in case VideoFilter is present and it is 'PeriodicFrame' (i.e.: one image every 5 seconds)
                 "PeriodInSeconds": 5,
 
                 // mandatory
@@ -51,8 +54,7 @@
 }
 ```
 
-* **Screenshot->Type**
-   * SingleFrame
+* **VideoFilter**
    * PeriodicFrame
    * All-I-Frames
 * **EncodingProfilesSet**
