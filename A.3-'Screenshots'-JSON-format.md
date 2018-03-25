@@ -27,6 +27,14 @@
                 // if true one unique m-jpeg video is generated
                 "M-JPEG": false,
 
+                // optional
+                // default is the width of the video
+                "width": 320,
+
+                // optional
+                // default is the height of the video
+                "height": 640,
+
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.
