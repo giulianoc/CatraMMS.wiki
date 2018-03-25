@@ -10,14 +10,15 @@
                 // mandatory 
                 "StartTimeInSeconds": 3.5,
 
-                // mandatory 
-                "FramesNumber": 5,
-
                 // optional
                 "VideoFilter": "PeriodicFrame",
 
                 // mandatory in case VideoFilter is present and it is 'PeriodicFrame' (i.e.: one image every 5 seconds)
                 "PeriodInSeconds": 5,
+
+                // optional
+                // If not present, it will be generated screenshots up to the end of the video
+                "FramesNumber": 5,
 
                 // mandatory
                 "SourceFileName": "2523221.jpg",
