@@ -22,7 +22,7 @@
                 // optional
                 // If not present, it will be generated screenshots up to the end of the video
                 "FramesNumber": 5,
-
+width
                 // optional
                 // if false (default), several files (images) are generated
                 // if true one unique m-jpeg video is generated
@@ -30,17 +30,17 @@
 
                 // optional
                 // default is the width of the video
-                "width": 320,
+                "Width": 320,
 
                 // optional
                 // default is the height of the video
-                "height": 640,
+                "Height": 640,
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.
                 // The UserData are involved in searches as well
-                "userData": { },
+                "UserData": { },
 
                 // optional
                 "Title": "RiscaldamentoDiMaradona.mpg",
@@ -59,9 +59,9 @@
                 "ContentProviderName": "default",
 
                 "Territories": {
-                        "default": {
-                        "startPublishing": "NOW",
-                        "endPublishing": "FOREVER"
+                        "Default": {
+                                "StartPublishing": "NOW",
+                                "EndPublishing": "FOREVER"
                         }
                 }
        }
