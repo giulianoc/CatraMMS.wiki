@@ -13,6 +13,8 @@ Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMS is de
 CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity on the platform.
 Even a GUI/APP can be built based on the APIs.
 
+A [language](https://github.com/giulianoc/CatraMMS/wiki/A.2-Language-used-by-the-ingestion-(workflow-implementation)) is defined to detail a workflow of tasks that CatraMMS has to be execute.
+
 Here follows the **features** already implemented (click on the [User API](https://github.com/giulianoc/CatraMMS/wiki/1.2-User-API) link for more details):
 1. the platform is able to manage **multiple Customers**. Every Customer will manage his own repository and be able to work only with his contents.
 2. **Ingestion of a content**. Two options are available: pull or push.
