@@ -1,10 +1,11 @@
 ```javascript
 WORKFLOW:
     {                                                                                                                                                                                                                          
-        "Label": "1",                                                                                             
+        "Label": "name of the Process/ingestion",                                                                                             
         "Type": "Process",                                                                                         
-                                                                                                              
-	Vars: {
+                 
+        // any variable defined here can be used ($[VarName1]) in any task                                                                                             
+	Vars: {  
 		VarName1: "valore 1",
 		VarName2: "valore 2",
 		...
@@ -15,7 +16,7 @@ WORKFLOW:
 
 TASK:
     "Task": {                                                                                                 
-        "Label": "nome univoco del task all'interno del processo",                                            
+        "Label": "name of the task",                                            
         "Type": "One of the types defined by CatraMMS",                                                                       
         "DetailsParameters": {
             .....                                                                             
