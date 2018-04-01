@@ -4,7 +4,7 @@ __WORKFLOW__:
         "Label": "name of the Process/ingestion",                                                                                             
         "Type": "Process",                                                                                         
                  
-        // any variable defined here can be used ($[VarName1]) in any task                                                                                             
+        // any variable defined here can be used (${VarName1}) in any task                                                                                             
 	Vars: {  
 		VarName1: "valore 1",
 		VarName2: "valore 2",
