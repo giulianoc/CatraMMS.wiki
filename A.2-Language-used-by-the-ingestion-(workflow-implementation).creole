@@ -1,0 +1,49 @@
+```javascript
+__WORKFLOW__:
+    {                                                                                                                                                                                                                          
+        "Label": "name of the Process/ingestion",                                                                                             
+        "Type": "Process",                                                                                         
+                 
+        // any variable defined here can be used ($[VarName1]) in any task                                                                                             
+	Vars: {  
+		VarName1: "valore 1",
+		VarName2: "valore 2",
+		...
+	},
+
+        "Task": __TASK__
+    }
+
+__TASK__:
+    {                                                                                                 
+        "Label": "name of the task",                                            
+        "Type": "One of the types defined by CatraMMS",                                                                       
+        "DetailsParameters": {
+            .....                                                                             
+        },                                                                                                    
+        "OnSuccess": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },                                                                                                   
+        "OnError": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },                                                                                                   
+        "OnComplete": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        }                                                                                                   
+    }                                                                                                         
+
+__GROUPOFTASKS__:
+    [
+        __TASK__,
+        __TASK__
+        ...
+    ]                                                                                                         
+    "OnSuccess": {
+        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+    },                                                                                                   
+    "OnError": {
+        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+    },                                                                                                   
+    "OnComplete": {
+        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+    }                                                                                                   
