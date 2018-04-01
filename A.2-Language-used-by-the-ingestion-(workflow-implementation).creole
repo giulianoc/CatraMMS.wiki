@@ -5,7 +5,7 @@ __WORKFLOW__:
         "Type": "Process",                                                                                         
                  
         // any variable defined here can be used (${VarName1}) in any task                                                                                             
-	"Vars": {  
+	"Variables": {  
 		"VarName1": "value 1",
 		"VarName2": "value 2",
 		...
