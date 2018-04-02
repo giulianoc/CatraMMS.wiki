@@ -1,5 +1,8 @@
 ```javascript
-{
+"Task": {
+        // optional
+        Label="...",
+
         // mandatory
         "Type": "Screenshots",
 
