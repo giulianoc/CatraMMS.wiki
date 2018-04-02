@@ -15,7 +15,7 @@
                 // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
                 // In such a case, the System will automatically add the Reference... item using the key
                 // of the video by which this frame depend on.
-                "ReferenceMediaItemKey": "video media item key",
+                "ReferenceMediaItemKey": 123,
                 "ReferenceUniqueName": "video unique name",
 
                 // optional. default is 0 
