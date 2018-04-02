@@ -3,7 +3,7 @@
         // mandatory
         "Type": "Screenshots",
 
-        "Screenshots": {
+        "Parameters": {
                 // mandatory. It is the key used to identify the video by which retrieve the image (screenshot)
                 "ReferenceUniqueName": "video id",
 
