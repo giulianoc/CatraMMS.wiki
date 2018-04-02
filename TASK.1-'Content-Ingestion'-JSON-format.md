@@ -1,9 +1,12 @@
 ```javascript
-{
+"Task": {
+        // optional
+        Label="...",
+
         // mandatory
         "Type": "ContentIngestion",
 
-        "ContentIngestion": {
+        "Parameters": {
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
                 "SourceURL": "http://myhost/example.mp4",
 
