@@ -4,7 +4,7 @@
         Label="...",
 
         // mandatory
-        "Type": "Frame",
+        "Type": "PeriodicalFrames",
 
         "Parameters": {
                 // mandatory
