@@ -17,4 +17,4 @@ A [simple language](https://github.com/giulianoc/CatraMMS/wiki/A.2-Language-used
 
 The platform is able to manage **multiple Customers**. Every Customer will manage his own repository and be able to work only with his contents.
 
-All the **features** can be defined into the [User API](https://github.com/giulianoc/CatraMMS/wiki/1.2-User-API) link for more details) page.
+All the **features** can be found into the [User API](https://github.com/giulianoc/CatraMMS/wiki/1.2-User-API) link for more details) page.
