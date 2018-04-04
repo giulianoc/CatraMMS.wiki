@@ -1,0 +1,61 @@
+```javascript
+"Task": {
+        // optional
+        Label="...",
+
+        // mandatory
+        "Type": "Motion-JPEG-by-I-Frames",
+
+        "Parameters": {
+                // mandatory
+                "SourceFileName": "2523221.jpg",
+
+                // mandatory. Just one Reference... item is needed to identify the video by which
+                // retrieve the Frame (screenshot).
+                // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
+                // In such a case, the System will automatically add the Reference... item using the key
+                // of the video by which this frame depend on.
+                "ReferenceMediaItemKey": 123,
+                "ReferenceUniqueName": "video unique name",
+
+                // optional. default is 0 
+                "StartTimeInSeconds": 3.5,
+
+                // optional. if not present, frames will be generated up to the end of the video 
+                "MaxFramesNumber": 4,
+
+                // optional
+                // default is the width of the video
+                "Width": 320,
+
+                // optional
+                // default is the height of the video
+                "Height": 640,
+
+                // optional: it might contain any kind of user data (json format).
+                // The platform stores them and returns this data to the Customer 
+                // every time is requested.
+                // The UserData are involved in searches as well
+                "UserData": { },
+
+                // optional
+                "Title": "My title",
+
+                // optional
+                "Ingester": "my ingester",
+
+                // optional
+                "Keywords": "my keywords",
+
+                // optional
+                "ContentProviderName": "default",
+
+                "Territories": {
+                        "Default": {
+                                "StartPublishing": "NOW",
+                                "EndPublishing": "FOREVER"
+                        }
+                }
+       }
+}
+```
