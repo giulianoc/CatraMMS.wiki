@@ -4,7 +4,7 @@
         Label="...",
 
         // mandatory
-        "Type": "ContentIngestion",
+        "Type": "Content-Ingestion",
 
         "Parameters": {
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
