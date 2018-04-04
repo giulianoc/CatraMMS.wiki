@@ -11,7 +11,7 @@ __WORKFLOW__:
 		...
 	},
 
-        "Task": __TASK__
+        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
     }
 
 __TASK__:
