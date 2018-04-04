@@ -22,7 +22,7 @@
                 "PeriodInSeconds": 2,
 
                 // optional. default is 0 
-                "StartTimeInSeconds": 3.5,
+                "StartTimeInSeconds": 1.5,
 
                 // optional. if not present, frames will be generated up to the end of the video 
                 "MaxFramesNumber": 4,
