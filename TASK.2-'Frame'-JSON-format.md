@@ -19,7 +19,7 @@
                    // of the video by which this frame depend on.
                    // As reference can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
 
-                  { "ReferenceMediaItemKey": 11 }
+                   { "ReferenceMediaItemKey": 11 }
                ],
 
                 // optional. default is 0 
