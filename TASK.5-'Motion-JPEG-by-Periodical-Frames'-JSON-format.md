@@ -10,13 +10,17 @@
                 // mandatory
                 "SourceFileName": "2523221.jpg",
 
-                // mandatory. Just one Reference... item is needed to identify the video by which
-                // retrieve the Frame (screenshot).
-                // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
-                // In such a case, the System will automatically add the Reference... item using the key
-                // of the video by which this frame depend on.
-                "ReferenceMediaItemKey": 123,
-                "ReferenceUniqueName": "video unique name",
+                // mandatory
+                "References": [
+                    // mandatory. Just one Reference needed to identify the video by which
+                    // retrieve the Frame (screenshot).
+                    // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
+                    // In such a case, the System will automatically add the Reference... item using the key
+                    // of the video by which this frame depend on.
+                    // As reference can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
+
+                    { "ReferenceMediaItemKey": 11 }
+                ],
 
                 // mandatory 
                 "PeriodInSeconds": 2,
