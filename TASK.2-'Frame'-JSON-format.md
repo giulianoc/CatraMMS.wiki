@@ -10,6 +10,7 @@
                 // mandatory
                 "SourceFileName": "2523221.jpg",
 
+               // mandatory
                "References": [
                    // mandatory. Just one Reference needed to identify the video by which
                    // retrieve the Frame (screenshot).
