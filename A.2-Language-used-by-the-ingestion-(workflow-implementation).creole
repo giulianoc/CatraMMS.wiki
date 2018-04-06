@@ -1,14 +1,22 @@
 ```javascript
 __WORKFLOW__:
-    {                                                                                                                                                                                                                          
+    {      
+        // optional                                                                                                                                                                                                                    
         "Label": "name of the Process/ingestion",                                                                                             
-        "Type": "Workflow",                                                                                         
+
+        // optional, default is Workflow
+        "Type": "Workflow",
+   
+        // optional, default is true
+        // it specifies if it is allowed duplication of the Label.
+        // This is in case it is forbidden the running of a Workflow two times 
+        "LabelDuplication": true,                                                                                      
                  
         // any variable defined here can be used (${VarName1}) in any task                                                                                             
 	"Variables": {  
-		"VarName1": "value 1",
-		"VarName2": "value 2",
-		...
+	    "VarName1": "value 1",
+	    "VarName2": "value 2",
+	    ...
 	},
 
         "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
