@@ -33,18 +33,21 @@ __TASK__:
     }                                                                                                         
 
 __GROUPOFTASKS__:
-    [
-        __TASK__,
-        __TASK__
-        ...
-    ]                                                                                                         
-    "OnSuccess": {
-        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
-    },                                                                                                   
-    "OnError": {
-        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
-    },                                                                                                   
-    "OnComplete": {
-        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
-    }                                                                                                   
+    {
+        "ExecutionType": "parallel",
+        "Tasks": [
+            __TASK__,
+            __TASK__
+            ...
+        ]                                                                                                         
+        "OnSuccess": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },                                                                                                   
+        "OnError": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },                                                                                                   
+        "OnComplete": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        }
+    }                                                                                                      
 ```
