@@ -39,7 +39,7 @@ __GROUPOFTASKS__:
             __TASK__,
             __TASK__
             ...
-        ]                                                                                                         
+        ],                                                                                                         
         "OnSuccess": {
             "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
         },                                                                                                   
