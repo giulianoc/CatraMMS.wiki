@@ -13,9 +13,6 @@
                 // mandatory
                 "SourceFileName": "2523221.mp4",
 
-                // mandatory: "video" or "audio" or "image"
-                "ContentType": "video",
-
                 // optional. It is a unique name that a Customer can specify for the Content.
                 "UniqueName": "",
 
