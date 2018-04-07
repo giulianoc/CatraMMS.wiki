@@ -29,7 +29,7 @@
                 "EndTimeInSeconds": 3.5,
 
                 // optional: EndTimeInSeconds or MaxFramesNumber have to be present
-                "MaxFramesNumber": 10,
+                "FramesNumber": 10,
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
