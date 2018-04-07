@@ -1,0 +1,51 @@
+```javascript
+"Task": {
+        // optional
+        Label="...",
+
+        // mandatory
+        "Type": "Concat-Demuxer",
+
+        "Parameters": {
+                // mandatory
+                "SourceFileName": "2523221.jpg",
+
+                // mandatory
+                "References": [
+                    // mandatory. At least two References have to be present
+                    // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
+                    // In such a case, the System will automatically add the Reference items using the key
+                    // of the video by which this video depend on.
+                    // As references can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
+
+                    { "ReferenceMediaItemKey": 11 },
+                    { "ReferenceMediaItemKey": 12 }
+                ],
+
+                // optional: it might contain any kind of user data (json format).
+                // The platform stores them and returns this data to the Customer 
+                // every time is requested.
+                // The UserData are involved in searches as well
+                "UserData": { },
+
+                // optional
+                "Title": "My title",
+
+                // optional
+                "Ingester": "my ingester",
+
+                // optional
+                "Keywords": "my keywords",
+
+                // optional
+                "ContentProviderName": "default",
+
+                "Territories": {
+                        "Default": {
+                                "StartPublishing": "NOW",
+                                "EndPublishing": "FOREVER"
+                        }
+                }
+       }
+}
+```
