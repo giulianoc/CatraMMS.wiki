@@ -8,7 +8,7 @@
 
         "Parameters": {
                 // mandatory
-                "SourceFileName": "2523221.jpg",
+                "SourceFileName": "2523221.mp4",
 
                 // mandatory
                 "References": [
