@@ -3,7 +3,7 @@
 * The userKey is returned to the client
 
 ## URI
-/catramms/customer
+/catramms/user
 
 ## Method 
 POST
