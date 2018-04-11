@@ -1,6 +1,6 @@
 ## Overview
 * Create a new User and his relative Workspace (disabled) in the MMS
-* An email is sent to the User containing the confirmation code. It will be used to confirm the User and enabled the Workspace ([confirm](https://github.com/giulianoc/CatraMMS/wiki/Confirm-the-User-registration)).
+* An email is sent to the User containing the confirmation code. It will be used to confirm the User and enable the Workspace ([confirm](https://github.com/giulianoc/CatraMMS/wiki/Confirm-the-User-registration)).
 * The userKey is returned to the client
 
 ## URI
