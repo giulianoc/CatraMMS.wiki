@@ -11,4 +11,3 @@
    1. [Get a Slide-show video of images](https://github.com/giulianoc/CatraMMS/wiki/Get-a-Slide-show-video-of-images)
    1. [Get a video concatenated of videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Get-a-video-concatenated-of-videos-having-same-codecs)
    1. [Get a video cut of another video](https://github.com/giulianoc/CatraMMS/wiki/Get-a-video-cut-of-another-video)
-   1. [MMS API](https://github.com/giulianoc/CatraMMS/wiki/1.2-MMS-API)
