@@ -2,4 +2,4 @@
 1. [API](https://github.com/giulianoc/CatraMMS/wiki/API)
    1. [Registration and Login API](https://github.com/giulianoc/CatraMMS/wiki/Registration-and-Login-API)
    1. [MMS API](https://github.com/giulianoc/CatraMMS/wiki/1.2-MMS-API)
-   1. [Added a new Content](https://github.com/giulianoc/CatraMMS/wiki/Added-a-new-content)
+   1. [Add a new Content](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
