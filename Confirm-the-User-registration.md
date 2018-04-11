@@ -1,5 +1,6 @@
 ## Overview
 * A User already registered has to be ‘confirmed’ through the confirmation code received by the User through an email
+* Return the API Key to be used to call the MMS APIs
 
 ## URI
 /catramms/user/:UserKey/:ConfirmationCode
@@ -24,7 +25,11 @@ None
 ### Code
 200 OK
 ### Content
-None
+```javascript
+{ 
+   "apiKey": "SU1.8ZO1O2zRs.gL_nWYV4AZ0uU_dy89CXogV2eLaeQ0"
+}
+```
 
 ## Error Response
 See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Common-error-responses)
