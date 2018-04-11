@@ -4,5 +4,5 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 * A resume might be used in case the download fails for any reason. Moreover a number of retries is used in case of network issues.
 
 Here follows:
-* [the command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to add a new content
-* [a JSON example in case of pull](https://github.com/giulianoc/CatraMMS/wiki/1.2.1.1-Example-JSON-(Pull))
+* the [command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to add a new content
+* a [JSON example](https://github.com/giulianoc/CatraMMS/wiki/1.2.1.1-Example-JSON-(Pull)) in case of pull
