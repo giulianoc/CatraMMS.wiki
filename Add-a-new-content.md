@@ -17,3 +17,6 @@ The Push option consists of two steps:
 * Second, the binary (video, audio, image) is uploaded into the MMS having as URL parameter the reference returned by the previous step
 
 The metadata contains the filename ('SourceFileName' item) of the content that will be upload once the binary is uploaded.
+
+Here follows:
+* [Command to upload the binary](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.2-Push:-Binary-upload)
