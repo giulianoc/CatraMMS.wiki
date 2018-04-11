@@ -39,4 +39,4 @@ Assuming:
 * UserKey to be confirmed: 2
 * Confirmation Code of the User to be confirmed: 2049792014
 
-`curl -v -X PUT `http://mms.calber.org/catramms/user/2/2049792014`
+curl -v -X PUT `http://mms.calber.org/catramms/user/2/2049792014
