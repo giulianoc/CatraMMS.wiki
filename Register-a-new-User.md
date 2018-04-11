@@ -17,20 +17,24 @@ None
 
 
 ## Payload Data
-
+```javascript
 {
    "EMail": "admin@mycompany.com",
    "Password": "kskhkd_3rR",
    "WorkspaceName": "MyWorkspace",
 }
+```
 
 ## Success Response
 ### Code
 201 Created
 
 ### Content
-{ "userKey": 12 }
-
+```javascript
+{ 
+   "userKey": 12
+}
+```
 
 ## Error Response
 See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Common-error-responses)
