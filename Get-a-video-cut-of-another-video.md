@@ -1,4 +1,4 @@
 * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command)
-* [JSON example](https://github.com/giulianoc/CatraMMS/wiki/1.2.3.13-Example-JSON-(Cut))
+* [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.16-Cut)
 * [**Cut JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.8-'Cut'-JSON-format)
-* [JSON example to add a new content and relative Cut using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/1.2.3.14-Example-JSON-(Content-and-Cut))
+* [JSON example to add a new content and relative Cut using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.17-Content-and-Cut)

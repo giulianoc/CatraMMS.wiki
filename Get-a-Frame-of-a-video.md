@@ -1,4 +1,4 @@
 * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command)
-* [JSON example](https://github.com/giulianoc/CatraMMS/wiki/Example-JSON-(Frame))
+* [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.3-Frame)
 * [**Frame JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.2-'Frame'-JSON-format)
-* [JSON example to add a new content and relative Frame using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/1.2.3.2-Example-JSON-(Content-and-Frame))
+* [JSON example to add a new content and relative Frame using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.4-Content-and-Frame)
