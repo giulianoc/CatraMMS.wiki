@@ -14,4 +14,4 @@ The Push option means the binary of the content is uploaded by the Client throug
 
 The Push option consists of two steps:
 * First the metadata are ingested into the MMS
-* Second, the binary (video, audio, image) is uploaded into the MMS having as parameter into the URL, the reference returned by the step nr. 1
+* Second, the binary (video, audio, image) is uploaded into the MMS having as URL parameter the reference returned by the step nr. 1
