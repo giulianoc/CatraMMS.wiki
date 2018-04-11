@@ -3,4 +3,5 @@
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
    1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
    1. [Add a new Content](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
+   1. [Get a Frame of a video](https://github.com/giulianoc/CatraMMS/wiki/Get-a-Frame-of-a-video)
    1. [MMS API](https://github.com/giulianoc/CatraMMS/wiki/1.2-MMS-API)
