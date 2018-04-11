@@ -21,7 +21,7 @@ None
 {
    "EMail": "admin@mycompany.com",
    "Password": "kskhkd_3rR",
-   "WorkspaceName": "MyWorkspace",
+   "WorkspaceName": "MyWorkspace"
 }
 ```
 
