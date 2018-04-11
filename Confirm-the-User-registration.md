@@ -1,5 +1,5 @@
 ## Overview
-* A customer already registered has to be ‘confirmed’ through the confirmation code sent by email
+* A User already registered has to be ‘confirmed’ through the confirmation code sent by email
 * Only a ‘confirmed’ customer is able to ingest, process and deliver contents
 
 ## URI
