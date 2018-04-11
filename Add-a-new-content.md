@@ -24,4 +24,4 @@ Here follows:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to ingest the metadata (step nr. 1)
 * a metadata [JSON Example](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-(push)-JSON-Example) in case of push
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
-* [Command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.2-Push:-Binary-upload) to upload the binary (step nr. 2)
+* [Command details](https://github.com/giulianoc/CatraMMS/wiki/Push:-Binary-upload) to upload the binary (step nr. 2)
