@@ -1,6 +1,6 @@
 ### Pull option
 The Pull option means the binary of the content is downloaded by the MMS. The protocols supported are: http, https, ftp and ftps. The pull option supports the _Resume_ in case of a fault during the download of the content.
-* In the Pull option the metadata contains the URL to be used to download the content (SourceURL)
+* In the Pull option the metadata contains the URL to be used to download the content ('SourceURL' item)
 * A resume might be used in case the download fails for any reason. Moreover a number of retries is used in case of network issues.
 
 Here follows:
@@ -15,3 +15,5 @@ The Push option means the binary of the content is uploaded by the Client throug
 The Push option consists of two steps:
 * First the metadata are ingested into the MMS
 * Second, the binary (video, audio, image) is uploaded into the MMS having as URL parameter the reference returned by the previous step
+
+The metadata contains the filename ('SourceFileName' item) of the content that will be upload once the binary is uploaded.
