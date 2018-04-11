@@ -19,4 +19,5 @@ The Push option consists of two steps:
 The metadata contains the filename ('SourceFileName' item) of the content that will be upload once the binary is uploaded.
 
 Here follows:
+* a [Example-JSON](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.1.1-Example-JSON-(Push)) in case of push
 * [Command to upload the binary](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.2-Push:-Binary-upload)
