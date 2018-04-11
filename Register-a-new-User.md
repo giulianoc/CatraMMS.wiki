@@ -1,5 +1,6 @@
 ## Overview
 * Create a new User and his relative Workspace (disabled) in the MMS
+* An email is sent to the User containing the confirmation code. It will be used to confirm the User and enabled the Workspace ().
 * The userKey is returned to the client
 
 ## URI
