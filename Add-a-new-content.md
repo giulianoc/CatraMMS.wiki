@@ -5,7 +5,7 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 
 Here follows:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to add a new content
-* a metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/1.2.1.1-Example-JSON-(Pull)) in case of pull
+* a metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-(pull)-Example-JSON) in case of pull
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
 
 
