@@ -1,8 +1,6 @@
 ## Overview
-* Create a new Customer in the MMS
-* A Confirmation Code is sent to the Customer through an email
-* The Customer will be enabled only when the confirmation code received by email is sent through the confirmCustomer API
-* The customer will be able to do Encoding, Processing and Delivery of contents
+* Create a new User and his relative Workspace (disabled) in the MMS
+* The userKey is returned to the client
 
 ## URI
 /catramms/customer
@@ -19,30 +17,19 @@ None
 
 
 ## Payload Data
+
 {
-“**Name**”: “Mycompany”,
-“**EMail**”: “admin@mycompany.com”,
-“**Password**”: “kskhkd_3rR”,
-“EncodingPriority”: “Low”,
-“EncodingPeriod”: “Daily”,
-“MaxIngestionsNumber”: 10,
-“MaxStorageInGB”: 15
+   "EMail": "admin@mycompany.com",
+   "Password": "kskhkd_3rR",
+   "WorkspaceName": "MyWorkspace",
 }
-
-* **Bold**: mandatory field
-* EncodingPriority options: “Low”, “Medium” or “High”, default is “Low”
-* EncodingPeriod options: “Daily”, “Weekly”, “Monthly” or “Yearly”, default is “Daily”
-* MaxIngestionsNumber default is 1
-* MaxStorageInGB default is 1
-* EncodingPeriod and MaxIngestionsNumber are evaluated together, in our example the customer will be able to ingest maximum 10 contents every day
-
 
 ## Success Response
 ### Code
 201 Created
 
 ### Content
-{ “customerKey”: 12 }
+{ "userKey": 12 }
 
 
 ## Error Response
