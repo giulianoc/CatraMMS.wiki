@@ -5,7 +5,7 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 
 Here follows:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to add a new content
-* a [JSON example](https://github.com/giulianoc/CatraMMS/wiki/1.2.1.1-Example-JSON-(Pull)) in case of pull
+* a metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/1.2.1.1-Example-JSON-(Pull)) in case of pull
 
 ### Push option
 The Push option means the binary of the content is uploaded by the Client through HTTP. Push supports two options: single request and multiple chunks.
@@ -19,5 +19,6 @@ The Push option consists of two steps:
 The metadata contains the filename ('SourceFileName' item) of the content that will be upload once the binary is uploaded.
 
 Here follows:
-* a [JSON Example](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.1.1-Example-JSON-(Push)) in case of push
+* the [command details](https://github.com/giulianoc/CatraMMS/wiki/1.2.3-Ingestion:-a-new-Command) to ingest the metadata
+* a metadata [JSON Example](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.1.1-Example-JSON-(Push)) in case of push
 * [Command to upload the binary](https://github.com/giulianoc/CatraMMS/wiki/1.2.2.2-Push:-Binary-upload)
