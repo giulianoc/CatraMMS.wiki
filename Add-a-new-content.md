@@ -3,7 +3,7 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 * In the Pull option the metadata contains the URL to be used to download the content ('SourceURL' item)
 * A resume might be used in case the download fails for any reason. Moreover a number of retries is used in case of network issues.
 
-Here follows:
+References:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to add a new content
 * a metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.1-Add-a-new-content-(pull)) in case of pull
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
@@ -20,7 +20,7 @@ The Push option consists of two steps:
 
 The metadata contains the filename ('SourceFileName' item) of the content that will be uploaded in the step nr. 2.
 
-Here follows:
+References:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to ingest the metadata (step nr. 1)
 * a metadata [JSON Example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.2-Add-a-new-content-(push)) in case of push
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
