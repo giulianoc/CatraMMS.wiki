@@ -6,8 +6,6 @@ Registration APIs:
 
 The API Key has to 'saved' because it has to be used in any MMS API.
 
-1. **login validation**. This API will check user and password and, in case of success, will return the list of Workspaces the Users has ability to work with. This API can be used by a GUI application to be able to login.
-
 Here follows a diagram describing the steps to be done by a Client to start working with CatraMMS:
 
 [[https://github.com/giulianoc/CatraMMS/blob/master/docs/UserRegistration.png|alt=UserRegistration]]
