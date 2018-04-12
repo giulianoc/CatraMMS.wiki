@@ -8,7 +8,7 @@ to one content using just one command.
 * Add a set of video encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command)
    * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.18-Video-Profiles-Set)
-   * [**Set of video encoding profiles JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format)
+   * Set of video encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format)
    * metadata [JSON example to add a new content and relative Frame using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.4-Content-and-Frame)
 
 * Add a set of audio encoding profiles into MMS
