@@ -20,8 +20,10 @@ None
 ## Payload Data
 ```javascript
 {
+   "Name": "giuliano",
    "EMail": "admin@mycompany.com",
    "Password": "kskhkd_3rR",
+   "Country": "Italy",
    "WorkspaceName": "MyWorkspace"
 }
 ```
