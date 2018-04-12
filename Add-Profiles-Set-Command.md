@@ -2,10 +2,11 @@
 This command is used to add a 'Profiles Set' into the CatraMMS.
 
 ## URI
-/catramms/profilesSet/video
-or /catramms/profilesSet/audio
-or /catramms/profilesSet/image
-
+```javascript
+/catramms/profilesSet/video to add a set of video profiles
+/catramms/profilesSet/audio to add a set of audio profiles
+/catramms/profilesSet/image to add a set of image profiles
+````
 ## Method 
 PUT
 
