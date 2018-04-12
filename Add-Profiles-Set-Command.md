@@ -1,7 +1,7 @@
 ## Overview
 This command is used to add a 'Profiles Set' into the CatraMMS.
-In case the set of profiles was already present, this one will be updated.
-Same, in case a profile is already present, this one will be updated.
+In case the set of profiles is already present, this one will be updated.
+Same, in case a single profile is already present, this one will be updated.
 
 ## URI
 * /catramms/profilesSet/video to add a set of video profiles
@@ -25,14 +25,14 @@ See the JSON format for the appropriate 'Profiles Set'
 ### Code
 201 Created
 ### Content
-The API returns the identifiers (Keys) and labels about the 'workflow' and every single task just added in the ingestion queue.
+The API returns the identifiers (Keys) and name about the 'workflow' and every single task just added in the ingestion queue.
 ```javascript
 { 
-    "encodingProfilesSet": { "encodingProfilesSetKey": 8, "encodingProfilesSetName": "..." }, 
+    "encodingProfilesSet": { "encodingProfilesSetKey": 8, "label": "..." }, 
     "profiles": [
-        { "encodingProfileKey": 16, "name": "..." }, 
-        { "encodingProfileKey": 17, "name": "..." }, 
-        { "encodingProfileKey": 18, "name": "..." },
+        { "encodingProfileKey": 16, "label": "..." }, 
+        { "encodingProfileKey": 17, "label": "..." }, 
+        { "encodingProfileKey": 18, "label": "..." },
         ... 
     ]
 }
