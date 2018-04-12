@@ -1,5 +1,7 @@
 ## Overview
 This command is used to add a 'Profiles Set' into the CatraMMS.
+In case the set of profiles was already present, this one will be updated.
+Same, in case a profile is already present, this one will be updated.
 
 ## URI
 * /catramms/profilesSet/video to add a set of video profiles
