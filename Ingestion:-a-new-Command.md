@@ -39,7 +39,7 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 
 ## Sample Call
 Assuming:
-* CustomerKey: 5
+* UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 * contentMetadata.json is a file containing the metadata about the Workflow and related tasks using the [language](https://github.com/giulianoc/CatraMMS/wiki/A.2-Language-used-by-the-ingestion-(workflow-implementation)).
 
