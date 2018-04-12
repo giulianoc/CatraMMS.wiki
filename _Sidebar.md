@@ -3,6 +3,7 @@
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
    1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
    1. [Add a new Content](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
+   1. [Add video profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-video-profiles)
    1. [Frame of a video](https://github.com/giulianoc/CatraMMS/wiki/Frame-of-a-video)
    1. [Periodical Frames of a video](https://github.com/giulianoc/CatraMMS/wiki/Periodical-Frames-of-a-video)
    1. [I-Frames of a video](https://github.com/giulianoc/CatraMMS/wiki/I-Frames-of-a-video)
