@@ -3,11 +3,10 @@
     "Type": "Workflow",
     "Label": "1",
     "Variables": {
-        "TitleOfVideo": "My Title of the video content",
-        "TitleOfFrame": "My Title of the frame content"
+        "TitleOfVideo": "My Title of the video content"
     },
     "Task": {
-        "Label": "...",
+        "Label": "My video",
         "Type": "Content-Ingestion",
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
@@ -20,7 +19,7 @@
                 "Label": "my label",
                 "Type": "Encode",
                 "Parameters": {
-                    "EncodingPriority": 0,
+                    "EncodingPriority": "Low",
                     "EncodingProfilesSetKey": 1
                 }
             }
