@@ -17,8 +17,10 @@
             { "ReferenceMediaItemKey": 11 }
         ],
 
-        // optional. If not present, the MaxEncodingPriority of the Workspace will be used
-        "EncodingPriority": 0,
+        // optional. Possible values: Low, Medium, High
+        // If not present or if it is specifying a priority bigger than the allowed for this Workspace,
+        //   the MaxEncodingPriority of the Workspace will be used.
+        "EncodingPriority": "Low",
 
         // mandatory: just one, EncodingProfilesSetKey or EncodingProfileKey has to be present.
         //      EncodingProfilesSetKey will represent a set of profiles, so several encodings will be done.
