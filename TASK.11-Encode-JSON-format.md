@@ -1,17 +1,30 @@
 ```javascript
-{
-    "Type": "Workflow",
-    "Label": "1",
-    "Task": {
-        "Label": "my label",
-        "Type": "Encode",
-        "Parameters": {
-            "References": [
-                { "ReferenceMediaItemKey": 11 }
-            ],
-            "EncodingPriority": 0,
-            "EncodingProfilesSetKey": 1
-        }
+"Task": {
+    // optional
+    "Label": "my label",
+
+    // mandatory
+    "Type": "Encode",
+
+    "Parameters": {
+        // mandatory
+        "References": [
+            // mandatory. Just one Reference needed to identify the video to encode
+            // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
+            // In such a case, the System will automatically add the Reference... item using the key
+            // of the video that is supposed has to be encoded.
+            // As reference can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
+            { "ReferenceMediaItemKey": 11 }
+        ],
+
+        // optional. If not present, the MaxEncodingPriority of the Workspace will be used
+        "EncodingPriority": 0,
+
+        // mandatory: just one, EncodingProfilesSetKey or EncodingProfileKey has to be present.
+        //      EncodingProfilesSetKey will represent a set of profiles, so several encodings will be done.
+        //      EncodingProfileKey will represent just one profile
+        "EncodingProfilesSetKey": 1,
+        "EncodingProfileKey": 1
     }
 }
 ```
