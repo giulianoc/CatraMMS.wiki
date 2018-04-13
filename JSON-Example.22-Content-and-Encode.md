@@ -17,12 +17,11 @@
         },
         "OnSuccess": {
             "Task": {
-                "Type": "Frame",
+                "Label": "my label",
+                "Type": "Encode",
                 "Parameters": {
-                    "SourceFileName": "123456.jpg",
-                    "InstantInSeconds": 2.5,
-                    "userData": { "MyData": "this is my frame data" },
-                    "Title": "${TitleOfFrame}"
+                    "EncodingPriority": 0,
+                    "EncodingProfilesSetKey": 1
                 }
             }
         }
