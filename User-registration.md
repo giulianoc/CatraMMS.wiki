@@ -4,7 +4,7 @@ Registration APIs:
 1. **confirm the registered User**. This API will send the confirmation code to the MMS system so that the User/Workspace will be enabled. It will return the API Key associated to the User and Workspace. The API Key has to be used to call any MMS API.
    1. [Confirm command details](https://github.com/giulianoc/CatraMMS/wiki/Confirm-the-User-registration)
 
-The API Key has to 'saved' because it has to be used in any MMS API.
+The API Key has to be 'saved' because it has to be used in any MMS API.
 
 Here follows a diagram describing the steps to be done by a Client to start working with CatraMMS:
 
