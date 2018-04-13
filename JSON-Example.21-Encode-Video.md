@@ -9,7 +9,7 @@
             "References": [
                 { "ReferenceMediaItemKey": 11 }
             ],
-            "EncodingPriority": 0,
+            "EncodingPriority": "Low",
             "EncodingProfilesSetKey": 1
         }
     }
