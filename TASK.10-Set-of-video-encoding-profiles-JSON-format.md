@@ -32,16 +32,33 @@
                 // mandatory only if fileformat is different from segment
                 "twoPasses": true,
 
-                "maxRate": "", // optional: perchè è una stringa?
-                "bufSize": "" // optional: perchè è una stringa?
-                frameRate?
-                keyFrameIntervalInSeconds?
-            }   
-            "audio": {  // mandatory
-                "codec": "libaacplus",    // mandatory: libaacplus, libfdk_aac, libvo_aacenc, libvorbis
-                "bitrate": "",  // mandatory: perchè stringa?
-                channels?
-                sampling rate?
+                // optional (kbps)
+                "kMaxRate": 1984,
+
+                // optional (kbps)
+                "kBufSize": 3968,
+
+                // optional
+                "frameRate": 30,
+
+                // optional
+                "keyFrameIntervalInSeconds": 2
+            }
+
+            // mandatory
+            "audio": {
+
+                // mandatory: libaacplus, libfdk_aac, libvo_aacenc, libvorbis
+                "codec": "libaacplus",
+
+                // mandatory in kbps
+                "bitrate": 64,
+
+                // optional: 1: mono, 2: stereo
+                "channelsNumber": 2,
+
+                // optional in Hz
+                "sampleRate": 44100
             }   
         }
     ]
