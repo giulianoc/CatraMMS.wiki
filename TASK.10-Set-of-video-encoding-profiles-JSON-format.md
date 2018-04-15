@@ -48,8 +48,8 @@
             // mandatory
             "audio": {
 
-                // mandatory: libaacplus, libfdk_aac, libvo_aacenc, libvorbis
-                "codec": "libaacplus",
+                // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
+                "codec": "aac",
 
                 // mandatory in kbps
                 "kBitRate": 64,
