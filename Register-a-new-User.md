@@ -44,4 +44,4 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 
 
 ## Sample Call
-curl -v -X POST -d '{"Name": "Giuliano", "EMail": "giuliano@catrasoftware.it", "Password": "giuliano", "Country": "Italy", "WorkspaceName": "CatraSoft" }' http://mms.calber.org/catramms/user
+curl -v -X POST -d '{"Name": "Giuliano", "EMail": "giuliano@catrasoftware.it", "Password": "giuliano", "Country": "Italy", "WorkspaceName": "CatraSoft" }' http://mms.catrasoft.cloud/catramms/user

@@ -47,4 +47,4 @@ Assuming:
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 * profilesMetadata.json is a file containing the **video** metadata about the 'Profiles Set'
 
-`curl -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @profilesMetadata.json -H "Content-Type: application/json" http://mms.calber.org/catramms/profilesSet/video`
+`curl -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @profilesMetadata.json -H "Content-Type: application/json" http://mms.catrasoft.cloud/catramms/profilesSet/video`
