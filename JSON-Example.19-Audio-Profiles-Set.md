@@ -1,12 +1,21 @@
 ```javascript
 {
-    "EncodingProfilesSetName": "Sport",     // mandatory
+    "Label": "Sport",
     "profiles": [
-            "audio": {  // mandatory
-                "codec": "libaacplus",    // mandatory: libaacplus, libfdk_aac, libvo_aacenc, libvorbis
-                "bitrate": "",  // mandatory: perchè stringa?
-                channels?
-                sampling rate?
+        {
+            "Label": "Profile_1",
+            "fileFormat": "mp4",
+            "audio": {
+                "codec": "aac",
+                "kBitRate": 64
+            }
+        },
+        {
+            "Label": "Profile_2",
+            "fileFormat": "mp4",
+            "audio": {
+                "codec": "aac",
+                "kBitRate": 92
             }
         }
     ]
