@@ -9,7 +9,7 @@
             "Label": "Sport",
 
             // mandatory: 3gp, mp4, webm, segment, (avi, hls, mov, mpeg)
-            "fileFormat": "segment",
+            "fileFormat": "mp4",
 
             // mandatory
             "video": {
