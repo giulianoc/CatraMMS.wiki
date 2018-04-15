@@ -14,7 +14,7 @@
                 "twoPasses": true
             },
             "audio": {
-                "codec": "libaacplus",
+                "codec": "aac",
                 "kBitRate": 64
             }
         },
@@ -30,7 +30,7 @@
                 "twoPasses": true
             },
             "audio": {
-                "codec": "libaacplus",
+                "codec": "aac",
                 "kBitRate": 64
             }
         }
