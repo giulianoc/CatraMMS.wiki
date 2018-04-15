@@ -27,7 +27,7 @@
                 "height": 500,
 
                 // mandatory in kbps
-                "kBitrate": 500,
+                "kBitRate": 500,
 
                 // mandatory only if fileformat is different from segment
                 "twoPasses": true,
@@ -52,7 +52,7 @@
                 "codec": "libaacplus",
 
                 // mandatory in kbps
-                "bitrate": 64,
+                "kBitRate": 64,
 
                 // optional: 1: mono, 2: stereo
                 "channelsNumber": 2,
