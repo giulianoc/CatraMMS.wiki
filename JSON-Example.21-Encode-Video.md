@@ -10,7 +10,7 @@
                 { "ReferenceMediaItemKey": 11 }
             ],
             "EncodingPriority": "Low",
-            "EncodingProfilesSetKey": 1
+            "EncodingProfilesSetLabel": "Sport"
         }
     }
 }
