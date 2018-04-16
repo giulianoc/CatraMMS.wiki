@@ -1,6 +1,6 @@
 ```javascript
 {
-    "Label": "Sport",
+    "Label": "News",
     "profiles": [
         {
             "Label": "Profile_1",
