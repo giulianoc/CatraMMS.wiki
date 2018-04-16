@@ -1,14 +1,14 @@
 ```javascript
 {
-    "EncodingProfilesSetName": "Sport",     // mandatory
+    "Label": "Sport",
     "profiles": [
         {
-            "EncodingProfileName": "Sport",     // mandatory
-            "format": "JPG", // mandatory: JPG, GIF, PNG
-            "width": 200, // mandatory
-            "height": 300, // mandatory
-            "aspectRatio": true,  // mandatory
-            "interlaceType": "NoInterlace", // mandatory: NoInterlace, LineInterlace, PlaneInterlace, PartitionInterlace
+            "Label": "Profile_1",
+            "format": "JPG",
+            "width": 200,
+            "height": 300,
+            "aspectRatio": true,
+            "interlaceType": "NoInterlace"
         }
     ]
 }
