@@ -23,10 +23,10 @@
                 // mandatory: it could be even -1 or -2
                 "width": 200,
  
-                // mandatory: it could be event -1 or -2
+                // mandatory: it could be even -1 or -2
                 "height": 500,
 
-                // mandatory in kbps
+                // mandatory (kbps)
                 "kBitRate": 500,
 
                 // mandatory only if fileformat is different from segment
@@ -51,13 +51,13 @@
                 // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
                 "codec": "aac",
 
-                // mandatory in kbps
+                // mandatory (kbps)
                 "kBitRate": 64,
 
                 // optional: 1: mono, 2: stereo
                 "channelsNumber": 2,
 
-                // optional in Hz
+                // optional (Hz)
                 "sampleRate": 44100
             }   
         }
