@@ -18,4 +18,4 @@ to one content using just one command.
 * Add a set of image encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command)
    * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.20-Image-Profiles-Set)
-   * Set of audio encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.2-'Frame'-JSON-format)
+   * Set of audio encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.13-Set-of-image-encoding-profiles-JSON-format)
