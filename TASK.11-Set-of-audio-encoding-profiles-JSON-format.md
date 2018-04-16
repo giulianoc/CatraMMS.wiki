@@ -17,13 +17,13 @@
                 // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
                 "codec": "aac",
 
-                // mandatory in kbps
+                // mandatory (kbps)
                 "kBitRate": 64,
 
                 // optional: 1: mono, 2: stereo
                 "channelsNumber": 2,
 
-                // optional in Hz
+                // optional (Hz)
                 "sampleRate": 44100
             }   
         }
