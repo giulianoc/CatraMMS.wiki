@@ -19,7 +19,8 @@ None
 
 ## Success Response
 ### Code
-200 Created
+200 OK
+
 ### Content
 The API returns the identifiers (Keys), labels and the Status about every taks of the 'workflow' identified by the IngestionRootKey parameter.
 ```javascript
