@@ -22,7 +22,7 @@ None
 200 OK
 
 ### Content
-The API returns the identifiers (Keys), labels and the Status about every taks of the 'workflow' identified by the IngestionRootKey parameter.
+The API returns the identifiers (Keys), labels and the Status about every tasks of the 'workflow' identified by the IngestionRootKey parameter.
 ```javascript
 {
 	"workflow" : 
