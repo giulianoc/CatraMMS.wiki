@@ -2,35 +2,51 @@
 This command is used to retrieve information about an ingestion.
 
 ## URI
-/catramms/ingestion/:ingestionRootKey
+/catramms/ingestion/:IngestionRootKey
 
 ## Method 
 GET
 
 ## URL Params
 ### Required
-None
+* IngestionRootKey=[number] example: IngestionRootKey=12
 
 ### Optional
 None
 
 ## Payload Data
-See the JSON format of the command it is ingesting
+None
 
 ## Success Response
 ### Code
-201 Created
+200 Created
 ### Content
-The API returns the identifiers (Keys) and labels about the 'workflow' and every single task just added in the ingestion queue.
+The API returns the identifiers (Keys), labels and the Status about every taks of the 'workflow' identified by the IngestionRootKey parameter.
 ```javascript
-{ 
-    "workflow": { "ingestionRootKey": 8, "label": "..." }, 
-    "tasks": [
-        { "ingestionJobKey": 16, "label": "..." }, 
-        { "ingestionJobKey": 17, "label": "..." }, 
-        { "ingestionJobKey": 18, "label": "..." },
-        ... 
-    ]
+{
+	"workflow" : 
+	{
+		"ingestionRootKey" : 74,
+		"label" : "1"
+	},
+	"tasks" : 
+	[
+		{
+			"ingestionJobKey" : 220,
+			"label" : "My video",
+			"status" : "End_ValidationMediaSourceFailed"
+		},
+		{
+			"ingestionJobKey" : 221,
+			"label" : "my label - EncodingProfileKey 1",
+			"status" : "End_NotToBeExecuted"
+		},
+		{
+			"ingestionJobKey" : 222,
+			"label" : "my label - EncodingProfileKey 2",
+			"status" : "End_NotToBeExecuted"
+		}
+	]
 }
 ```
 
@@ -41,6 +57,5 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
-* contentMetadata.json is a file containing the metadata about the Workflow and related tasks using the [language](https://github.com/giulianoc/CatraMMS/wiki/A.2-Language-used-by-the-ingestion-(workflow-implementation)).
 
-`curl -v -X POST -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @contentMetadata.json -H "Content-Type: application/json" http://mms.catrasoft.cloud/catramms/ingestion`
+`curl -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP http://mms.catrasoft.cloud/catramms/ingestion/74`
