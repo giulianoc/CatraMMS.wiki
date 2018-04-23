@@ -22,44 +22,158 @@ None
 200 OK
 
 ### Content
-The API returns the identifiers (Keys), labels and the Status about every tasks of the 'workflow' identified by the IngestionRootKey parameter.
+The API returns the identifiers (Keys), labels and the Status about every task of the 'workflow' identified by the IngestionRootKey parameter. 
+Here follows a sample:
 ```javascript
 {
 	"workflow" : 
 	{
-		"ingestionRootKey" : 79,
-		"label" : "1"
-	},
-	"tasks" : 
-	[
-		{
-			"ingestionJobKey" : 235,
-			"label" : "My video",
-			"status" : "End_TaskSuccess"
-		},
-		{
-			"encodingFailuresNumber" : 0,
-			"encodingJobEnd" : "",
-			"encodingJobStart" : "2018-04-20 21:12:08",
-			"encodingProfileKey" : 1,
-			"encodingProgress" : 4,
-			"encodingStatus" : "Processing",
-			"ingestionJobKey" : 236,
-			"label" : "my label - EncodingProfileKey 1",
-			"status" : "Start_TaskQueued"
-		},
-		{
-			"encodingFailuresNumber" : 0,
-			"encodingJobEnd" : "",
-			"encodingJobStart" : "",
-			"encodingProfileKey" : 2,
-			"encodingProgress" : 0,
-			"encodingStatus" : "ToBeProcessed",
-			"ingestionJobKey" : 237,
-			"label" : "my label - EncodingProfileKey 2",
-			"status" : "Start_TaskQueued"
-		}
-	]
+		"ingestionRootKey" : 102,
+		"label" : "1",
+		"tasks" : 
+		[
+			{
+				"downloadingProgress" : 100,
+				"endIngestion" : "2018-04-23 09:24:05",
+				"errorMessage" : null,
+				"ingestionJobKey" : 309,
+				"ingestionType" : "Content-Ingestion",
+				"label" : "My Title of the video_1 content",
+				"mediaItemKey" : 65,
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "End_TaskSuccess",
+				"uploadingProgress" : null,
+				"videoDetails" : 
+				{
+					"audioBitRate" : 128517,
+					"audioChannels" : 2,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 936267,
+					"durationInMilliSeconds" : 2378000,
+					"videoAvgFrameRate" : "25/1",
+					"videoBitRate" : 765777,
+					"videoCodecName" : "h264",
+					"videoHeight" : 360,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 640
+				}
+			},
+			{
+				"downloadingProgress" : 100,
+				"endIngestion" : "2018-04-23 09:24:06",
+				"errorMessage" : null,
+				"ingestionJobKey" : 310,
+				"ingestionType" : "Content-Ingestion",
+				"label" : "My Title of the video_2 content",
+				"mediaItemKey" : 66,
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "End_TaskSuccess",
+				"uploadingProgress" : null,
+				"videoDetails" : 
+				{
+					"audioBitRate" : 128517,
+					"audioChannels" : 2,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 936267,
+					"durationInMilliSeconds" : 2378000,
+					"videoAvgFrameRate" : "25/1",
+					"videoBitRate" : 765777,
+					"videoCodecName" : "h264",
+					"videoHeight" : 360,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 640
+				}
+			},
+			{
+				"endIngestion" : "2018-04-23 09:24:15",
+				"errorMessage" : null,
+				"ingestionJobKey" : 311,
+				"ingestionType" : "Concat-Demuxer",
+				"label" : "",
+				"mediaItemKey" : 67,
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "End_TaskSuccess",
+				"videoDetails" : 
+				{
+					"audioBitRate" : 128516,
+					"audioChannels" : 2,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 898950,
+					"durationInMilliSeconds" : 4756000,
+					"videoAvgFrameRate" : "1522073600/60883763",
+					"videoBitRate" : 765918,
+					"videoCodecName" : "h264",
+					"videoHeight" : 360,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 640
+				}
+			},
+			{
+				"endIngestion" : "2018-04-23 09:24:17",
+				"errorMessage" : null,
+				"ingestionJobKey" : 312,
+				"ingestionType" : "Cut",
+				"label" : "",
+				"mediaItemKey" : 68,
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "End_TaskSuccess",
+				"videoDetails" : 
+				{
+					"audioBitRate" : 128496,
+					"audioChannels" : 2,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 899753,
+					"durationInMilliSeconds" : 1800000,
+					"videoAvgFrameRate" : "575936000/23038259",
+					"videoBitRate" : 766792,
+					"videoCodecName" : "h264",
+					"videoHeight" : 360,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 640
+				}
+			},
+			{
+				"encoding" : 
+				{
+					"encodingFailuresNumber" : 0,
+					"encodingJobEnd" : null,
+					"encodingJobStart" : "2018-04-23 09:24:24",
+					"encodingProfileKey" : 1,
+					"encodingProgress" : 0,
+					"encodingStatus" : "Processing"
+				},
+				"endIngestion" : null,
+				"errorMessage" : null,
+				"ingestionJobKey" : 313,
+				"ingestionType" : "Encode",
+				"label" : "my label - EncodingProfileKey 1",
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "Start_TaskQueued"
+			},
+			{
+				"encoding" : 
+				{
+					"encodingFailuresNumber" : 0,
+					"encodingJobEnd" : null,
+					"encodingJobStart" : null,
+					"encodingProfileKey" : 2,
+					"encodingProgress" : null,
+					"encodingStatus" : "ToBeProcessed"
+				},
+				"endIngestion" : null,
+				"errorMessage" : null,
+				"ingestionJobKey" : 314,
+				"ingestionType" : "Encode",
+				"label" : "my label - EncodingProfileKey 2",
+				"startIngestion" : "2018-04-23 09:23:45",
+				"status" : "Start_TaskQueued"
+			}
+		]
+	}
 }
 ```
 
