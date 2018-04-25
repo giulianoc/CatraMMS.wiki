@@ -8,9 +8,6 @@
 
         "Parameters": {
                 // mandatory
-                "SourceFileName": "2523221.jpg",
-
-                // mandatory
                 "References": [
                     // mandatory. At least two References have to be present
                     // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
@@ -21,6 +18,9 @@
                     { "ReferenceMediaItemKey": 11 },
                     { "ReferenceMediaItemKey": 12 }
                 ],
+
+                // optional
+                "SourceFileName": "2523221.jpg",
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
