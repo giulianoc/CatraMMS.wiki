@@ -19,7 +19,6 @@
             "Task": {
                 "Type": "Motion-JPEG-by-Periodical-Frames",
                 "Parameters": {
-                    "SourceFileName": "123456.jpg",
                     "StartTimeInSeconds": 1.5,
                     "PeriodInSeconds": 2,
                     "MaxFramesNumber": 5,
