@@ -19,7 +19,6 @@
             "Task": {
                 "Type": "I-Frames",
                 "Parameters": {
-                    "SourceFileName": "123456.jpg",
                     "StartTimeInSeconds": 0.0,
                     "MaxFramesNumber": 5,
                     "userData": { "MyData": "this is my frame data" },
