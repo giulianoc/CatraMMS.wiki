@@ -14,9 +14,11 @@ to one content using just one command.
 * Add a set of audio encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command) (HTTP POST)
    * Set of audio encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.11-Set-of-audio-encoding-profiles-JSON-format) (body of the POST)
-   * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.19-Audio-Profiles-Set) (body of the POST)
+   * Examples
+      * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.19-Audio-Profiles-Set)) (body of the POST)
 
 * Add a set of image encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command) (HTTP POST)
    * Set of image encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.13-Set-of-image-encoding-profiles-JSON-format) (body of the POST)
-   * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.20-Image-Profiles-Set) (body of the POST)
+   * Examples
+      * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.20-Image-Profiles-Set)) (body of the POST)
