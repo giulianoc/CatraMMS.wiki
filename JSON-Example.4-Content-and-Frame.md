@@ -1,13 +1,13 @@
 ```javascript
 {
     "Type": "Workflow",
-    "Label": "1",
+    "Label": "Workflow n. X",
     "Variables": {
         "TitleOfVideo": "My Title of the video content",
         "TitleOfFrame": "My Title of the frame content"
     },
     "Task": {
-        "Label": "...",
+        "Label": "Task n. X",
         "Type": "Content-Ingestion",
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
