@@ -7,9 +7,6 @@
         "Type": "Frame",
 
         "Parameters": {
-                // mandatory
-                "SourceFileName": "2523221.jpg",
-
                // mandatory
                "References": [
                    // mandatory. Just one Reference needed to identify the video by which
@@ -21,6 +18,9 @@
 
                    { "ReferenceMediaItemKey": 11 }
                ],
+
+                // optional
+                "SourceFileName": "2523221.jpg",
 
                 // optional. default is 0 
                 "InstantInSeconds": 3.5,
