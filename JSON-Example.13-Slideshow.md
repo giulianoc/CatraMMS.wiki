@@ -9,7 +9,6 @@
         "Label": "my label",
         "Type": "Slideshow",
         "Parameters": {
-            "SourceFileName": "123456.mp4",
             "References": [
                 { "ReferenceMediaItemKey": 100 },
                 { "ReferenceMediaItemKey": 101 },
