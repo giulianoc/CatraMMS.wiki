@@ -7,7 +7,7 @@
         "Type": "Email-Notification",
         "Parameters": {
             "References": [
-                { "ReferenceMediaItemKey": 11 }
+                { "ReferenceIngestionJobKey": 11 }
             ],
             "EmailAddress": "giulianoc@catrasoftware.it",
             "Subject": "Task finished",
