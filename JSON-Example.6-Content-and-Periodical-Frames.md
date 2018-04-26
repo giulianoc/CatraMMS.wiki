@@ -19,7 +19,6 @@
             "Task": {
                 "Type": "Periodical-Frames",
                 "Parameters": {
-                    "SourceFileName": "123456.jpg",
                     "StartTimeInSeconds": 2.5,
                     "PeriodInSeconds": 2,
                     "MaxFramesNumber": 5,
