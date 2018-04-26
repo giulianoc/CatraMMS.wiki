@@ -3,5 +3,5 @@
    * Frame [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.2-'Frame'-JSON-format)
 
 * Here follows some examples (body of the POST)
-   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.3-Frame)) (body of the POST)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.3-Frame))
    * add a new content and relative Frame using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.4-Content-and-Frame))
