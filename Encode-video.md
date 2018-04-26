@@ -2,5 +2,5 @@
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
    * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.21-Encode-Video) (body of the POST)
    * [**Encode JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.12-Encode-JSON-format)
-   * metadata [JSON example to add a new content and encode it using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.22-Content-and-Encode)
+   * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.22-Content-and-Encode) to add a new content and encode it using the same workflow
    * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.25-Contents-Concat-Cut-and-Encode) to add two new contents, concat, cut and encode it using the same workflow
