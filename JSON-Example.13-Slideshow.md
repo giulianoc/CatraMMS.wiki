@@ -1,7 +1,7 @@
 ```javascript
 {
     "Type": "Workflow",
-    "Label": "1",
+    "Label": "My workflow",
     "Variables": {
         "Title": "My Title of the content"
     },
