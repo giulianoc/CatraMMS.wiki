@@ -19,7 +19,7 @@
                         "Task": {
                                 "Type": "Email-Notification",
                                 "Parameters": {
-                                        "EmailAddress": "giulianoc@catrasoftware.it",
+                                        "EmailAddress": "xxxx@yyyy.zz",
                                         "Subject": "Task finished",
                                         "Message": "Task __INGESTIONJOBKEY__ has finished"
                                 }
