@@ -14,3 +14,4 @@
    1. [Slideshow video by images](https://github.com/giulianoc/CatraMMS/wiki/Slideshow-video-by-images)
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concatenate-videos-having-same-codecs)
    1. [Cut a video](https://github.com/giulianoc/CatraMMS/wiki/Cut-a-video)
+   1. [EMail notification](https://github.com/giulianoc/CatraMMS/wiki/EMail-notification)
