@@ -3,5 +3,5 @@
    * I-Frames [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.4-'I-Frames'-JSON-format)
 
 Here follows some examples (body of the POST)
-   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.7-I-Frames)) (body of the POST)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.7-I-Frames))
    * add a new content and relative I-Frames using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.8-Content-and-I-Frames))
