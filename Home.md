@@ -13,3 +13,7 @@ Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMS is de
 
 CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity in the platform.
 Even a GUI/APP can be built based on the APIs.
+
+Here follow the Physical Architecture of the CatraMMS:
+
+[[https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS Physical Architecture.png|alt=MMS Physical Architecture]]
