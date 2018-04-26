@@ -7,8 +7,8 @@ References:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to add a new content (HTTP POST)
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format) (body of the POST)
 
-Here follows some examples (body of the POST)
-* ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.1-Add-a-new-content-(pull)))
+* Here follows some examples (body of the POST)
+   * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.1-Add-a-new-content-(pull)))
 
 
 ### Push option
