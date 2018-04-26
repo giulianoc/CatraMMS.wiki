@@ -19,7 +19,6 @@
             "Task": {
                 "Type": "Cut",
                 "Parameters": {
-                    "SourceFileName": "123456.mp4",
                     "StartTimeInSeconds": 1.0,
                     "EndTimeInSeconds": 5.0,
                     "userData": { "MyData": "this is my frame data" },
