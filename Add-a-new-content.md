@@ -5,7 +5,7 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 
 References:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to add a new content (HTTP POST)
-* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
+* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format) (body of the POST)
 
 Here follows some examples (body of the POST)
 * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.1-Add-a-new-content-(pull)))
@@ -23,7 +23,8 @@ The Push option consists of two steps:
 The metadata contains the filename ('SourceFileName' item) of the content that will be uploaded in the step nr. 2.
 
 References:
-* the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to ingest the metadata (step nr. 1)
-* a metadata [JSON Example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.2-Add-a-new-content-(push))
-* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format)
-* [Command details](https://github.com/giulianoc/CatraMMS/wiki/Push:-Binary-upload) to upload the binary (step nr. 2)
+* the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to ingest the metadata (step nr. 1) (HTTP POST)
+* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-'Content-Ingestion'-JSON-format) (body of the POST)
+* Here follows some examples (body of the POST)
+   * ([JSON Example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.2-Add-a-new-content-(push)))
+* [Command details](https://github.com/giulianoc/CatraMMS/wiki/Push:-Binary-upload) to upload the binary (step nr. 2) (HTTP POST)
