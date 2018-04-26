@@ -1,12 +1,12 @@
 ```javascript
 {
     "Type": "Workflow",
-    "Label": "1",
+    "Label": "Workflow n. X",
     "Variables": {
         "Title": "My Title of the content"
     },
     "Task": {
-        "Label": "my label",
+        "Label": "Task n. Y",
         "Type": "Periodical-Frames",
         "Parameters": {
             "References": [
