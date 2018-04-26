@@ -3,6 +3,6 @@
    * Encode [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.12-Encode-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)
-   * simple [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.21-Encode-Video)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.21-Encode-Video))
    * add a new content and encode it using the same workflow [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.22-Content-and-Encode)
    * add two new contents, concat, cut and encode it using the same workflow [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.25-Contents-Concat-Cut-and-Encode)
