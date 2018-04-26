@@ -9,7 +9,7 @@
             "References": [
                 { "ReferenceIngestionJobKey": 11 }
             ],
-            "EmailAddress": "giulianoc@catrasoftware.it",
+            "EmailAddress": "xxxxxx@yyyyyyyyy.zz",
             "Subject": "Task finished",
             "Message": "Task __INGESTIONJOBKEY__ has finished"
         }
