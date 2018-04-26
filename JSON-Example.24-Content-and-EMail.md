@@ -1,3 +1,4 @@
+```javascript
 {
         "Type": "Workflow",
         "Label": "My workflow",
@@ -26,3 +27,4 @@
                 }
         }
 }
+```
