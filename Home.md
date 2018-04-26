@@ -11,7 +11,7 @@ Once a User is registered, a Workspace is created for him and all the created co
 
 Actually CatraMMS is using FFMpeg to encode the contents. Anyway, CatraMMS is designed to easily be integrated with any other encoding platform.
 
-CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity in the platform.
+CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity toward the platform.
 Even a GUI/APP can be built based on the APIs.
 
 Here follow the Physical Architecture of the CatraMMS:
