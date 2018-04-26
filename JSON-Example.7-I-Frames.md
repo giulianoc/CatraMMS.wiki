@@ -9,7 +9,6 @@
         "Label": "my label",
         "Type": "I-Frames",
         "Parameters": {
-            "SourceFileName": "123456.jpg",
             "References": [
                 { "ReferenceMediaItemKey": 11 }
             ],
