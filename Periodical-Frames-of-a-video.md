@@ -1,6 +1,6 @@
 * Generate Periodical Frames of a video and add them into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
-   * Periodical-Frames [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.3-'Periodical-Frames'-JSON-format)
+   * Periodical-Frames [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.3-'Periodical-Frames'-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)
    * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.5-Periodical-Frames))
