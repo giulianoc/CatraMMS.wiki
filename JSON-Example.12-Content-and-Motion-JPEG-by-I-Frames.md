@@ -1,13 +1,13 @@
 ```javascript
 {
     "Type": "Workflow",
-    "Label": "1",
+    "Label": "My Workflow",
     "Variables": {
         "TitleOfVideo": "My Title of the video content",
         "TitleOfFrame": "My Title of the frame content"
     },
     "Task": {
-        "Label": "...",
+        "Label": "My Ingestion",
         "Type": "Content-Ingestion",
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
@@ -17,6 +17,7 @@
         },
         "OnSuccess": {
             "Task": {
+                "Label": "My Motion JPEG by I-Frames",
                 "Type": "Motion-JPEG-by-I-Frames",
                 "Parameters": {
                     "StartTimeInSeconds": 0.0,
