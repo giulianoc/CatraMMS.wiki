@@ -8,7 +8,8 @@ to one content using just one command.
 * Add a set of video encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command) (HTTP POST)
    * Set of video encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format) (body of the POST)
-   * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.18-Video-Profiles-Set). This example adds two profiles (Profile_1 and Profile_2) and associate these two profiles to the 'Sport' profiles set. Both the single profiles and the profiles set can be used to encode a content (body of the POST)
+      * Examples
+         * This example adds two profiles (Profile_1 and Profile_2) and associate these two profiles to the 'Sport' profiles set. Both the single profiles and the profiles set can be used to encode a content. ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.18-Video-Profiles-Set)) (body of the POST)
 
 * Add a set of audio encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Add-Profiles-Set-Command) (HTTP POST)
