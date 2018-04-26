@@ -7,7 +7,7 @@
         "TitleOfFrame": "My Title of the frame content"
     },
     "Task": {
-        "Label": "Ingestion n. 123",
+        "Label": "My Ingestion n. 123",
         "Type": "Content-Ingestion",
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
