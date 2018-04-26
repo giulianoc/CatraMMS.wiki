@@ -19,7 +19,6 @@
             "Task": {
                 "Type": "Frame",
                 "Parameters": {
-                    "SourceFileName": "123456.jpg",
                     "InstantInSeconds": 2.5,
                     "userData": { "MyData": "this is my frame data" },
                     "Title": "${TitleOfFrame}"
