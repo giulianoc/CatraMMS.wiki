@@ -1,7 +1,7 @@
 ```javascript
 "Task": {
         // optional
-        Label="...",
+        Label="My Workflow",
 
         // mandatory
         "Type": "Slideshow",
