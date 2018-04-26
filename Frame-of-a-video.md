@@ -1,5 +1,7 @@
-* Generate a Frame (image) from a video and add it into MMS
+* Generate a Frame (jpg image) from a video and add it into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
-   * metadata [JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.3-Frame) (body of the POST)
-   * [**Frame JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.2-'Frame'-JSON-format)
-   * metadata [JSON example to add a new content and relative Frame using the same workflow](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.4-Content-and-Frame)
+   * Frame [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.2-'Frame'-JSON-format)
+
+* Here follows some examples (body of the POST)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.3-Frame)) (body of the POST)
+   * add a new content and relative Frame using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.4-Content-and-Frame))
