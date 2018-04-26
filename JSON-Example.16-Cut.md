@@ -9,7 +9,6 @@
         "Label": "my label",
         "Type": "Cut",
         "Parameters": {
-            "SourceFileName": "123456.mp4",
             "References": [
                 { "ReferenceMediaItemKey": 11 }
             ],
