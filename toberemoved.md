@@ -1,4 +1,4 @@
-<details>
+<details><summary>CLICK ME</summary>
 <ul>
   <li>Coffee</li>
   <li>Tea</li>
