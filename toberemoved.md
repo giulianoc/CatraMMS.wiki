@@ -5,8 +5,7 @@
     <details><summary>Registration</summary>
       <ul>
         <li><a href="https://github.com/giulianoc/CatraMMS/wiki/User-Registration">User registration</a></li>
-        <li>Tea</li>
-        <li>Milk</li>
+        <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Login">Login</a></li>
       </ul>
     </details>
   <li>Tea</li>
