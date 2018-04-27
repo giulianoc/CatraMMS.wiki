@@ -1,8 +1,8 @@
 <ul>
   <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Home">Home</a></li>
   <li><a href="https://github.com/giulianoc/CatraMMS/wiki/API">API</a></li>
-  <ul style="color:MediumSeaGreen;">
-    <details><summary>Registration</summary>
+  <ul>
+    <details><summary><span style="color:MediumSeaGreen;">Registration</span></summary>
       <ul>
         <li><a href="https://github.com/giulianoc/CatraMMS/wiki/User-Registration">User registration</a></li>
         <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Login">Login</a></li>
