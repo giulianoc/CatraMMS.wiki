@@ -1,11 +1,14 @@
 <ul>
-  <details><summary>Registration</summary>
+  <li>Home</li>
+  <li>API</li>
   <ul>
-    <li>Coffee</li>
-    <li>Tea</li>
-    <li>Milk</li>
-  </ul>
-  </details>
+    <details><summary>Registration</summary>
+      <ul>
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+      </ul>
+    </details>
   <li>Tea</li>
   <li>Milk</li>
 </ul>
