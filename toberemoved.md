@@ -1,5 +1,5 @@
 <ul>
-  <li>Home</li>
+  <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Home">Home</a></li>
   <li>API</li>
   <ul>
     <details><summary>Registration</summary>
