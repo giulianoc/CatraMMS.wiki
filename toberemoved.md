@@ -1,11 +1,9 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
-1. [API](https://github.com/giulianoc/CatraMMS/wiki/API) (Tutorial)
-  <ul>
+1. [API](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details><summary>Registration</summary>
-      <ul>
-        <li><a href="https://github.com/giulianoc/CatraMMS/wiki/User-Registration">User registration</a></li>
-        <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Login">Login</a></li>
-      </ul>
+
+   1. [User **registration**](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
+   1. [**Login**](https://github.com/giulianoc/CatraMMS/wiki/Login)
     </details>
     <details><summary>Workflow Ingestion</summary>
       <ul>
