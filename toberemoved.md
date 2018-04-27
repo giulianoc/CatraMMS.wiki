@@ -1,7 +1,12 @@
-<details><summary>CLICK ME</summary>
+<details><summary>API</summary>
 <ul>
   <li>Coffee</li>
   <li>Tea</li>
   <li>Milk</li>
+  <ul>
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+  </ul>
 </ul>
 </details>
