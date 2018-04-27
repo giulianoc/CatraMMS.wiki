@@ -7,7 +7,7 @@
     </details>
     <details open><summary>Workflow Ingestion</summary>
 
-   1. [Add a **new Content**](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
+   1. Add a **new Content**
       1. [Pull](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
       1. [Push](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Push)
    1. [Retrieve the **status** of an ingestion](https://github.com/giulianoc/CatraMMS/wiki/Ingestion-Status)
