@@ -5,7 +5,7 @@
    1. [User **registration**](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
    1. [**Login**](https://github.com/giulianoc/CatraMMS/wiki/Login)
     </details>
-    <details open><summary>Workflow Ingestion</summary>
+    <details open><summary><b>Workflow Ingestion</b></summary>
 
    1. Add a **new Content**
       1. [Pull](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
