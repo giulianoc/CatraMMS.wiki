@@ -1,6 +1,6 @@
 <ul>
   <li><a href="https://github.com/giulianoc/CatraMMS/wiki/Home">Home</a></li>
-  <li>API</li>
+  <li><a href="https://github.com/giulianoc/CatraMMS/wiki/API">API</a></li>
   <ul>
     <details><summary>Registration</summary>
       <ul>
