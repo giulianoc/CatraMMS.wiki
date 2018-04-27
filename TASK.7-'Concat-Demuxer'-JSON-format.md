@@ -19,9 +19,6 @@
                     { "ReferenceMediaItemKey": 12 }
                 ],
 
-                // optional
-                "SourceFileName": "2523221.jpg",
-
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.

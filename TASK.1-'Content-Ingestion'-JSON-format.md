@@ -10,8 +10,8 @@
                 // mandatory in case of a pull (http/https/ftp/ftps/move/copy)
                 "SourceURL": "http://myhost/example.mp4",
 
-                // mandatory
-                "SourceFileName": "2523221.mp4",
+                // mandatory: extension of the file
+                "FileFormat": "mp4",
 
                 // optional. It is a unique name that a Customer can specify for the Content.
                 "UniqueName": "",

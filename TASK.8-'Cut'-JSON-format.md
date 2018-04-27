@@ -22,9 +22,6 @@
                 // mandatory 
                 "StartTimeInSeconds": 0.5,
 
-                // optional
-                "SourceFileName": "2523221.jpg",
-
                 // optional: EndTimeInSeconds or MaxFramesNumber have to be present
                 "EndTimeInSeconds": 3.5,
 

@@ -22,9 +22,6 @@
                 // mandatory 
                 "PeriodInSeconds": 2,
 
-                // optional
-                "SourceFileName": "2523221.jpg",
-
                 // optional. default is 0 
                 "StartTimeInSeconds": 1.5,
 

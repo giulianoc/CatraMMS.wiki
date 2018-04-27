@@ -9,7 +9,7 @@
         "Label": "...",
         "Type": "Content-Ingestion",
         "Parameters": {
-            "SourceFileName": "123456.mp4",
+            "FileFormat": "mp4",
             "userData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }                                                                                            

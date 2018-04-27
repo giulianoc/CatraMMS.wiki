@@ -16,9 +16,6 @@
                     { "ReferenceMediaItemKey": 12 }
                 ],
 
-                // optional
-                "SourceFileName": "2523221.mp4",
-
                 // optional. default is 3 
                 "DurationOfEachSlideInSeconds": 5,
 
