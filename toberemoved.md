@@ -1,12 +1,11 @@
-<details><summary>API</summary>
 <ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
+  <details><summary>Registration</summary>
   <ul>
     <li>Coffee</li>
     <li>Tea</li>
     <li>Milk</li>
   </ul>
+  </details>
+  <li>Tea</li>
+  <li>Milk</li>
 </ul>
-</details>
