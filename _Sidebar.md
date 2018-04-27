@@ -1,9 +1,7 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
 1. [API](https://github.com/giulianoc/CatraMMS/wiki/API) (Tutorial)
-<details><summary>Registration</summary>
    1. [User **registration**](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
    1. [**Login**](https://github.com/giulianoc/CatraMMS/wiki/Login)
-</details>
    1. [Add a **new Content**](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
    1. [Add **encoding profiles**](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
    1. [**Encode** a video](https://github.com/giulianoc/CatraMMS/wiki/Encode-video)
