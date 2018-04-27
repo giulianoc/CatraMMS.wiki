@@ -4,7 +4,7 @@
   <ul>
     <details><summary>Registration</summary>
       <ul>
-        <li>Coffee</li>
+        <li><a href="https://github.com/giulianoc/CatraMMS/wiki/User-Registration">User **registration**</a></li>
         <li>Tea</li>
         <li>Milk</li>
       </ul>
