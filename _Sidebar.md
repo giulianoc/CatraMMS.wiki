@@ -10,7 +10,7 @@
    1. [Add a **new Content**](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content)
    1. [Retrieve the **status** of an ingestion](https://github.com/giulianoc/CatraMMS/wiki/Ingestion-Status)
     </details>
-    <details open><summary>Workflow Ingestion</summary>
+    <details open><summary>Encoding</summary>
 
    1. [Add **encoding profiles**](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
    1. [**Encode** a video](https://github.com/giulianoc/CatraMMS/wiki/Encode-video)
