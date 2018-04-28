@@ -1,18 +1,19 @@
 ```javascript
 {
     "Type": "Workflow",
-    "Label": "...",
+    "Label": "My Workflow",
     "Variables": {
         "Title": "My Title of the content"
     },
     "Task": {
-        "Label": "...",
-        "Type": "Content-Ingestion",
+        "Label": "My Task",
+        "Type": "ContentIngestion",
         "Parameters": {
-            "FileFormat": "mp4",
+            "FileFormat": "mpg",
+            "ContentType": "video",
             "userData": { "MyData": "this is my data" },
             "Title": "${Title}"
-        }                                                                                            
-    }                                                                                                
-}                                              
+        }
+    }
+}
 ```
