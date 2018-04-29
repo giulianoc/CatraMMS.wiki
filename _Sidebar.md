@@ -1,5 +1,5 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
-1. [API](https://github.com/giulianoc/CatraMMS/wiki/API)
+1. [API v1](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
