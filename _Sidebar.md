@@ -31,6 +31,11 @@
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concatenate-videos-having-same-codecs)
    1. [Cut a video](https://github.com/giulianoc/CatraMMS/wiki/Cut-a-video)
     </details>
+    <details open><summary><b>Delivery</b></summary>
+
+   1. [Publish to be downloaded](https://github.com/giulianoc/CatraMMS/wiki/Publish-to-be-downloaded)
+   1. [FTP](https://github.com/giulianoc/CatraMMS/wiki/FTP)
+    </details>
     <details open><summary><b>Utilities</b></summary>
 
    1. [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
