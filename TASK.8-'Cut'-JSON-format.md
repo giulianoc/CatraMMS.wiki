@@ -9,8 +9,7 @@
         "Parameters": {
                 // mandatory
                 "References": [
-                    // mandatory. Just one Reference needed to identify the video by which
-                    // retrieve the Frame (screenshot).
+                    // mandatory. Just one Reference needed to identify the video to be cut.
                     // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
                     // In such a case, the System will automatically add the Reference... item using the key
                     // of the video by which this frame depend on.
