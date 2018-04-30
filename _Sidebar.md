@@ -7,6 +7,7 @@
     </details>
     <details open><summary><b>Workflow Ingestion</b></summary>
 
+   1. [Workflow](https://github.com/giulianoc/CatraMMS/wiki/Workflow)
     </details>
     <details open><summary><b>Add-Remove Content</b></summary>
 
