@@ -1,0 +1,7 @@
+* Remove a video from the MMS
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * Remove [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.15-Remove-JSON-format) (body of the POST)
+
+* Here follows some examples (body of the POST)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.26-Remove))
+   * add a new content and then remove it using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.27-Content-and-Remove))
