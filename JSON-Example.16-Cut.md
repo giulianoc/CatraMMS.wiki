@@ -14,7 +14,7 @@
             ],
             "StartTimeInSeconds": 1.0,
             "EndTimeInSeconds": 5.0,
-            "userData": { "MyData": "this is my data" },
+            "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
     }

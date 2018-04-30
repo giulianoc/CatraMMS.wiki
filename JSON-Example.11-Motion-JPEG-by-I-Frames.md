@@ -14,7 +14,7 @@
             ],
             "StartTimeInSeconds": 0.0,
             "MaxFramesNumber": 5,
-            "userData": { "MyData": "this is my data" },
+            "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
     }

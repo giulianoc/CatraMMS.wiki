@@ -18,7 +18,7 @@
                                         "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
                                         "FileFormat": "mp4",
                                         "ContentType": "video",
-                                        "userData": { "MyData": "this is my video data" },
+                                        "UserData": { "MyData": "this is my video data" },
                                         "Title": "${TitleOfVideo_1}"
                                 }
                         },
@@ -29,7 +29,7 @@
                                         "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
                                         "FileFormat": "mp4",
                                         "ContentType": "video",
-                                        "userData": { "MyData": "this is my video data" },
+                                        "UserData": { "MyData": "this is my video data" },
                                         "Title": "${TitleOfVideo_2}"
                                 }
                         }
@@ -39,7 +39,7 @@
                                 "Label": "My concat",
                                 "Type": "Concat-Demuxer",
                                 "Parameters": {
-                                        "userData": { "MyData": "this is my frame data" },
+                                        "UserData": { "MyData": "this is my frame data" },
                                         "Title": "${TitleOfConcatVideo}"
                                 },
                                 "OnSuccess": {
@@ -49,7 +49,7 @@
                                                 "Parameters": {
                                                         "StartTimeInSeconds": 1200.0,
                                                         "EndTimeInSeconds": 3000.0,
-                                                        "userData": { "MyData": "this is my frame data" },
+                                                        "UserData": { "MyData": "this is my frame data" },
                                                         "Title": "${TitleOfCutVideo}"
                                                 },
                                                 "OnSuccess": {

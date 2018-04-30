@@ -13,7 +13,7 @@
                 { "ReferenceMediaItemKey": 11 },
                 { "ReferenceMediaItemKey": 12 }
             ],
-            "userData": { "MyData": "this is my data" },
+            "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
     }

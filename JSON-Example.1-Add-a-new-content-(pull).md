@@ -11,7 +11,7 @@
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
             "FileFormat": "mp4",
-            "userData": { "MyData": "this is my data" },
+            "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
     }

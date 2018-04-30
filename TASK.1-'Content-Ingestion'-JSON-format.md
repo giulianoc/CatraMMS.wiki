@@ -21,7 +21,7 @@
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.
                 // The UserData are involved in searches as well
-                "userData": { },
+                "UserData": { },
 
                 // optional
                 "Title": "Maradona.mpg",

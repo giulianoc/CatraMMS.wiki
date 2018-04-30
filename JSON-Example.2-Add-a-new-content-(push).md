@@ -11,7 +11,7 @@
         "Parameters": {
             "FileFormat": "mpg",
             "ContentType": "video",
-            "userData": { "MyData": "this is my data" },
+            "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
     }

@@ -12,7 +12,7 @@
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
             "FileFormat": "mp4",
-            "userData": { "MyData": "this is my video data" },
+            "UserData": { "MyData": "this is my video data" },
             "Title": "${TitleOfVideo}"
         },
         "OnSuccess": {
@@ -22,7 +22,7 @@
                 "Parameters": {
                     "StartTimeInSeconds": 0.0,
                     "MaxFramesNumber": 5,
-                    "userData": { "MyData": "this is my frame data" },
+                    "UserData": { "MyData": "this is my frame data" },
                     "Title": "${TitleOfFrame}"
                 }
             }
