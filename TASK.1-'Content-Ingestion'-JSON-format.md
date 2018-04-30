@@ -13,7 +13,8 @@
                 // mandatory: extension of the file
                 "FileFormat": "mp4",
 
-                // optional. It is a unique name that a Customer can specify for the Content.
+                // optional. It is a unique name that a User can specify for the Content.
+                // This field has to be unique within a Workspace
                 "UniqueName": "",
 
                 // optional: it might contain any kind of user data (json format).
@@ -37,13 +38,6 @@
                 // optional
                 "FileSizeInBytes": null,
 
-                // optional: "systemDefault" or "customerDefault" or <custom name>
-                // if not present, "customerDefault" is used
-                "EncodingProfilesSet": "customerDefault",
-
-                // optional: "low", "default", "high"
-                "EncodingPriority": "low",
-
                 // optional
                 "ContentProviderName": "default",
 
@@ -60,11 +54,3 @@
    * video
    * audio
    * image
-* **EncodingProfilesSet**
-   * systemDefault
-   * customerDefault
-   * \<custom EncodingProfilesSet name\>: name associated by the customer to a set of encoding profiles
-* **EncodingPriority** (in case the selected Encoding Priority overcomes the * MaxEncodingPriority of the Customer, this one will be used)
-   * low
-   * medium
-   * high
