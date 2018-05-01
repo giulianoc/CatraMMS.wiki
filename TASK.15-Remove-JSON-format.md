@@ -4,7 +4,7 @@
         Label="...",
 
         // mandatory
-        "Type": "Remove",
+        "Type": "Remove-Content",
 
         "Parameters": {
                 // mandatory
