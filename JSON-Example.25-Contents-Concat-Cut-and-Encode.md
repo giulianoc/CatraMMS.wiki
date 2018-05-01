@@ -13,7 +13,7 @@
                 "Tasks": [
                         {
                                 "Label": "${TitleOfVideo_1}",
-                                "Type": "Content-Ingestion",
+                                "Type": "Add-Content",
                                 "Parameters": {
                                         "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
                                         "FileFormat": "mp4",
@@ -24,7 +24,7 @@
                         },
                         {
                                 "Label": "${TitleOfVideo_2}",
-                                "Type": "Content-Ingestion",
+                                "Type": "Add-Content",
                                 "Parameters": {
                                         "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
                                         "FileFormat": "mp4",

@@ -7,7 +7,7 @@
     },
     "Task": {
         "Label": "My Task",
-        "Type": "Content-Ingestion",
+        "Type": "Add-Content",
         "Parameters": {
             "FileFormat": "mpg",
             "ContentType": "video",

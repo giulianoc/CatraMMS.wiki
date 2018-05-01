@@ -7,7 +7,7 @@
     },
     "Task": {
         "Label": "My video",
-        "Type": "Content-Ingestion",
+        "Type": "Add-Content",
         "Parameters": {
             "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
             "FileFormat": "mp4",
