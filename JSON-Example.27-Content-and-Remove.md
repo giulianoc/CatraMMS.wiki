@@ -16,7 +16,7 @@
         },
         "OnSuccess": {
             "Task": {
-                "Type": "Remove",
+                "Type": "Remove-Content",
                 "Parameters": {
                 }
             }
