@@ -4,7 +4,7 @@
     "Label": "My Workflow...",
     "Task": {
         "Label": "my label ...",
-        "Type": "Remove",
+        "Type": "Remove-Content",
         "Parameters": {
             "References": [
                 { "ReferenceMediaItemKey": 11 }
