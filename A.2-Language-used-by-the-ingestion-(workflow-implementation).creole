@@ -31,8 +31,11 @@ __TASK__:
         },                                                                                                    
         "OnSuccess": {
             "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
-        },                                                                                                   
+        },
         "OnError": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },
+        "OnComplete": {
             "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
         }                                                                                                   
     }                                                                                                         
@@ -49,6 +52,9 @@ __GROUPOFTASKS__:
             "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
         },                                                                                                   
         "OnError": {
+            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        },                                                                                                   
+        "OnComplete": {
             "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
         }                                                                                                   
     }                                                                                                      
