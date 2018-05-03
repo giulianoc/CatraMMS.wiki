@@ -9,11 +9,18 @@
         "Parameters": {
                 // mandatory
                 "References": [
-                    // mandatory. Just one Reference needed to identify the video to be removed.
-                    // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
+                    // mandatory. One or more Reference needed to identify the videos (mediaItemKeys) or
+                    // the profiles (physicalPathKey) to be removed.
+                    // In case this task is placed inside an onSuccess event, 
+                    // the Reference... item can be omitted.
                     // In such a case, the System will automatically add the Reference... item using the key
-                    // of the video by which this frame depend on.
-                    // As reference can be used "ReferenceMediaItemKey", "ReferenceUniqueName" or "ReferencePhysicalPathKey"
+                    // of the video or the profile by which this task depend on.
+                    // As reference can be used "ReferenceMediaItemKey", "ReferenceUniqueName" or 
+                    // "ReferencePhysicalPathKey".
+                    // In case this task depend on one or more tasks generating videos, the videos will be 
+                    // removed.
+                    // In case this task depend on one or more tasks generating profiles (i.e. Encode Task),
+                    // the profiles will be removed.
 
                     { "ReferenceMediaItemKey": 11 }
                 ]
