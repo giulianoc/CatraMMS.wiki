@@ -42,6 +42,7 @@ __TASK__:
 
 __GROUPOFTASKS__:
     {
+        // mandatory: parallel or sequential
         "ExecutionType": "parallel",
         "Tasks": [
             __TASK__,
