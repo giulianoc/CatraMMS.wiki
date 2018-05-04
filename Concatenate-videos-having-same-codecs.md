@@ -6,3 +6,5 @@
    * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.14-Concat-Demuxer))
    * add several contents and their concatenation using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.15-Contents-and-Concatenation))
    * add two new contents, concat, cut and encode it using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.25-Contents-Concat-Cut-and-Encode))
+   * add two new contents, concat, cut and encode it using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.25-Contents-Concat-Cut-and-Encode))
+   * add two new contents, concat, cut and encode it using the same workflow. The temporary files (the initial two sources and the concat file) will be removed ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.29-Contents-Concat-Cut-Encode-and-Remove))
