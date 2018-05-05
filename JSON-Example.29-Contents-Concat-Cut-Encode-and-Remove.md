@@ -8,80 +8,82 @@
         "TitleOfConcatVideo": "My Title of the concat video content",
         "TitleOfCutVideo": "My Title of the concat video content"
     },  
-    "GroupOfTasks": {
-        "ExecutionType": "parallel",
-        "Tasks": [
-            {           
-                "Label": "${TitleOfVideo_1}",
-                "Type": "Add-Content",
-                "Parameters": { 
-                    "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
-                    "FileFormat": "mp4",
-                    "ContentType": "video",
-                    "UserData": { "MyData": "this is my video data" },
-                    "Title": "${TitleOfVideo_1}" 
-                }               
-            },          
-            {           
-                "Label": "${TitleOfVideo_2}",
-                "Type": "Add-Content",
-                "Parameters": { 
+    "Task": {
+        "Type": "GroupOfTasks",
+        "Parameters": { 
+			"ExecutionType": "parallel",
+			"Tasks": [
+				{           
+					"Label": "${TitleOfVideo_1}",
+					"Type": "Add-Content",
+					"Parameters": { 
+						"SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
+						"FileFormat": "mp4",
+						"ContentType": "video",
+						"UserData": { "MyData": "this is my video data" },
+						"Title": "${TitleOfVideo_1}" 
+					}               
+				},          
+				{           
+					"Label": "${TitleOfVideo_2}",
+					"Type": "Add-Content",
+					"Parameters": { 
                             "SourceURL": "http://mediaww.rsi.ch/rsi/unrestricted/2018/04/16/2560539.mp4",
-                    "FileFormat": "mp4",
-                    "ContentType": "video",
-                    "UserData": { "MyData": "this is my video data" },
-                    "Title": "${TitleOfVideo_2}" 
-                }               
-            }
-        ],
-        "OnSuccess": {
-            "GroupOfTasks": {
-                "ExecutionType": "sequential",
-                "Tasks": [
-                    {
-                        "Label": "My concat",
-                        "Type": "Concat-Demuxer",
-                        "Parameters": {
-                            "UserData": { "MyData": "this is my frame data" },
-                            "Title": "${TitleOfConcatVideo}"
-                        },
-                        "OnSuccess": {
-                            "GroupOfTasks": {
-                                "ExecutionType": "sequential",
-                                "Tasks": [
-                                    {
-                                        "Label": "My cut",
-                                        "Type": "Cut",
-                                        "Parameters": {
-                                            "StartTimeInSeconds": 1200.0,
-                                            "EndTimeInSeconds": 3000.0,
-                                            "UserData": { "MyData": "this is my frame data" },
-                                            "Title": "${TitleOfCutVideo}"
-                                        },
-                                        "OnSuccess": {
-                                            "Task": {
-                                                "Label": "my encode",
-                                                "Type": "Encode",
-                                                "Parameters": {
-                                                    "EncodingPriority": "Low",
-                                                    "EncodingProfilesSetLabel": "Sport"
-                                                }
-                                            }
-                                        }
-                                    },
-                                    {
-                                        "Label": "Remove of the concat content",
-                                        "Type": "Remove-Content",
-                                        "Parameters": {
-                                        }
-                                    }
-                                ]
-                            }
-                        }
-                    },
-                    {
-                        "Label": "Remove of the first two source contents",
-                        "Type": "Remove-Content",
+						"FileFormat": "mp4",
+						"ContentType": "video",
+						"UserData": { "MyData": "this is my video data" },
+						"Title": "${TitleOfVideo_2}" 
+					}               
+				}
+			],
+			"OnSuccess": {
+				"GroupOfTasks": {
+					"ExecutionType": "sequential",
+					"Tasks": [
+						{
+							"Label": "My concat",
+							"Type": "Concat-Demuxer",
+							"Parameters": {
+								"UserData": { "MyData": "this is my frame data" },
+								"Title": "${TitleOfConcatVideo}"
+							},
+							"OnSuccess": {
+								"GroupOfTasks": {
+									"ExecutionType": "sequential",
+									"Tasks": [
+										{
+											"Label": "My cut",
+											"Type": "Cut",
+											"Parameters": {
+												"StartTimeInSeconds": 1200.0,
+												"EndTimeInSeconds": 3000.0,
+												"UserData": { "MyData": "this is my frame data" },
+												"Title": "${TitleOfCutVideo}"
+											},
+											"OnSuccess": {
+												"Task": {
+													"Label": "my encode",
+													"Type": "Encode",
+													"Parameters": {
+														"EncodingPriority": "Low",
+														"EncodingProfilesSetLabel": "Sport"
+													}
+												}
+											}
+										},
+										{
+											"Label": "Remove of the concat content",
+											"Type": "Remove-Content",
+											"Parameters": {
+											}
+										}
+									]
+								}
+							}
+						},
+						{
+							"Label": "Remove of the first two source contents",
+							"Type": "Remove-Content",
                         "Parameters": {
                         }
                     }

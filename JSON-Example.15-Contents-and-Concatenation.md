@@ -7,31 +7,34 @@
         "TitleOfVideo_2": "My Title of the video_2 content",
         "TitleOfConcatVideo": "My Title of the concat video content"
     },
-    "GroupOfTasks": {
-        "ExecutionType": "parallel",
+    "Task": {
+		"Type": "GroupOfTasks",
+		"Parameters": {
+			"ExecutionType": "parallel",
 
-        "Tasks": [
-            {
-                "Label": "...",
-                "Type": "Add-Content",
-                "Parameters": {
-                    "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
-                    "FileFormat": "mp4",
-                    "UserData": { "MyData": "this is my video data" },
-                    "Title": "${TitleOfVideo_1}"
-                }
-            },
-            {
-                "Label": "...",
-                "Type": "Add-Content",
-                "Parameters": {
-                    "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
-                    "FileFormat": "mp4",
-                    "userData": { "MyData": "this is my video data" },
-                    "Title": "${TitleOfVideo_2}"
-                }
-            }
-        ],
+			"Tasks": [
+				{
+					"Label": "...",
+					"Type": "Add-Content",
+					"Parameters": {
+						"SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
+						"FileFormat": "mp4",
+						"UserData": { "MyData": "this is my video data" },
+						"Title": "${TitleOfVideo_1}"
+					}
+				},
+				{
+					"Label": "...",
+					"Type": "Add-Content",
+					"Parameters": {
+						"SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
+						"FileFormat": "mp4",
+						"userData": { "MyData": "this is my video data" },
+						"Title": "${TitleOfVideo_2}"
+					}
+				}
+			]
+		},
         "OnSuccess": {
             "Task": {
                 "Type": "Concat-Demuxer",
