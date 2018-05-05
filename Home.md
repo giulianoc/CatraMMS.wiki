@@ -4,7 +4,7 @@ Welcome to the CatraMMS wiki!
 
 CatraMMS, Media Management System, is a platform by which it is possible to ingest, process, encode and deliver media contents.
 
-The platform is already available in the cloud at [mms.catrasoft.cloud](https://mms.catrasoft.cloud).
+The platform is already available in the cloud and the API are available throgh the URL **https://mms-api.catrasoft.cloud/catramms/v1/...**.
 
 Media content might be a video, an audio, an image, a playlist.
 
