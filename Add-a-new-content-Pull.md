@@ -4,7 +4,7 @@ The Pull option means the binary of the content is downloaded by the MMS. The pr
 * A resume might be used in case the download fails for any reason. Moreover a number of retries is used in case of network issues.
 
 References:
-* the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to add a new content (HTTP POST)
+* the [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) to add a new content (HTTP POST)
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-Add-Content-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)

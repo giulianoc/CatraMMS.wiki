@@ -1,5 +1,5 @@
 * Generate a Motion JPEG video by Periodical Frames of a video
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Motion JPEG by Periodical-Frames [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.5-'Motion-JPEG-by-Periodical-Frames'-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)

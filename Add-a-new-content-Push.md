@@ -8,7 +8,7 @@ The Push option consists of two steps:
 1. Second, the binary (video, audio, image) is uploaded into the MMS having as URL parameter the reference returned by the previous step
 
 References:
-* the [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) to ingest the metadata (step nr. 1) (HTTP POST)
+* the [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) to ingest the metadata (step nr. 1) (HTTP POST)
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-Add-Content-JSON-format) (body of the POST)
 * Here follows some examples (body of the POST)
    * ([JSON Example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.2-Add-a-new-content-(push)))

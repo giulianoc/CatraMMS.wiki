@@ -1,5 +1,5 @@
 * This task just sends an email. It can be used as a notification of the success or failure of a task
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * EMail-Notification [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.14-'EMail'-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)

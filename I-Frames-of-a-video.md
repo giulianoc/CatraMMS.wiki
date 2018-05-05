@@ -1,5 +1,5 @@
 * Generate all the I-Frames of a video and add them into MMS
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * I-Frames [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.4-'I-Frames'-JSON-format) (body of the POST)
 
 Here follows some examples (body of the POST)

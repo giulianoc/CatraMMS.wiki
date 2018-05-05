@@ -1,5 +1,5 @@
 * Cut a video and add the new generated video into the MMS
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Cut [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.8-'Cut'-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)

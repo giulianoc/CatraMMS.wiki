@@ -1,5 +1,5 @@
 * Remove a video from the MMS
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Ingestion:-a-new-Command) (HTTP POST)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Remove [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.15-Remove-JSON-format) (body of the POST)
 
 * Here follows some examples (body of the POST)
