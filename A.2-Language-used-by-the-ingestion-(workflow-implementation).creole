@@ -19,8 +19,11 @@ __WORKFLOW__:
 
 __TASK__:
     {                                                                                                 
-        "Label": "name of the task",                                            
-        "Type": "One of the types defined by CatraMMS",
+        "Label": "name of the task",    
+             
+        // One of the types defined by CatraMMS, i.e.: Add-Content, Encode, Concat-Demux, Cut, EMail-Notification, ...
+        "Type": "...",
+
         "Parameters": {
             .....                                                                             
         },                                                                                                    
@@ -35,7 +38,7 @@ __TASK__:
         }                                                                                                   
     }                                                                                                         
 
-A special 'Type' of a Task is "GroupOfTasks", in this case Task will be:
+// A special 'Type' of a Task is "GroupOfTasks", in this case Task will be:
 "Task": {
     "Type": "GroupOfTasks",
     "Parameters": {
