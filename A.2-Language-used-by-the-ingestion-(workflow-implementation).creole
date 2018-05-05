@@ -7,11 +7,6 @@ __WORKFLOW__:
         // optional, default is Workflow
         "Type": "Workflow",
    
-        // optional, default is true
-        // it specifies if it is allowed duplication of the Label.
-        // This is in case it is forbidden the running of a Workflow two times 
-        "LabelDuplication": true,                                                                                      
-                 
         // any variable defined here can be used (${VarName1}) in any task                                                                                             
 	"Variables": {  
 	    "VarName1": "value 1",
@@ -19,44 +14,48 @@ __WORKFLOW__:
 	    ...
 	},
 
-        "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+        "Task": __TASK__
     }
 
 __TASK__:
     {                                                                                                 
         "Label": "name of the task",                                            
-        "Type": "One of the types defined by CatraMMS",                                                                       
+        "Type": "One of the types defined by CatraMMS",
         "Parameters": {
             .....                                                                             
         },                                                                                                    
         "OnSuccess": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         },
         "OnError": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         },
         "OnComplete": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         }                                                                                                   
     }                                                                                                         
 
-__GROUPOFTASKS__:
-    {
+A special 'Type' of a Task is "GroupOfTasks", in this case Task will be:
+"Task": {
+    "Type": "GroupOfTasks",
+    "Parameters": {
         // mandatory: parallel or sequential
         "ExecutionType": "parallel",
+
         "Tasks": [
             __TASK__,
             __TASK__
             ...
         ],                                                                                                         
         "OnSuccess": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         },                                                                                                   
         "OnError": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         },                                                                                                   
         "OnComplete": {
-            "Task": __TASK__ or "GroupOfTasks": __GROUPOFTASKS__
+            "Task": __TASK__
         }                                                                                                   
-    }                                                                                                      
+    }
+}                                                                                                      
 ```
