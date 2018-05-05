@@ -38,7 +38,7 @@
     </details>
     <details open><summary><b>Delivery</b></summary>
 
-   1. [Publish to be downloaded](https://github.com/giulianoc/CatraMMS/wiki/Publish-to-be-downloaded)
+   1. [Download of a Content/Profile](https://github.com/giulianoc/CatraMMS/wiki/Download-of-a-content)
    1. [FTP](https://github.com/giulianoc/CatraMMS/wiki/FTP)
     </details>
     <details open><summary><b>Utilities</b></summary>
