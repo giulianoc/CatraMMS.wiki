@@ -21,9 +21,11 @@ __TASK__:
     {                                                                                                 
         "Label": "name of the task",    
              
-        // One of the types defined by CatraMMS, i.e.: Add-Content, Encode, Concat-Demux, Cut, EMail-Notification, ...
+        // One of the types defined by CatraMMS, i.e.: Add-Content, Encode,
+        // Concat-Demux, Cut, EMail-Notification, ...
         "Type": "...",
 
+        // The parameters depend on the Type of Task
         "Parameters": {
             .....                                                                             
         },                                                                                                    
