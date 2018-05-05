@@ -13,7 +13,7 @@
         "Parameters": { 
 			"ExecutionType": "parallel",
 			"Tasks": [
-				{           
+				{
 					"Label": "${TitleOfVideo_1}",
 					"Type": "Add-Content",
 					"Parameters": { 
@@ -35,9 +35,12 @@
 						"Title": "${TitleOfVideo_2}" 
 					}               
 				}
-			],
-			"OnSuccess": {
-				"GroupOfTasks": {
+			]
+		},
+		"OnSuccess": {
+			"Task": {
+				"Type": "GroupOfTasks",
+				"Parameters": {
 					"ExecutionType": "sequential",
 					"Tasks": [
 						{
@@ -48,46 +51,50 @@
 								"Title": "${TitleOfConcatVideo}"
 							},
 							"OnSuccess": {
-								"GroupOfTasks": {
-									"ExecutionType": "sequential",
-									"Tasks": [
-										{
-											"Label": "My cut",
-											"Type": "Cut",
-											"Parameters": {
-												"StartTimeInSeconds": 1200.0,
-												"EndTimeInSeconds": 3000.0,
-												"UserData": { "MyData": "this is my frame data" },
-												"Title": "${TitleOfCutVideo}"
-											},
-											"OnSuccess": {
-												"Task": {
-													"Label": "my encode",
-													"Type": "Encode",
-													"Parameters": {
-														"EncodingPriority": "Low",
-														"EncodingProfilesSetLabel": "Sport"
+								"Task": {
+									"Type": "GroupOfTasks",
+									"Parameters": {
+										"ExecutionType": "sequential",
+										"Tasks": [
+											{
+												"Label": "My cut",
+												"Type": "Cut",
+												"Parameters": {
+													"StartTimeInSeconds": 1200.0,
+													"EndTimeInSeconds": 3000.0,
+													"UserData": { "MyData": "this is my frame data" },
+													"Title": "${TitleOfCutVideo}"
+												},
+												"OnSuccess": {
+													"Task": {
+														"Label": "my encode",
+														"Type": "Encode",
+														"Parameters": {
+															"EncodingPriority": "Low",
+															"EncodingProfilesSetLabel": "Sport"
+														}
 													}
 												}
+											},
+											{
+												"Label": "Remove of the concat content",
+												"Type": "Remove-Content",
+												"Parameters": {
+												}
 											}
-										},
-										{
-											"Label": "Remove of the concat content",
-											"Type": "Remove-Content",
-											"Parameters": {
-											}
-										}
-									]
+										]
+									}
 								}
 							}
 						},
 						{
 							"Label": "Remove of the first two source contents",
 							"Type": "Remove-Content",
-                        "Parameters": {
-                        }
-                    }
-                ]
+							"Parameters": {
+							}
+						}
+					]
+				}
             }
         },
         "OnComplete": {
