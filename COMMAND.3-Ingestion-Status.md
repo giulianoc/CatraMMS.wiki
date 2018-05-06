@@ -2,7 +2,7 @@
 This command is used to retrieve information about an ingestion.
 
 ## URI
-/catramms/ingestion/:IngestionRootKey
+/catramms/ingestion/:IngestionRootKey/[:IngestionJobKey]
 
 ## Method 
 GET
@@ -12,7 +12,7 @@ GET
 * IngestionRootKey=[number] example: IngestionRootKey=12
 
 ### Optional
-None
+* IngestionJobKey=[number] example: IngestionJobKey=543
 
 ## Payload Data
 None
