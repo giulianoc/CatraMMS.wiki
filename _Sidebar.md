@@ -21,7 +21,7 @@
     <details open><summary><b>Encoding (video-audio-image)</b></summary>
 
    1. [Add encoding profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
-   1. [Encode](https://github.com/giulianoc/CatraMMS/wiki/Encode-video)
+   1. [Encode](https://github.com/giulianoc/CatraMMS/wiki/Encode)
     </details>
     <details open><summary><b>Concat & Cut</b></summary>
 
