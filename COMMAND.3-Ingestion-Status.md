@@ -2,7 +2,7 @@
 This command is used to retrieve information about an ingestion.
 
 ## URI
-/catramms/ingestion/:IngestionRootKey/[:IngestionJobKey]
+/catramms/v1/ingestion/:IngestionRootKey/[:IngestionJobKey]
 
 ## Method 
 GET
