@@ -22,14 +22,15 @@
         //   the MaxEncodingPriority of the Workspace will be used.
         "EncodingPriority": "Low",
 
-        // mandatory: just one, EncodingProfilesSetKey, EncodingProfilesSetLabel or EncodingProfileKey 
-        // has to be present.
+        // mandatory: just one, EncodingProfilesSetKey, EncodingProfilesSetLabel,
+        //    EncodingProfileKey or EncodingProfileLabel has to be present.
         //      EncodingProfilesSetLabel or EncodingProfilesSetKey will refer a set of profiles, 
         //            so several encodings will be generated.
-        //      EncodingProfileKey will represent just one profile
+        //      EncodingProfileLabel or EncodingProfileKey will represent just one profile
         "EncodingProfilesSetLabel": "Sport",
         "EncodingProfilesSetKey": 1,
-        "EncodingProfileKey": 1
+        "EncodingProfileKey": 1,
+        "EncodingProfileLabel": "Profile Logo"
     }
 }
 ```
