@@ -3,7 +3,7 @@
 * Return the API Key to be used to call the MMS APIs
 
 ## URI
-/catramms/user/:UserKey/:ConfirmationCode
+/catramms/v1/user/:UserKey/:ConfirmationCode
 
 ## Method 
 PUT
