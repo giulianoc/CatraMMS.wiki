@@ -8,7 +8,7 @@
     <details open><summary><b>Workflow Ingestion</b></summary>
 
    1. [Workflow](https://github.com/giulianoc/CatraMMS/wiki/Workflow)
-   1. [Retrieve the status of an ingestion](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.3-Ingestion-Status)
+   1. [Status of an ingestion](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.3-Ingestion-Status)
     </details>
     <details open><summary><b>Add-Remove Content</b></summary>
 
@@ -16,7 +16,7 @@
       1. [Pull](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
       1. [Push](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Push)
    1. [Remove a Content](https://github.com/giulianoc/CatraMMS/wiki/Remove-content)
-   1. [Retrieve information about the contents saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Remove-content)
+   1. [List contents saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Command.7-Retrieve-information-about-the-contents-saved-into-MMS)
     </details>
     <details open><summary><b>Encoding</b></summary>
 
