@@ -28,7 +28,11 @@
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concatenate-videos-having-same-codecs)
    1. [Cut a video](https://github.com/giulianoc/CatraMMS/wiki/Cut-a-video)
     </details>
-    <details open><summary><b>Frame Processing</b></summary>
+    <details open><summary><b>Overlay</b></summary>
+
+   1. [Overlay an Image on a Video](https://github.com/giulianoc/CatraMMS/wiki/Overlay-Image-on-Video)
+    </details>
+    <details close><summary><b>Frame Processing</b></summary>
 
    1. [Frame of a video](https://github.com/giulianoc/CatraMMS/wiki/Frame-of-a-video)
    1. [Periodical Frames of a video](https://github.com/giulianoc/CatraMMS/wiki/Periodical-Frames-of-a-video)
