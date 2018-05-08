@@ -4,8 +4,6 @@ This command is used to retrieve information about the contents saved into the M
 ## URI
 catramms/v1/content?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
 
-catramms/v1/content?start=0&rows=1&cotentType=image&startIngestionDate=2018-04-26T07:19:11Z&endIngestionDate=2018-04-26T07:20:11Z
-
 ## Method 
 POST
 
@@ -14,25 +12,72 @@ POST
 None
 
 ### Optional
-[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
+* start=[number starting from 0]
+example: start=20
+* rows=[number]
+example: rows=10
+* contentType=[string: video, audio or image]
+example: contentType=video
+* startIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
+example: startIngestionDate=2018-04-26T07:19:11Z
+* endIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
+example: endIngestionDate=2018-04-27T07:19:11Z
 
 ## Payload Data
 See the JSON format of the command it is ingesting
 
 ## Success Response
 ### Code
-201 Created
+200 OK
 ### Content
-The API returns the identifiers (Keys) and labels about the 'workflow' and every single task just added in the ingestion queue.
+The API returns information about the contents satisfying the conditions identified by the URL parameters.
 ```javascript
-{ 
-    "workflow": { "ingestionRootKey": 8, "label": "..." }, 
-    "tasks": [
-        { "ingestionJobKey": 16, "label": "..." }, 
-        { "ingestionJobKey": 17, "label": "..." }, 
-        { "ingestionJobKey": 18, "label": "..." },
-        ... 
-    ]
+{
+	"requestParameters" : 
+	{
+		"rows" : 1,
+		"start" : 0
+	},
+	"response" : 
+	{
+		"mediaItems" : 
+		[
+			{
+				"contentType" : "Video",
+				"ingester" : null,
+				"ingestionDate" : "2018-04-26T07:20:08Z",
+				"keywords" : null,
+				"mediaItemKey" : 141,
+				"profiles" : 
+				[
+					{
+						"creationDate" : "2018-04-26T07:20:08Z",
+						"encodingProfileKey" : null,
+						"physicalPathKey" : 186,
+						"sizeInBytes" : 383631
+					}
+				],
+				"providerName" : "default",
+				"title" : "My Title of the video content",
+				"videoDetails" : 
+				{
+					"audioBitRate" : 83050,
+					"audioChannels" : 1,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 551193,
+					"durationInMilliSeconds" : 5000,
+					"videoAvgFrameRate" : "30/1",
+					"videoBitRate" : 465641,
+					"videoCodecName" : "h264",
+					"videoHeight" : 320,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 560
+				}
+			}
+		],
+		"numFound" : 91
+	}
 }
 ```
 
@@ -43,6 +88,5 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
-* contentMetadata.json is a file containing the metadata about the Workflow and related tasks using the [language](https://github.com/giulianoc/CatraMMS/wiki/A.2-Language-used-by-the-ingestion-(workflow-implementation)).
 
-`curl -k -v -X POST -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @contentMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/ingestion`
+`curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP  "https://mms-api.catrasoft.cloud/catramms/v1/content?start=0&rows=1&contentType=video&startIngestionDate=2018-04-26T07:19:11Z&endIngestionDate=2018-04-26T07:20:11Z"`
