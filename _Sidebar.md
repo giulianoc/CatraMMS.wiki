@@ -18,10 +18,10 @@
    1. [Remove a Content](https://github.com/giulianoc/CatraMMS/wiki/Remove-content)
    1. [Information about the contents saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Command.7-Retrieve-information-about-the-contents-saved-into-MMS)
     </details>
-    <details open><summary><b>Encoding</b></summary>
+    <details open><summary><b>Encoding (video-audio-image)</b></summary>
 
    1. [Add encoding profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
-   1. [Encode video-audio-image](https://github.com/giulianoc/CatraMMS/wiki/Encode-video)
+   1. [Encode](https://github.com/giulianoc/CatraMMS/wiki/Encode-video)
     </details>
     <details open><summary><b>Concat & Cut</b></summary>
 
