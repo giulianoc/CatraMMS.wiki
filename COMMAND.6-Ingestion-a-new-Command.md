@@ -2,7 +2,7 @@
 This command is used to execute any kind of ingestion into the CatraMMS.
 
 ## URI
-/catramms/ingestion
+/catramms/v1/ingestion
 
 ## Method 
 POST
