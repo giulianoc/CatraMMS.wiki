@@ -28,7 +28,7 @@ See the JSON format for the appropriate 'Profiles Set'
 ### Code
 201 Created
 ### Content
-The API returns the identifiers (Keys) and name about the 'workflow' and every single task just added in the ingestion queue.
+The API returns the identifiers (Keys) and name of the profiles.
 ```javascript
 { 
     "encodingProfilesSet": { "encodingProfilesSetKey": 8, "label": "..." }, 
