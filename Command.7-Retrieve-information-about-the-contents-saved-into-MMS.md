@@ -2,7 +2,7 @@
 This command is used to retrieve information about the contents saved into the MMS repository.
 
 ## URI
-catramms/v1/content?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
+catramms/v1/content/[:mediaItemKey]/?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
 
 ## Method 
 POST
@@ -12,6 +12,8 @@ POST
 None
 
 ### Optional
+* mediaItemKey=[number]
+   * example: mediaItemKey=123
 * start=[number starting from 0]
    * default: 0
    * example: start=20
@@ -37,8 +39,12 @@ The API returns information about the contents satisfying the conditions identif
 {
 	"requestParameters" : 
 	{
+		"contentType" : "Video",
+		"endIngestionDate" : "2018-04-26T07:20:11Z",
+		"mediaItemKey" : 141,
 		"rows" : 1,
-		"start" : 0
+		"start" : 0,
+		"startIngestionDate" : "2018-04-26T07:19:11Z"
 	},
 	"response" : 
 	{
