@@ -13,8 +13,8 @@
         {
             "Label": "Profile_2",
             "format": "PNG",
-            "width": 200,
-            "height": 300,
+            "width": 40,
+            "height": 50
             "aspectRatio": true,
             "interlaceType": "NoInterlace"
         }
