@@ -13,15 +13,17 @@ None
 
 ### Optional
 * start=[number starting from 0]
-example: start=20
+   * default: 0
+   * example: start=20
 * rows=[number]
-example: rows=10
+   * default: 10
+   * example: rows=10
 * contentType=[string: video, audio or image]
-example: contentType=video
+   * example: contentType=video
 * startIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
-example: startIngestionDate=2018-04-26T07:19:11Z
+   * example: startIngestionDate=2018-04-26T07:19:11Z
 * endIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
-example: endIngestionDate=2018-04-27T07:19:11Z
+   * example: endIngestionDate=2018-04-27T07:19:11Z
 
 ## Payload Data
 See the JSON format of the command it is ingesting
