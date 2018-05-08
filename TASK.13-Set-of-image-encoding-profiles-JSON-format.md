@@ -18,7 +18,9 @@
             "height": 300,
 
             // mandatory
-            "aspectRatio": true,
+            // if aspectRatio is true the proportion are not mantained
+            // if aspectRatio is false the proportion are mantained
+            "aspectRatio": false,
 
             // mandatory: NoInterlace, LineInterlace, PlaneInterlace, PartitionInterlace
             "interlaceType": "NoInterlace"
