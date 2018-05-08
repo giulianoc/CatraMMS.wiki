@@ -35,6 +35,12 @@ to one content using just one command.
 
 ## Image Encoding profiles
 
+* Add an image encoding profile into MMS
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/Command.8-Add-profile) (HTTP PUT)
+   * Image encoding profile [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.18-Image-encoding-profile-JSON-format) (body of the PUT)
+   * Examples (body of the PUT)
+      * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.32-Image-Profile))
+
 * Add a set of image encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.1-Add-Profiles-Set-Command) (HTTP PUT)
    * Set of image encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.13-Set-of-image-encoding-profiles-JSON-format) (body of the PUT)
