@@ -1,0 +1,8 @@
+{
+    "Label": "Profile_1",
+    "fileFormat": "mp4",
+    "audio": {
+        "codec": "aac",
+        "kBitRate": 64
+    }
+}
