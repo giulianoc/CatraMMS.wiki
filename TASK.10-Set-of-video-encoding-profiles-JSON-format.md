@@ -4,6 +4,7 @@
     "Label": "Sport",
 
     "profiles": [
+https://github.com/giulianoc/CatraMMS/wiki/TASK.16-Video-encoding-profile-JSON-format
         {
             // mandatory
             "Label": "Sport",
