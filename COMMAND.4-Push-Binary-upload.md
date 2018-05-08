@@ -2,7 +2,7 @@
 This API is used to upload the Binary into the MMS.
 
 ## URI
-/catramms/binary/:ingestionJobKey
+/catramms/v1/binary/:ingestionJobKey
 
 ## Method 
 POST
