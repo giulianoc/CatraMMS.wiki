@@ -4,9 +4,9 @@ In case the set of profiles is already present, this one will be updated.
 Same, in case a single profile is already present, this one will be updated.
 
 ## URI
-* /catramms/profilesSet/video to add a set of video profiles
-* /catramms/profilesSet/audio to add a set of audio profiles
-* /catramms/profilesSet/image to add a set of image profiles
+* /catramms/v1/profilesSet/video to add a set of video profiles
+* /catramms/v1/profilesSet/audio to add a set of audio profiles
+* /catramms/v1/profilesSet/image to add a set of image profiles
 
 ## Method 
 PUT
