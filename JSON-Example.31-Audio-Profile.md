@@ -1,4 +1,4 @@
-'''javascript
+```javascript
 {
     "Label": "Profile_1",
     "fileFormat": "mp4",
@@ -7,4 +7,4 @@
         "kBitRate": 64
     }
 }
-'''
+```
