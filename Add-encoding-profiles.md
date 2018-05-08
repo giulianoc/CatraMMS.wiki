@@ -5,6 +5,8 @@ This section describes how Encoding Profiles can be added into MMS.
 It is possible to add a single encoding profile as well as a set of profiles and apply the entire set of profiles 
 to one content using just one command.
 
+## Video Encoding profiles
+
 * Add a set of video encoding profiles into MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.1-Add-Profiles-Set-Command) (HTTP POST)
    * Set of video encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format) (body of the POST)
