@@ -15,7 +15,7 @@
             "format": "PNG",
             "width": 40,
             "height": 50
-            "aspectRatio": true,
+            "aspectRatio": false,
             "interlaceType": "NoInterlace"
         }
     ]
