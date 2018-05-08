@@ -1,0 +1,18 @@
+```javascript
+{
+    "Label": "Profile_1",
+    "fileFormat": "mp4",
+    "video": {
+        "codec": "libx264",
+        "profile": "high",
+        "width": 720,
+        "height": 480,
+        "kBitRate": 256,
+        "twoPasses": true
+    },
+    "audio": {
+        "codec": "aac",
+        "kBitRate": 64
+    }
+}
+```
