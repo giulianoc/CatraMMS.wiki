@@ -1,4 +1,4 @@
-* Encode a video using a set of profiles already present in MMS
+* Encode a video, audio or image using a set of profiles already present in MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Encode [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.12-Encode-JSON-format) (body of the POST)
 
