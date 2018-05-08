@@ -2,7 +2,9 @@
 This command is used to retrieve information about the contents saved into the MMS repository.
 
 ## URI
-/catramms/ingestion
+catramms/v1/content?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
+
+catramms/v1/content?start=0&rows=1&cotentType=image&startIngestionDate=2018-04-26T07:19:11Z&endIngestionDate=2018-04-26T07:20:11Z
 
 ## Method 
 POST
@@ -12,7 +14,7 @@ POST
 None
 
 ### Optional
-None
+[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
 
 ## Payload Data
 See the JSON format of the command it is ingesting
