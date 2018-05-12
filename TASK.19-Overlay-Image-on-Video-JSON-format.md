@@ -1,7 +1,7 @@
 ```javascript
 "Task": {
         // optional
-        Label="...",
+        Label="Overlay X",
 
         // mandatory
         "Type": "Overlay-Image-On-Video",
@@ -9,15 +9,25 @@
         "Parameters": {
                 // mandatory
                 "References": [
-                    // mandatory. Two References needed to identify the Image and the Video needed for the Overlay.
+                    // mandatory. Two References needed to identify the Image and the Video.
                     // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
                     // In such a case, the System will automatically add the Reference... item using the key
-                    // of the video and the key of the Image by which the Overlay depend on.
+                    // of the video and the key of the Image by which the Overlay has to depend on.
                     // As reference can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
 
                     { "ReferenceMediaItemKey": 11 },
                     { "ReferenceMediaItemKey": 12 }
                 ],
+
+                // mandatory: the below parameters specify the X and Y in pixel where the image
+                //    has to be overlayed on the video.
+                //    It is possible to specify also a formula using the following variables:
+                //        video_width: width in pixel of the video
+                //        video_height: height in pixel of the video
+                //        image_width: width in pixel of the image
+                //        image_height: height in pixel of the image
+                "imagePosition_X_InPixel": "video_width-image_width-10",                                  
+                "imagePosition_Y_InPixel": "video_height-image_height-10",                                
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
