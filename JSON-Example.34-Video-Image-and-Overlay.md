@@ -22,12 +22,12 @@
                         "UserData": { "MyData": "this is my video data" },                                    
                         "Title": "${TitleOfVideo_1}"                                                          
                     }                                                                                         
-                },                                                                                            
+                },                                                                     
                 {                                                                                             
                     "Label": "${TitleOfImage_1}",                                                             
                     "Type": "Add-Content",                                                                    
                     "Parameters": {                                                                           
-                        "SourceURL": "copy:///home/mms/catramms/CatraMMS/samples/free-logo.jpg",       
+                        "SourceURL": "copy:///home/mms/catramms/CatraMMS/samples/free-logo.jpg",              
                         "FileFormat": "jpg",                                                                  
                         "ContentType": "image",                                                               
                         "UserData": { "MyData": "this is my image data" },                                    
@@ -48,19 +48,21 @@
         },                                                                                                    
         "OnSuccess": {                                                                                        
             "Task": {                                                                                         
-                "Label": "my overlay",                                                                        
+                "Label": "my overlay", 
                 "Type": "Overlay-Image-On-Video",                                                             
                 "Parameters": {                                                                               
-                    "EncodingPriority": "Low",                                                                
+                    "imagePosition_X_InPixel": "video_width-image_width-10",                                  
+                    "imagePosition_Y_InPixel": "video_height-image_height-10",                                
+                    "EncodingPriority": "High",                                                               
                     "References": [                                                                           
-                        { "ReferenceLabel": "my image encode" },                                              
+                        { "ReferenceLabel": "my image encode", "EncodingProfileLabel": "Profile Logo" },      
                         { "ReferenceLabel": "${TitleOfVideo_1}" }                                             
                     ],                                                                                        
                     "UserData": { "MyData": "this is my overlay data" },                                      
-                    "Title": "${TitleOfOverlayVideo_1}"                                   
+                    "Title": "${TitleOfOverlayVideo_1}"                                                       
                 }                                                                                             
             }                                                                                                 
         }                                                                                                     
     }                                                                                                         
-}                                          
+}                                                                                                     
 ```
