@@ -2,7 +2,7 @@
 This command creates a delivery authorization valid for a max number of retries (maxRetries parameter) and a time to live (ttlInSeconds parameter). This command might perform a redirection (redirect parameter) with the download URL. In this case it is not needed to call the download command because it is activated automatically by the redirection.
 
 ## URI
-/catramms/v1/delivery/:**PhysicalPathKey**?[:**ttlInSeconds**=120]&[:**maxRetries**=10]&[:* redirect=false]
+/catramms/v1/delivery/:**PhysicalPathKey**?[:**ttlInSeconds**=120]&[:**maxRetries**=10]&[:**redirect**=false]
 
 ## Method 
 GET
