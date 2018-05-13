@@ -51,11 +51,9 @@
                 // optional
                 "ContentProviderName": "default",
 
-                "Territories": {
-                        "Default": {
-                                "StartPublishing": "NOW",
-                                "EndPublishing": "FOREVER"
-                        }
+                "Publishing": {
+                    "StartPublishing": "NOW",
+                    "EndPublishing": "FOREVER"
                 }
        }
 }
