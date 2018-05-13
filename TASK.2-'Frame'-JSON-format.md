@@ -48,6 +48,9 @@
                 // optional
                 "ContentProviderName": "default",
 
+				// optional: by default the content is published.
+				//		It specifies if and when the content is published.
+				//		In case the content is not published, the delivery of the content will fail
                 "Publishing": {
                     "StartPublishing": "NOW",
                     "EndPublishing": "FOREVER"
