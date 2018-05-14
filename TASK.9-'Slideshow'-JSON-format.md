@@ -40,9 +40,16 @@
                 // optional
                 "ContentProviderName": "default",
 
+                // optional: it specifies the filename without extension when the content will be delivered
+                "DeliveryFileName": "myFileName",
+
                 // optional: by default the content is published.
-                //		It specifies if and when the content is published.
-                //		In case the content is not published, the delivery of the content will fail
+                //    It specifies if and when the content is published.
+                //    In case the content is not published, the delivery of the content will fail
+                //    Possible values can be:
+                //       - NOW
+                //       - FOREVER
+                //       - Zulu/UTC Date-time having the following format: YYYY-MM-DDTHH:MI:SSZ
                 "Publishing": {
                     "StartPublishing": "NOW",
                     "EndPublishing": "FOREVER"
