@@ -16,7 +16,7 @@ PhysicalPathKey: key of the specific file to be authorized for the download
    * default: 120
 * maxRetries: max number of retries of the authorization
    * default: 10
-* redirect: it specifies if this command has to perform a redirection or it has to return a json with several information
+* redirect: it specifies if this command has to perform a redirection or it has to return a json with several information including the URL to be used for the download of the content
    * default: false
 
 
