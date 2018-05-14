@@ -25,8 +25,8 @@ None
 
 ## Success Response
 ### Code
-301 Moved Permanently in case the redirect parameter is true
-201 Created in case the redirect parameter is false
+* 301 Moved Permanently in case the redirect parameter is true
+* 201 Created in case the redirect parameter is false
 
 ### Content
 Only in case the redirect parameter is false
