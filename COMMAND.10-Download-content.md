@@ -36,6 +36,6 @@ Assuming:
 * Token: 765
 * OutputFileName: myName.mp4
 
-`curl "http://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=6&outputFileName=myName.mp4" > myName.mp4`
+`curl "https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=6&outputFileName=myName.mp4" > myName.mp4`
 
-In case the URL (http://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=6&outputFileName=myName.mp4) is set in a browser, the downloaded file will be named by the browser as myName.mp4.
+In case the URL (https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=6&outputFileName=myName.mp4) is set in a browser, the downloaded file will be named by the browser as myName.mp4.
