@@ -1,5 +1,5 @@
 The download of a content has to be done in two steps:
-1. create a delivery authorization - (HTTP GET)
+1. create a delivery authorization associated to the content to be downloaded - (HTTP GET)
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.9-Create-delivery-authorization)
 1. download the content - (HTTP GET). Not needed if the previous command performs a redirection (redirect=true).
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.10-Download-content)
