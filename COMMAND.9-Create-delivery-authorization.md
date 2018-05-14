@@ -33,7 +33,7 @@ Only in case the redirect parameter is false
 ```javascript
 { 
     "deliveryURL": "https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=4&outputFileName=myName.mp4",
-    "outputFileName": "myName.mp4", 
+    "deliveryFileName": "myName.mp4", 
     "authorizationKey": 4, 
     "ttlInSeconds": 120, 
     "maxRetries": 10 
