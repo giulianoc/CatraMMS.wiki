@@ -32,7 +32,7 @@ None
 Only in case the redirect parameter is false
 ```javascript
 { 
-    "deliveryURL": "http://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=4&outputFileName=myName.mp4",
+    "deliveryURL": "https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=4&outputFileName=myName.mp4",
     "outputFileName": "myName.mp4", 
     "authorizationKey": 4, 
     "ttlInSeconds": 120, 
@@ -50,4 +50,4 @@ Assuming:
 
 `curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP https://mms-api.catrasoft.cloud/catramms/v1/delivery/663`
 
-`curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP https://mms-api.catrasoft.cloud/catramms/v1/delivery/663?redirect=true`
+`curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -L https://mms-api.catrasoft.cloud/catramms/v1/delivery/663?redirect=true > myFileName.mp4`
