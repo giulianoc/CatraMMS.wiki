@@ -1,3 +1,5 @@
+This tutorial adds one image profile labelled as 'Profile Logo'.
+
 Reference manual for
 * [Add Encoding Profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
 
