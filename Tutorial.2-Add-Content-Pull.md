@@ -1,4 +1,4 @@
-This tutorial just add a content into MMS.
+This tutorial just add a content into MMS. 
 
 Reference manual for
 * [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
