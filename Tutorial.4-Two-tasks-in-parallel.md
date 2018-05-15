@@ -1,3 +1,5 @@
+This tutorial adds two contents into MMS in parallel.
+
 Reference manual for
 * [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 
