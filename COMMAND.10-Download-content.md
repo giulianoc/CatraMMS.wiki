@@ -1,5 +1,6 @@
 ## Overview
-This command download the command.
+This command downloads the content.
+The download command will work ONLY if it refers a valid authorization.
 
 ## URI
 /MMS_0000/CatraSoft/000/000/561/833_source.mp4?:**token**&:**outputFileName**
