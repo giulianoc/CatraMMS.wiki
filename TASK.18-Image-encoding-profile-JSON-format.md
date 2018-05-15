@@ -4,20 +4,20 @@
     "Label": "Sport",
 
     // mandatory: JPG, GIF, PNG
-    "format": "JPG",
+    "Format": "JPG",
 
     // mandatory
-    "width": 200,
+    "Width": 200,
 
     // mandatory
-    "height": 300,
+    "Height": 300,
 
     // mandatory
     // if aspectRatio is true the proportion are not mantained
     // if aspectRatio is false the proportion are mantained
-    "aspectRatio": false,
+    "AspectRatio": false,
 
     // mandatory: NoInterlace, LineInterlace, PlaneInterlace, PartitionInterlace
-    "interlaceType": "NoInterlace"
+    "InterlaceType": "NoInterlace"
 }
 ```
