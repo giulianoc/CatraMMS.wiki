@@ -22,7 +22,7 @@ Create a file (demo_1.json) having the following content
 }
 ```
 
-Run the following HTTP POST having as input demo_1.json, userKey and APIKey:
+Run the following HTTP POST having as input userKey, APIKey and demo_1.json:
 * curl -k -v -X POST -u 654:SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL -d @demo_1.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/ingestion
 
 The return will be:
