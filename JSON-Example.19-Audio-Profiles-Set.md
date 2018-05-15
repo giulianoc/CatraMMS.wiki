@@ -1,21 +1,21 @@
 ```javascript
 {
     "Label": "Sport",
-    "profiles": [
+    "Profiles": [
         {
             "Label": "Profile_1",
-            "fileFormat": "mp4",
-            "audio": {
-                "codec": "aac",
-                "kBitRate": 64
+            "FileFormat": "mp4",
+            "Audio": {
+                "Codec": "aac",
+                "KBitRate": 64
             }
         },
         {
             "Label": "Profile_2",
-            "fileFormat": "mp4",
-            "audio": {
-                "codec": "aac",
-                "kBitRate": 92
+            "FileFormat": "mp4",
+            "Audio": {
+                "Codec": "aac",
+                "KBitRate": 92
             }
         }
     ]
