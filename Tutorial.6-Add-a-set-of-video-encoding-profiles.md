@@ -1,3 +1,7 @@
+This tutorial add a set of two video profiles into MMS.
+The set of video profiles is labelled as 'Sport'.
+The two video profiles are labelled as 'Profile_1' and 'Profile_2'.
+
 Reference manual for
 * [Add Encoding Profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
 
