@@ -1,9 +1,9 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
     <details open><summary><b>Tutorial</b></summary>
 
-   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.1-User-Registration)
-   1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.2-Add-Content-Pull)
-   1. [Add content, on success send an email](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.2-Add-Content-and-Send-email)
+   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.1-User-Registration)
+   1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.2-Add-Content-Pull)
+   1. [Add content, on success send an email](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.3-Add-Content-and-Send-email)
     </details>
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
