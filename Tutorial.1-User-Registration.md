@@ -1,4 +1,4 @@
-Reference manual for
+Reference manual for 
 * [User Registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
 
 ## User Creation
