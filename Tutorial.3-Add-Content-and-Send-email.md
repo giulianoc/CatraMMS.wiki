@@ -1,4 +1,4 @@
-[Add Content (Pull) API details](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
+Add Content (Pull) [API details](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 
 ## Input creation (json)
 Create a file (demo_2.json) having the following content
