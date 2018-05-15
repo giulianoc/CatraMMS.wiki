@@ -1,3 +1,10 @@
+This tutorial implement the following Workflow:
+* Two contents are added into MMS in parallel
+* On success an email is sent
+* On success of the adding of the two contents, the contents are concatenated
+* On success, the concatenated content is cut
+* On success, the cut content is encoded
+
 Reference manual for
 * [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 * [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
