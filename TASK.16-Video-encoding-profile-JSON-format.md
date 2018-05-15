@@ -4,56 +4,56 @@
     "Label": "Sport",
 
     // mandatory: 3gp, mp4, webm, segment, (avi, hls, mov, mpeg)
-    "fileFormat": "mp4",
+    "FileFormat": "mp4",
 
     // mandatory
-    "video": {
+    "Video": {
 
         // mandatory: libx264, libvpx, ...
-        "codec": "libx264",
+        "Codec": "libx264",
 
         // optional: if libx264: high, baseline, main --- if libvpx: best, good
-        "profile": "",
+        "Profile": "",
 
         // mandatory: it could be even -1 or -2
-        "width": 200,
+        "Width": 200,
  
         // mandatory: it could be even -1 or -2
-        "height": 500,
+        "Height": 500,
 
         // mandatory (kbps)
-        "kBitRate": 500,
+        "KBitRate": 500,
 
         // mandatory only if fileformat is different from segment
-        "twoPasses": true,
+        "TwoPasses": true,
 
         // optional (kbps)
-        "kMaxRate": 1984,
+        "KMaxRate": 1984,
 
         // optional (kbps)
-        "kBufSize": 3968,
+        "KBufSize": 3968,
 
         // optional
-        "frameRate": 30,
+        "FrameRate": 30,
 
         // optional
-        "keyFrameIntervalInSeconds": 2
+        "KeyFrameIntervalInSeconds": 2
     }
 
     // mandatory
-    "audio": {
+    "Audio": {
 
         // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
-        "codec": "aac",
+        "Codec": "aac",
 
         // mandatory (kbps)
-        "kBitRate": 64,
+        "KBitRate": 64,
 
         // optional: 1: mono, 2: stereo
-        "channelsNumber": 2,
+        "ChannelsNumber": 2,
 
         // optional (Hz)
-        "sampleRate": 44100
+        "SampleRate": 44100
     }   
 }
 
