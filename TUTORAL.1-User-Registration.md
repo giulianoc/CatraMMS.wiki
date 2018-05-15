@@ -10,6 +10,6 @@ and an email is sent to xxx@yyy.zzz providing the confirmation code (**868943763
 
 ## Confirmation
 The following HTTP PUT will confirm the registration of the User. It needs as input the userKey and the confirmation code
-* curl -k -v -X PUT https://mms-api.catrasoft.cloud/catramms/v1/user/654/868943763298
+* curl -k -v -X PUT https://mms-api.catrasoft.cloud/catramms/v1/user/**654**/**868943763298**
 
 
