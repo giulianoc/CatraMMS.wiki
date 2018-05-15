@@ -1,4 +1,5 @@
 API details for [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
+API details for [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
 
 ## Input creation (json)
 Create a file (demo_2.json) having the following content
