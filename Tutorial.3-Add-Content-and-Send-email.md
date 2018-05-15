@@ -1,4 +1,4 @@
-Documentation for
+Reference manual for
 * [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 * [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
 
