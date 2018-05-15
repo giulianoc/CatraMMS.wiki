@@ -49,4 +49,4 @@ Run the following HTTP PUT having as input userKey, APIKey and videoProfiles.jso
 
 
 The return will be:
-* { "workflow": { "ingestionRootKey": 252, "label": "1" }, "tasks": [ { "ingestionJobKey": 841, "label": "My Title of the video_1 content" }, { "ingestionJobKey": 842, "label": "My Title of the video_2 content" } ] }
+* { "encodingProfilesSet": { "encodingProfilesSetKey": 2, "label": "Sport" }, "profiles": [ { "encodingProfileKey": 4, "label": "Profile_1" }, { "encodingProfileKey": 5, "label": "Profile_2" } ] }
