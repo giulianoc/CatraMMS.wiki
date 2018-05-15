@@ -28,7 +28,7 @@ Run the following HTTP POST having as input userKey, APIKey and demo_1.json:
 The return will be:
 * { "workflow": { "ingestionRootKey": **248**, "label": "Workflow 1" }, "tasks": [ { "ingestionJobKey": 834, "label": "This is my video" } ] }
 
-To have the status of the above ingestion, having as input the ingestionRootKey:
+To get the status of the above ingestion, run the HTTP GET having as input the ingestionRootKey:
 * curl -k -v -u 654:SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL https://mms-api.catrasoft.cloud/catramms/v1/ingestion/248
 
 The return will be:
