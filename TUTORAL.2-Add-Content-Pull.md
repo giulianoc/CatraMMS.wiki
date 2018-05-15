@@ -1,6 +1,6 @@
 [API details](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 
-## Json as input
+## Input creation (json)
 Create a file (demo_1.json) having the following content
 ```javascript
 {
