@@ -1,8 +1,7 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
     <details open><summary><b>Tutorial</b></summary>
 
-   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
-   1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
+   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.1-User-Registration)
     </details>
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
