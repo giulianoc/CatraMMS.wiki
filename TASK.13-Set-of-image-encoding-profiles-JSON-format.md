@@ -3,7 +3,7 @@
     // mandatory
     "Label": "Sport",
 
-    "profiles": [
+    "Profiles": [
         ...
     ]
 }
