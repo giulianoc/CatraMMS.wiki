@@ -1,6 +1,4 @@
-First activity to be done is the registration.
-
-[API details](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
+First activity to be done is the registration ([API details](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)).
 
 The following HTTP POST will create a userKey and associate to him a Workspace
 * curl -k -v -X POST -d '{"Name": "XXXXXX", "EMail": "xxx@yyy.zzz", "Password": "yyyyy", "Country": "ZZZZZ", "WorkspaceName": "XXXXXX" }' https://mms-api.catrasoft.cloud/catramms/v1/user
