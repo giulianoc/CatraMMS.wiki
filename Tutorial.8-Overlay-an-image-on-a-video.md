@@ -1,3 +1,8 @@
+This tutorial implements the following Workflow:
+* a video and an image is added into MMS in parallel
+* as soon as the image is in MMS, it is encoded according the 'Profile Logo' profile
+* once all the above activities are finished, the encoded images (Profile Logo) is overlayed on the video
+
 Reference manual for
 * [Add Content (Pull)](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull)
 * [Encode](https://github.com/giulianoc/CatraMMS/wiki/Encode)
