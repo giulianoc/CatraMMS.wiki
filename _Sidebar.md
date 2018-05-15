@@ -2,6 +2,7 @@
     <details open><summary><b>Tutorial</b></summary>
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.1-User-Registration)
+   1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/TUTORAL.2-Add-Content-Pull)
     </details>
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
