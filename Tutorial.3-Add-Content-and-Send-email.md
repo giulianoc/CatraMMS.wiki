@@ -1,4 +1,4 @@
-This tutorial implements the following Workflow:
+This tutorial implements the following Workflow: 
 * a content is added into MMS
 * on success an email is sent
 
