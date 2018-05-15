@@ -16,4 +16,4 @@ The following HTTP PUT will confirm the registration of the User. It needs as in
 It will return the APIKey
 * { "apiKey": "SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL" }
 
-Remark: The apiKey has to be saved because it has to be used for any API call.
+**Remark**: The apiKey has to be saved because it has to be used for any API call.
