@@ -1,5 +1,5 @@
 1. [Home](https://github.com/giulianoc/CatraMMS/wiki/Home)
-    <details open><summary><b>Tutorial</b></summary>
+    <details close><summary><b>Tutorial</b></summary>
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.1-User-Registration)
    1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.2-Add-Content-Pull)
