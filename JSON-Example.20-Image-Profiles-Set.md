@@ -1,22 +1,22 @@
 ```javascript
 {
     "Label": "News",
-    "profiles": [
+    "Profiles": [
         {
             "Label": "Profile_1",
-            "format": "JPG",
-            "width": 200,
-            "height": 300,
-            "aspectRatio": true,
-            "interlaceType": "NoInterlace"
+            "Format": "JPG",
+            "Width": 200,
+            "Height": 300,
+            "AspectRatio": true,
+            "InterlaceType": "NoInterlace"
         },
         {
             "Label": "Profile_2",
-            "format": "PNG",
-            "width": 40,
-            "height": 50
-            "aspectRatio": false,
-            "interlaceType": "NoInterlace"
+            "Format": "PNG",
+            "Width": 40,
+            "Height": 50
+            "AspectRatio": false,
+            "InterlaceType": "NoInterlace"
         }
     ]
 }
