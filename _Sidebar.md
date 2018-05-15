@@ -5,6 +5,7 @@
    1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.2-Add-Content-Pull)
    1. [Add content, on success send an email](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.3-Add-Content-and-Send-email)
    1. [Two Tasks (Add content) to be executed in parallel](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.4-Two-tasks-in-parallel)
+   1. [Add two contents, send an email, concat, cut and encode](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.5-Add-contents-concat-cut-encode)
     </details>
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
