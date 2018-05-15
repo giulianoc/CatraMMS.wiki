@@ -1,4 +1,4 @@
-This tutorial implement the following Workflow:
+This tutorial implements the following Workflow:
 * Two contents are added into MMS in parallel
 * On success an email is sent
 * On success of the adding of the two contents, the contents are concatenated
