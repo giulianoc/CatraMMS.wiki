@@ -7,6 +7,8 @@
    1. [Two Tasks (Add content) to be executed in parallel](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.4-Two-tasks-in-parallel)
    1. [Add a set of video encoding profiles](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.6-Add-a-set-of-video-encoding-profiles)
    1. [Add two contents, send an email, concat, cut and encode](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.5-Add-contents-concat-cut-encode)
+   1. [Add a single image profile (Logo)](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.7-Add-an-image-profile)
+   1. [Add a video, an image, encode the image, overlay the encoded image on the video](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.8-Overlay-an-image-on-a-video)
     </details>
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
