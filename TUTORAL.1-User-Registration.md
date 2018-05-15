@@ -6,6 +6,7 @@ The following HTTP POST will create a userKey and associate to him a Workspace
 
 It will return the key of the Workspace and User:
 * { "workspaceKey": 123, "userKey": **654** }
+
 and an email is sent to xxx@yyy.zzz providing the confirmation code (**868943763298**)
 
 ## Confirmation
