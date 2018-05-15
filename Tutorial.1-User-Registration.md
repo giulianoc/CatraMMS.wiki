@@ -1,4 +1,5 @@
-First activity to be done is the User Registration ([User Registration API details](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)).
+Reference manual for
+* [User Registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
 
 ## User Creation
 The following HTTP POST will create a userKey and associate to him a Workspace
