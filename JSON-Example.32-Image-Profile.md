@@ -1,10 +1,10 @@
 ```javascript
 {
     "Label": "Profile_1",
-    "format": "JPG",
-    "width": 200,
-    "height": 300,
-    "aspectRatio": true,
-    "interlaceType": "NoInterlace"
+    "Format": "JPG",
+    "Width": 200,
+    "Height": 300,
+    "AspectRatio": true,
+    "InterlaceType": "NoInterlace"
 }
 ```
