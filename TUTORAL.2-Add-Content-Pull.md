@@ -24,3 +24,51 @@ Create a file (demo_1.json) having the following content
 
 Run the following HTTP POST having as input demo_1.json, userKey and APIKey:
 * curl -k -v -X POST -u 654:SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL -d @demo_1.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/ingestion
+
+The return will be:
+* { "workflow": { "ingestionRootKey": **248**, "label": "Workflow 1" }, "tasks": [ { "ingestionJobKey": 834, "label": "This is my video" } ] }
+
+To have the status of the above ingestion, having as input the ingestionRootKey:
+* curl -k -v -u 654:SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL https://mms-api.catrasoft.cloud/catramms/v1/ingestion/248
+
+The return will be:
+```javascript
+{
+	"workflow" : 
+	{
+		"ingestionRootKey" : 248,
+		"label" : "Workflow 1",
+		"tasks" : 
+		[
+			{
+				"downloadingProgress" : 100,
+				"endIngestion" : "2018-05-15T10:51:48Z",
+				"errorMessage" : null,
+				"ingestionJobKey" : 834,
+				"ingestionType" : "Add-Content",
+				"label" : "This is my video",
+				"mediaItemKey" : 1,
+				"physicalPathKey" : null,
+				"startIngestion" : "2018-05-15T10:51:45Z",
+				"status" : "End_TaskSuccess",
+				"uploadingProgress" : null,
+				"videoDetails" : 
+				{
+					"audioBitRate" : 83050,
+					"audioChannels" : 1,
+					"audioCodecName" : "aac",
+					"audioSampleRate" : 48000,
+					"bitRate" : 551193,
+					"durationInMilliSeconds" : 5000,
+					"videoAvgFrameRate" : "30/1",
+					"videoBitRate" : 465641,
+					"videoCodecName" : "h264",
+					"videoHeight" : 320,
+					"videoProfile" : "Constrained Baseline",
+					"videoWidth" : 560
+				}
+			}
+		]
+	}
+}
+```
