@@ -13,8 +13,8 @@
                 { "ReferenceMediaItemKey": 11 },
                 { "ReferenceMediaItemKey": 12 }
             ],
-            "imagePosition_X_InPixel": "10",                                  
-            "imagePosition_Y_InPixel": "10",                                
+            "ImagePosition_X_InPixel": "10",                                  
+            "ImagePosition_Y_InPixel": "10",                                
             "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
