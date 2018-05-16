@@ -12,8 +12,17 @@
             "References": [
                 { "ReferenceMediaItemKey": 12 }
             ],
+
             "Text": "This video is for adult",                                  
-            "ImagePosition_Y_InPixel": "10",                                
+            "TextPosition_X_InPixel"="(video_width-text_width)/2"
+            "TextPosition_Y_InPixel"="(video_height-text_text_height)/2"
+            "FontSize": 24,
+            "FontColor": "red",
+            "TextPercentageOpacity": 20,
+            "BoxEnable": true,
+            "BoxColor": "red",
+            "BoxPercentageOpacity": 50,
+
             "UserData": { "MyData": "this is my data" },
             "Title": "${Title}"
         }
