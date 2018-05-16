@@ -26,8 +26,8 @@
                 //        video_height: height in pixel of the video
                 //        image_width: width in pixel of the image
                 //        image_height: height in pixel of the image
-                "imagePosition_X_InPixel": "video_width-image_width-10",                                  
-                "imagePosition_Y_InPixel": "video_height-image_height-10",                                
+                "ImagePosition_X_InPixel": "video_width-image_width-10",                                  
+                "ImagePosition_Y_InPixel": "video_height-image_height-10",                                
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
