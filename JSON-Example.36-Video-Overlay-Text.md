@@ -1,0 +1,29 @@
+```javascript
+{
+    "Type": "Workflow",
+    "Label": "1",
+    "Variables": {
+        "TitleOfVideo": "My Title of the video content"
+    },
+    "Task": {
+        "Label": "My video",
+        "Type": "Add-Content",
+        "Parameters": {
+            "SourceURL": "http://techslides.com/demos/sample-videos/small.mp4",
+            "FileFormat": "mp4",
+            "UserData": { "MyData": "this is my video data" },
+            "Title": "${TitleOfVideo}"
+        },
+        "OnSuccess": {
+            "Task": {
+                "Label": "my label",
+                "Type": "Encode",
+                "Parameters": {
+                    "EncodingPriority": "Low",
+                    "EncodingProfilesSetKey": 1
+                }
+            }
+        }
+    }
+}
+```
