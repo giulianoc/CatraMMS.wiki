@@ -3,7 +3,8 @@
     "Type": "Workflow",
     "Label": "1",
     "Variables": {
-        "TitleOfVideo": "My Title of the video content"
+        "TitleOfVideo": "My Title of the video content",
+        "TitleOfOverlayVideo": "My Title of the overlay video content"
     },
     "Task": {
         "Label": "My video",
@@ -19,9 +20,9 @@
                 "Label": "my label",
                 "Type": "Overlay-Text-On-Video",
                 "Parameters": {
-                    "Text": "This video is for adult",                                  
-                    "TextPosition_X_InPixel"="(video_width-text_width)/2"
-                    "TextPosition_Y_InPixel"="(video_height-text_text_height)/2"
+                    "Text": "This video is for adult",
+                    "TextPosition_X_InPixel": "(video_width-text_width)/2",
+                    "TextPosition_Y_InPixel": "(video_height-text_height)/2",
                     "FontSize": 24,
                     "FontColor": "red",
                     "TextPercentageOpacity": 20,
@@ -30,7 +31,7 @@
                     "BoxPercentageOpacity": 50,
 
                     "UserData": { "MyData": "this is my data" },
-                    "Title": "${Title}"
+                    "Title": "${TitleOfOverlayVideo}"
                 }
             }
         }
