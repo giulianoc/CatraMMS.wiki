@@ -52,7 +52,7 @@
                 "FontSize": 24,
 
                 // optional. The color to be used for drawing fonts
-                "FontColor": "red",
+                "FontColor": "yellow",
 
                 // optional
                 "TextPercentageOpacity": 20,
@@ -64,7 +64,7 @@
                 "BoxColor": "red",
 
                 // optional
-                "BoxPercentageOpacity": 50,
+                "BoxPercentageOpacity": 20,
 
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
