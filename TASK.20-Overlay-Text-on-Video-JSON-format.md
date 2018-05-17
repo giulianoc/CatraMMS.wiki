@@ -38,12 +38,12 @@
                 //          "TextPosition_Y_InPixel"="50"
                 //    To show the text at the center of the video frame:
                 //          "TextPosition_X_InPixel"="(video_width-text_width)/2"
-                //          "TextPosition_Y_InPixel"="(video_height-text_text_height)/2"
+                //          "TextPosition_Y_InPixel"="(video_height-text_height)/2"
                 //    To show a text line sliding from right to left in the last row of the video frame. The "Text" is assumed to contain a single line with no newlines:
                 //          "TextPosition_X_InPixel"="-50*timestampInSeconds"
                 //          "TextPosition_Y_InPixel"="video_height-line_height"
-                "TextPosition_X_InPixel": "video_width-image_width-10",                                  
-                "TextPosition_Y_InPixel": "video_height-image_height-10",                                
+                "TextPosition_X_InPixel": "(video_width-text_width)/2",                                  
+                "TextPosition_Y_InPixel": "(video_height-text_height)/2",                                
 
                 // optional. Possible values: ...to be added
                 "FontType": "",
