@@ -33,6 +33,10 @@
                 // The UserData are involved in searches as well
                 "UserData": { },
 
+                // optional: it specifies the retention in days of the content.
+                // By default it is 1 day
+                "RetentionInDays": 2,
+
                 // optional
                 "Title": "My title",
 
