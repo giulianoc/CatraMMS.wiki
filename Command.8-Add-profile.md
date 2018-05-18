@@ -4,7 +4,9 @@ In case the profile is already present, this one will be updated.
 
 ## URI
 ### Video profile URI
-* /catramms/v1/profile/video to add a video profile
+* to add a video profile
+   * /catramms/v1/profile/video
+
 ### Audio profile URI
 * /catramms/v1/profile/audio to add an audio profile
 ### Image profile URI
