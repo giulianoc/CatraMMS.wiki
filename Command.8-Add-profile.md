@@ -3,14 +3,12 @@ This command is used to add ome 'Profile' into the CatraMMS.
 In case the profile is already present, this one will be updated.
 
 ## URI
-### Video profile URI
 * to add a video profile
    * /catramms/v1/profile/video
-
-### Audio profile URI
-* /catramms/v1/profile/audio to add an audio profile
-### Image profile URI
-* /catramms/v1/profile/image to add an image profile
+* to add an audio profile
+   * /catramms/v1/profile/audio
+* to add an image profile
+   * /catramms/v1/profile/image
 
 ## Method 
 PUT
