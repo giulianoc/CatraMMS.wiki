@@ -2,8 +2,8 @@
 This command is used to retrieve information about the encoding profiles saved into the MMS repository.
 
 ## URI
-catramms/v1/profile/[video | audio | image]/[:encodingProfileKey]
-catramms/v1/profilesSet/[video | audio | image]/[:encodingProfilesSetKey]
+* catramms/v1/profile/[video | audio | image]/[:encodingProfileKey]
+* catramms/v1/profilesSet/[video | audio | image]/[:encodingProfilesSetKey]
 
 ## Method 
 GET
