@@ -38,6 +38,7 @@
 
    1. [Add encoding profiles](https://github.com/giulianoc/CatraMMS/wiki/Add-encoding-profiles)
    1. [Encode](https://github.com/giulianoc/CatraMMS/wiki/Encode)
+   1. [Information about the encoding profiles saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Command.11-Retrieve-information-about-the-profiles-saved-into-MMS)
     </details>
     <details open><summary><b>Concat & Cut</b></summary>
 
