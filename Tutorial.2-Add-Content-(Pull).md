@@ -78,11 +78,11 @@ The return will be:
 }
 ```
 ## To get the content back (delivery)
-To get the content back through an HTTP delivery create firs tan authorization for the delivery (run the HTTP GET having as input the physicalPathKey):
+To get the content back through an HTTP delivery, it  is needed first to create an authorization (run the HTTP GET having as input the physicalPathKey):
 * curl -k -v -u 654:SU1.8AO1O2z0gdezR99BIPvAz2y4LNUsCKcKJrSrQ_S4lS33iZ4zGJ8kfWxQqmOhKL https://mms-api.catrasoft.cloud/catramms/v1/delivery/653
 
 The return will be:
 * { "deliveryURL": "https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=4&outputFileName=myName.mp4", "deliveryFileName": "myName.mp4", "authorizationKey": 4, "ttlInSeconds": 120, "maxRetries": 10 }
 
-Then download the content through the HTTP request:
+Then download the content through the provided HTTP request:
 * https://mms-delivery.catrasoft.cloud/MMS_0000/CatraSoft/000/000/561/833_source.mp4?token=4&outputFileName=myName.mp4
