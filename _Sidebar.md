@@ -32,7 +32,7 @@
     </details>
     <details open><summary><b>Delivery</b></summary>
 
-   1. [Download of a Content](https://github.com/giulianoc/CatraMMS/wiki/Download-of-a-content)
+   1. [Download HTTP of a Content](https://github.com/giulianoc/CatraMMS/wiki/Download-of-a-content)
     </details>
     <details open><summary><b>Encoding (video-audio-image)</b></summary>
 
