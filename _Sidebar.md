@@ -2,7 +2,7 @@
     <details close><summary><b>Tutorial</b></summary>
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.1-User-Registration)
-   1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.2-Add-Content-Pull)
+   1. [Add content - Pull](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.2-Add-Content-(Pull))
    1. [Add content, on success send an email](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.3-Add-Content-and-Send-email)
    1. [Two Tasks (Add content) to be executed in parallel](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.4-Two-tasks-in-parallel)
    1. [Add a set of video encoding profiles](https://github.com/giulianoc/CatraMMS/wiki/Tutorial.6-Add-a-set-of-video-encoding-profiles)
