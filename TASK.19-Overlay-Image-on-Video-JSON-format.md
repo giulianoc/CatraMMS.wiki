@@ -35,9 +35,11 @@
                 // The UserData are involved in searches as well
                 "UserData": { },
 
-                // optional: it specifies the retention in days of the content.
-                // By default it is 1 day
-                "RetentionInDays": 2,
+                // optional: it specifies the retention of the content.
+                //     Format: number + s (seconds) or m (minutes) or h (hours) or d (days) or M (month) or Y (year)
+                //     Examples: 10s, 45m, 4h, 7d, 3M, 1y
+                // By default it is 60m
+                "Retention": "60m",
 
                 // optional
                 "Title": "My title",
