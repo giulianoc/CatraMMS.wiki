@@ -37,7 +37,8 @@ Create a file (demo_6.json) having the following content
                         "FileFormat": "mp4",
                         "ContentType": "video", 
                         "UserData": { "MyData": "this is my video data" },
-                    "Title": "${TitleOfVideo_1}"
+                        "Title": "${TitleOfVideo_1}",
+                        "Retention": "0s"
                     }
                 },
             {   
@@ -48,7 +49,8 @@ Create a file (demo_6.json) having the following content
                         "FileFormat": "mp4",
                         "ContentType": "video", 
                         "UserData": { "MyData": "this is my video data" },
-                        "Title": "${TitleOfVideo_2}"
+                        "Title": "${TitleOfVideo_2}",
+                        "Retention": "0s"
                     }   
                 }
             ]   
@@ -58,7 +60,8 @@ Create a file (demo_6.json) having the following content
                 "Type": "Concat-Demuxer",
                 "Parameters": { 
                     "UserData": { "MyData": "this is my frame data" },
-                    "Title": "${TitleOfConcatVideo}"
+                    "Title": "${TitleOfConcatVideo}",
+                    "Retention": "0s"
                 },              
                 "OnSuccess": {
                     "Task": {
