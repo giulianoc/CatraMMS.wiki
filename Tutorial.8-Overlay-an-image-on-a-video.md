@@ -32,7 +32,8 @@ Create a file (demo_8.json) having the following content
                         "FileFormat": "mp4",
                         "ContentType": "video",
                         "UserData": { "MyData": "this is my video data" },
-                        "Title": "${TitleOfVideo_1}"
+                        "Title": "${TitleOfVideo_1}",
+                        "Retention": "0s"
                     }                   
                 },              
                 {               
@@ -43,7 +44,8 @@ Create a file (demo_8.json) having the following content
                         "FileFormat": "jpg",    
                         "ContentType": "image", 
                         "UserData": { "MyData": "this is my image data" },
-                        "Title": "${TitleOfImage_1}"
+                        "Title": "${TitleOfImage_1}",
+                        "Retention": "0s"
                     },                  
                     "OnSuccess": {      
                         "Task": {               
@@ -71,7 +73,8 @@ Create a file (demo_8.json) having the following content
                         { "ReferenceLabel": "${TitleOfVideo_1}" }
                     ],
                     "UserData": { "MyData": "this is my overlay data" },
-                    "Title": "${TitleOfOverlayVideo_1}"
+                    "Title": "${TitleOfOverlayVideo_1}",
+                    "Retention": "1d"
                 }
             }
         }
