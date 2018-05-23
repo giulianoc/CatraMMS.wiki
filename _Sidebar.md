@@ -13,7 +13,7 @@
 1. [REST API version 1 (latest)](https://github.com/giulianoc/CatraMMS/wiki/API)
     <details open><summary><b>Registration</b></summary>
 
-   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
+   1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-registration)
    1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
     </details>
     <details open><summary><b>Workflow Ingestion</b></summary>
