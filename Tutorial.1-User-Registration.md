@@ -1,5 +1,5 @@
 Reference manual for 
-* [User Registration](https://github.com/giulianoc/CatraMMS/wiki/User-Registration)
+* [User Registration](https://github.com/giulianoc/CatraMMS/wiki/User-registration)
 
 ## User Creation
 The following HTTP POST will create a userKey and associate to him a Workspace
