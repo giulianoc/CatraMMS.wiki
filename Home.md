@@ -23,4 +23,4 @@ Even a GUI/APP can be built based on the APIs.
 
 Here follow the Physical Architecture of the CatraMMS:
 
-[[https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS_Physical_Architecture.png|alt=MMS Physical Architecture]]
+![MMS Physical Architecture](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS_Physical_Architecture.png)
