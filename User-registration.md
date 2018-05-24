@@ -8,4 +8,4 @@ The API Key has to be 'saved' because it has to be used in any MMS API.
 
 Here follows a diagram describing the steps to be done by a Client to start working with CatraMMS:
 
-[[https://github.com/giulianoc/CatraMMS/blob/master/docs/UserRegistration.png|alt=UserRegistration]]
+![User Registration](https://github.com/giulianoc/CatraMMS/blob/master/docs/UserRegistration.png)
