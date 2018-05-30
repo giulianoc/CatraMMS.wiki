@@ -12,8 +12,11 @@
         // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
         "Codec": "aac",
 
-        // mandatory (kbps)
+        // optional (kbps)
         "KBitRate": 64,
+
+        // optional
+        "OtherOutputParameters": "",
 
         // optional: 1: mono, 2: stereo
         "ChannelsNumber": 2,
