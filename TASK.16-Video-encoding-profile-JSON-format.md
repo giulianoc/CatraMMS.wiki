@@ -21,11 +21,14 @@
         // mandatory: it could be even -1 or -2
         "Height": 500,
 
-        // mandatory (kbps)
-        "KBitRate": 500,
-
         // mandatory only if fileformat is different from segment
         "TwoPasses": true,
+
+        // optional (kbps)
+        "KBitRate": 500,
+
+        // optional
+        "OtherOutputParameters": "",
 
         // optional (kbps)
         "KMaxRate": 1984,
@@ -46,8 +49,11 @@
         // mandatory: aac, libfdk_aac, libvo_aacenc, libvorbis
         "Codec": "aac",
 
-        // mandatory (kbps)
+        // optional (kbps)
         "KBitRate": 64,
+
+        // optional
+        "OtherOutputParameters": "",
 
         // optional: 1: mono, 2: stereo
         "ChannelsNumber": 2,
