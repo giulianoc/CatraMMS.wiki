@@ -1,6 +1,6 @@
 A content (video, audio or image) can be encoded using one or more profiles.
 
-There are several Predefined Encoding Profiles defined by the MMS system,
+There are several [Predefined Encoding Profiles](https://github.com/giulianoc/CatraMMS/wiki/Predefined-encoding-profiles) defined by the MMS system,
 however a User can define new encoding profiles into MMS.
 
 It is possible to add a single encoding profile as well as a set of profiles and apply the entire set of profiles 
