@@ -1,6 +1,7 @@
 A content (video, audio or image) can be encoded using one or more profiles.
 
-This section describes how Encoding Profiles can be added into MMS.
+There are several Predefined Encoding Profiles defined by the MMS system,
+however a User can define new encoding profiles into MMS.
 
 It is possible to add a single encoding profile as well as a set of profiles and apply the entire set of profiles 
 to one content using just one command.
