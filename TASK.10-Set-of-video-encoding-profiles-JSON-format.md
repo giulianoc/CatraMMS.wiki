@@ -4,8 +4,8 @@
     "Label": "Sport",
 
     "Profiles": [
-       "encoding label 1",
-       "encoding label 2",
+       "encoding profile label 1",
+       "encoding profile label 2",
        ...
     ]
 }
