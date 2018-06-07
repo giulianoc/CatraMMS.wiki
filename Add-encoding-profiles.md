@@ -14,12 +14,6 @@ to one content using just one command.
    * Examples (body of the PUT)
       * This example adds one profile. ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.30-Video-Profile))
 
-* Add a **set** of video encoding profiles into MMS
-   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.1-Add-Profiles-Set-Command) (HTTP PUT)
-   * Set of video encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format) (body of the PUT)
-   * Examples (body of the PUT)
-      * This example adds two profiles (Profile_1 and Profile_2) and associate these two profiles to the 'Sport' profiles set. Both the single profiles and the profiles set can be used to encode a content. ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.18-Video-Profiles-Set))
-
 ## Audio Encoding profiles
 
 * Add **one** audio encoding profile into MMS
@@ -47,3 +41,10 @@ to one content using just one command.
    * Set of image encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.13-Set-of-image-encoding-profiles-JSON-format) (body of the PUT)
    * Examples (body of the PUT)
       * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.20-Image-Profiles-Set))
+
+## **Set** of encoding profiles into MMS
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.1-Add-Profiles-Set-Command) (HTTP PUT)
+   * Set of encoding profiles [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.10-Set-of-video-encoding-profiles-JSON-format) (body of the PUT)
+   * Examples (body of the PUT)
+      * This example adds two profiles (Profile_1 and Profile_2) and associate these two profiles to the 'Sport' profiles set. Both the single profiles and the profiles set can be used to encode a content. ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.18-Video-Profiles-Set))
+
