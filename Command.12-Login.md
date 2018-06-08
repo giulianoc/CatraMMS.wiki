@@ -30,7 +30,8 @@ None
 ### Content
 ```javascript
 { 
-   [ 
+   "userKey": 198,
+   "workspaces": [ 
       { 
          "workspaceName": "CatraSoft", 
          "apiKey": "SU1.8ZO1ODJDHFOFOIOOFJJSrQ_S4lS33iZ4zFJ8kfWxQqmOhkL", "owner": 1 
