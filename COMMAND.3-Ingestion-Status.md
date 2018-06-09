@@ -14,6 +14,16 @@ None
 ### Optional
 * IngestionRootKey=[number]
    * example: IngestionRootKey=12
+* start=[number starting from 0]
+   * default: 0
+   * example: start=20
+* rows=[number]
+   * default: 10
+   * example: rows=10
+* startIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
+   * example: startIngestionDate=2018-04-26T07:19:11Z
+* endIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
+   * example: endIngestionDate=2018-04-27T07:19:11Z
 
 ## Payload Data
 None
