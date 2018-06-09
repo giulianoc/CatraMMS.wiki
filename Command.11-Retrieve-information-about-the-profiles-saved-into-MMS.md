@@ -17,8 +17,10 @@ GET
 ## URL Params
 ### Required
 * :encodingProfileKey only in case of catramms/v1/profile
+   * example: encodingProfileKey=123
 
 ### Optional
+In case it is not catramms/v1/profile
 * encodingProfileKey=[number]
    * example: encodingProfileKey=123
 * encodingProfilesSetKey=[number]
