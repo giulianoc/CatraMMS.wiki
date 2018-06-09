@@ -4,20 +4,22 @@
     "Label": "Sport",
 
     // mandatory: JPG, GIF, PNG
-    "Format": "JPG",
+    "FileFormat": "JPG",
 
-    // mandatory
-    "Width": 200,
+    "Image": {
+        // mandatory
+        "Width": 200,
 
-    // mandatory
-    "Height": 300,
+        // mandatory
+        "Height": 300,
 
-    // mandatory
-    // if aspectRatio is true the proportion are not mantained
-    // if aspectRatio is false the proportion are mantained
-    "AspectRatio": false,
+        // mandatory
+        // if aspectRatio is true the proportion are not mantained
+        // if aspectRatio is false the proportion are mantained
+        "AspectRatio": false,
 
-    // mandatory: NoInterlace, LineInterlace, PlaneInterlace, PartitionInterlace
-    "InterlaceType": "NoInterlace"
+        // mandatory: NoInterlace, LineInterlace, PlaneInterlace, PartitionInterlace
+        "InterlaceType": "NoInterlace"
+    }
 }
 ```
