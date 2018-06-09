@@ -2,17 +2,20 @@
 This command is used to retrieve information about an ingestion.
 
 ## URI
-/catramms/v1/ingestion/:IngestionRootKey/[:IngestionJobKey]
+/catramms/v1/ingestion/[:IngestionRootKey]/[:IngestionJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
 
 ## Method 
 GET
 
 ## URL Params
 ### Required
-* IngestionRootKey=[number] example: IngestionRootKey=12
+None
 
 ### Optional
-* IngestionJobKey=[number] example: IngestionJobKey=543
+* IngestionRootKey=[number]
+   * example: IngestionRootKey=12
+* IngestionJobKey=[number] 
+   * example: IngestionJobKey=543
 
 ## Payload Data
 None
