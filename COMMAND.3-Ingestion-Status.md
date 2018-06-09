@@ -2,7 +2,7 @@
 This command is used to retrieve information about an ingestion.
 
 ## URI
-/catramms/v1/ingestion/[:IngestionRootKey]/[:IngestionJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
+/catramms/v1/ingestionsRoot/[:IngestionRootKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
 
 ## Method 
 GET
@@ -14,8 +14,6 @@ None
 ### Optional
 * IngestionRootKey=[number]
    * example: IngestionRootKey=12
-* IngestionJobKey=[number] 
-   * example: IngestionJobKey=543
 
 ## Payload Data
 None
@@ -188,4 +186,4 @@ Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 
-`curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP https://mms-api.catrasoft.cloud/catramms/v1/ingestion/74`
+`curl -k -v -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP https://mms-api.catrasoft.cloud/catramms/v1/ingestionsRoot/74`
