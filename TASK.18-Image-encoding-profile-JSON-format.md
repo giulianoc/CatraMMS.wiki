@@ -6,7 +6,9 @@
     // mandatory: JPG, GIF, PNG
     "FileFormat": "JPG",
 
+    // mandatory
     "Image": {
+
         // mandatory
         "Width": 200,
 
