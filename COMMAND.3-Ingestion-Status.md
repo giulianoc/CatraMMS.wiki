@@ -1,8 +1,10 @@
 ## Overview
-This command is used to retrieve information about an ingestion.
+The following commands are used to retrieve information about the ingestions.
 
 ## URI
-/catramms/v1/ingestionsRoot/[:IngestionRootKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]
+* /catramms/v1/ingestionRoots/[:IngestionRootKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
+* /catramms/v1/ingestionJobsRoot/[:IngestionJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
+* /catramms/v1/encodingJobsRoot/[:EncodingJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
 
 ## Method 
 GET
@@ -14,6 +16,10 @@ None
 ### Optional
 * IngestionRootKey=[number]
    * example: IngestionRootKey=12
+* IngestionJobKey=[number]
+   * example: IngestionJobKey=12
+* EncodingJobKey=[number]
+   * example: EncodingJobKey=12
 * start=[number starting from 0]
    * default: 0
    * example: start=20
@@ -24,6 +30,8 @@ None
    * example: startIngestionDate=2018-04-26T07:19:11Z
 * endIngestionDate=[string, format: YYYY-MM-DDTHH:MI:SSZ]
    * example: endIngestionDate=2018-04-27T07:19:11Z
+* asc=[boolean]
+   * example: asc=true
 
 ## Payload Data
 None
