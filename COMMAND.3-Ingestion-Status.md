@@ -2,9 +2,12 @@
 The following commands are used to retrieve information about the ingestions.
 
 ## URI
-* /catramms/v1/**ingestionRoots**/[:IngestionRootKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
-* /catramms/v1/**ingestionJobsRoot**/[:IngestionJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
-* /catramms/v1/**encodingJobsRoot**/[:EncodingJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
+* URI to retrieve information about the Ingestion Workflows
+   * /catramms/v1/**ingestionRoots**/[:IngestionRootKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
+* URI to retrieve information about the Ingestion Jobs
+   * /catramms/v1/**ingestionJobsRoot**/[:IngestionJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
+* URI to retrieve information about the Encoding Jobs
+   * /catramms/v1/**encodingJobsRoot**/[:EncodingJobKey]?[:start]&[:rows]&[:contentType]&[:startIngestionDate]&[:endIngestionDate]&[:asc]
 
 ## Method 
 GET
