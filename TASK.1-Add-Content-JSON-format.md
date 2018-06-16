@@ -13,10 +13,6 @@
                 // mandatory: extension of the file
                 "FileFormat": "mp4",
 
-                // optional. It is a unique name that a User can specify for the Content.
-                // This field has to be unique within a Workspace
-                "UniqueName": "",
-
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.
@@ -31,6 +27,10 @@
 
                 // optional
                 "Title": "Maradona.mpg",
+
+                // optional. It is a unique name that a User can specify for the Content.
+                // This field has to be unique within a Workspace
+                "UniqueName": "",
 
                 // optional
                 "Ingester": "aaaa",
