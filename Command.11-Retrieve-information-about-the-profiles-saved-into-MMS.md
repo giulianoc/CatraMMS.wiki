@@ -8,6 +8,9 @@ This command is used to retrieve information about the encoding profiles saved i
 ### Encoding profiles
 * catramms/v1/profiles/[video | audio | image]/[:encodingProfileKey]
 
+### Encoding profiles Set
+* catramms/v1/profilesSet/[:encodingProfilesSetKey]
+
 ### Encoding profiles Sets
 * catramms/v1/profilesSets/[video | audio | image]/[:encodingProfilesSetKey]
 
