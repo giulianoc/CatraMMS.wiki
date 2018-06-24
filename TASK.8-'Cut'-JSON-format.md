@@ -13,7 +13,10 @@
                     // In case this task is placed inside an onSuccess event, the Reference... item can be omitted.
                     // In such a case, the System will automatically add the Reference... item using the key
                     // of the video by which this Cut depend on.
-                    // As reference can be used "ReferenceMediaItemKey" or "ReferenceUniqueName"
+                    // As reference can be used:
+                    //    "ReferenceMediaItemKey" or
+                    //    "ReferencePhysicalPathKey"
+                    //    "ReferenceUniqueName"
 
                     { "ReferenceMediaItemKey": 11 }
                 ],
