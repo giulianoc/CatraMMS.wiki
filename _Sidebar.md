@@ -15,7 +15,7 @@
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-registration)
    1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
-   1. [Share Workspace](https://github.com/giulianoc/CatraMMS/wiki/ShareWorkspace)
+   1. [Share Workspace](https://github.com/giulianoc/CatraMMS/wiki/Share Workspace)
     </details>
     <details open><summary><b>Workflow Ingestion</b></summary>
 
