@@ -10,11 +10,13 @@ PUT
 
 ## URL Params
 ### Required
+```javascript
 * UserKey=[number]
 example: UserKey=12
 This is the UserKey returned by the register API
 * ConfirmationCode=[string] 
 example: ConfirmationCode=1387270786
+```
 
 ### Optional
 None
