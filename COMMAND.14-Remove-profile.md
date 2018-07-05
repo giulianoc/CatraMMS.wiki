@@ -1,39 +1,34 @@
 ## Overview
-This command is used to add ome 'Profile' into the CatraMMS.
-In case the profile is already present, this one will be updated.
+This command is used to remove one 'Profile' or a set of profiles from the CatraMMS.
 
 ## URI
-* to add a video profile
-   * /catramms/v1/profile/video
-* to add an audio profile
-   * /catramms/v1/profile/audio
-* to add an image profile
-   * /catramms/v1/profile/image
+* to remove an encoding profile (video, audio or image)
+   * /catramms/v1/profile/:encodingProfileKey
+* to remove an encoding profiles set (video, audio or image)
+   * /catramms/v1/profilesSet/:encodingProfilesSetKey
 
 ## Method 
-PUT
+DELETE
 
 ## URL Params
 ### Required
-None
+* encodingProfileKey: encoding profile key to be removed
+   * Example: 456
+* encodingProfilesSetKey: encoding profile set key to be removed
+   * Example: 765
 
 ### Optional
 None
 
 ## Payload Data
-See the JSON format for the appropriate 'Profile'
+None
 
 ## Success Response
 ### Code
-201 Created
+200 OK
+
 ### Content
-The API returns the identifier (Key) and name of the profile.
-```javascript
-{
-   "encodingProfileKey": 16,
-   "label": "..." 
-} 
-```
+None
 
 ## Error Response
 See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Common-error-responses)
@@ -42,6 +37,5 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
-* profileMetadata.json is a file containing the **video** metadata about the 'Profile'
 
-`curl -k -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @profileMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/profile/video`
+`curl -k -v -X DELETE -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP https://mms-api.catrasoft.cloud/catramms/v1/profile/456`
