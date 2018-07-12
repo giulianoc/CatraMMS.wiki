@@ -19,9 +19,6 @@
                 // optional. It may be a decimal number (i.e.: 0.5). Default is 2 
                 "DurationOfEachSlideInSeconds": 5,
 
-                // optional. default is 30 
-                "OutputFrameRate": 30,
-
                 // optional: it might contain any kind of user data (json format).
                 // The platform stores them and returns this data to the Customer 
                 // every time is requested.
