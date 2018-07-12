@@ -16,7 +16,7 @@
                     { "ReferenceMediaItemKey": 12 }
                 ],
 
-                // optional. default is 3 
+                // optional. It may be a decimal number (i.e.: 0.5). Default is 2 
                 "DurationOfEachSlideInSeconds": 5,
 
                 // optional. default is 30 
