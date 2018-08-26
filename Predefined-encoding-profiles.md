@@ -22,4 +22,4 @@ Here follows the Audio predefined encoding profiles:
 * Label: [MMS_AAC_92](https://github.com/giulianoc/CatraMMS/blob/master/predefinedEncodingProfiles/audio/MMS_AAC_92.json)
 
 Here follows the Image predefined encoding profiles:
-* Label: [MMS_JPG_40_50](https://github.com/giulianoc/CatraMMS/blob/master/predefinedEncodingProfiles/audio/MMS_JPG_40_50.json)
+* Label: [MMS_JPG_40_50](https://github.com/giulianoc/CatraMMS/blob/master/predefinedEncodingProfiles/image/MMS_JPG_40_50.json)
