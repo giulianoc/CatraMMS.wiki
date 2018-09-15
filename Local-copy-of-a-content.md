@@ -1,5 +1,5 @@
 * Local copy of the content, the file is copied to a local directory of the MMS system. In order this Task to work the following requirements has to be fulfilled
-   * the Task has to be enabled through the 'LocalCopyTaskEnabled' configuration item. By default this Task is disabled and it cannot be enabled in the MMS cloud services.
+   * the Task has to be enabled through the 'localCopyTaskEnabled' configuration item. By default this Task is disabled and it cannot be enabled in the MMS cloud services.
    * the destination directory cannot be within the dedicated storage managed by MMS.
 * A use case for this Task is when the MMS system is deployed in your premises and it is needed to copy the file in a specific mounted directory for your purposes.
 
