@@ -45,7 +45,7 @@
    1. [Information about the encoding profiles saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Command.11-Retrieve-information-about-the-profiles-saved-into-MMS)
    1. [Predefined MMS Encoding Profiles](https://github.com/giulianoc/CatraMMS/wiki/Predefined-encoding-profiles)
     </details>
-    <details open><summary><b>Concat & Cut</b></summary>
+    <details open><summary><b>Concat, Cut and Extract</b></summary>
 
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concatenate-videos-having-same-codecs)
    1. [Cut a video](https://github.com/giulianoc/CatraMMS/wiki/Cut-a-video)
