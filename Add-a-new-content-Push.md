@@ -9,7 +9,7 @@ The Push option consists of two steps:
 
 References:
 * the [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) to ingest the metadata (step nr. 1) (HTTP POST)
-* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.1-Add-Content-JSON-format) (body of the POST)
+* Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_01_Add_Content_JSON_format.txt) (body of the POST)
 * Here follows some examples (body of the POST)
-   * ([JSON Example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.2-Add-a-new-content-(push)))
+   * ([JSON Example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_01_Example_1.txt))
 * [Command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.4-Push-Binary-upload) to upload the binary (step nr. 2) (HTTP POST)
