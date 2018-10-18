@@ -49,7 +49,7 @@
 
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concatenate-videos-having-same-codecs)
    1. [Cut a video](https://github.com/giulianoc/CatraMMS/wiki/Cut-a-video)
-   1. [Extract a track](https://github.com/giulianoc/CatraMMS/wiki/Extract-a-track)
+   1. [Extract tracks](https://github.com/giulianoc/CatraMMS/wiki/Extract-tracks)
     </details>
     <details open><summary><b>Overlay</b></summary>
 
