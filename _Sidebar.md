@@ -36,6 +36,7 @@
    1. [Download HTTP of a Content](https://github.com/giulianoc/CatraMMS/wiki/Download-of-a-content)
    1. [FTP of a Content](https://github.com/giulianoc/CatraMMS/wiki/FTP-of-a-content)
    1. [Local copy of a Content](https://github.com/giulianoc/CatraMMS/wiki/Local-copy-of-a-content)
+   1. [POST a Content on Facebook](https://github.com/giulianoc/CatraMMS/wiki/Post-a-content-on-Facebook)
     </details>
     <details open><summary><b>Encoding (video-audio-image)</b></summary>
 
