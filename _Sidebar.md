@@ -72,3 +72,7 @@
    1. [HTTP Callback](https://github.com/giulianoc/CatraMMS/wiki/HTTP-Callback)
    1. [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
     </details>
+    <details open><summary><b>Configuration</b></summary>
+
+   1. [YouTube details](https://github.com/giulianoc/CatraMMS/wiki/YouTube-details)
+    </details>
