@@ -19,9 +19,9 @@ None
 
 ## Success Response
 ### Code
-20o OK
+200 OK
 ### Content
-The API returns information about the contents satisfying the conditions identified by the URL parameters.
+The API returns the list of all the YouTube configuration associated to the current Workspace.
 ```javascript
 {
 	"requestParameters" : 
