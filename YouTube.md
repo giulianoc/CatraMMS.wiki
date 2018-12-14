@@ -7,3 +7,5 @@ Here are the APIs to configure the YouTube details used to POST the video:
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.16-Modify-YouTube-configuration)
 1. remove the YouTube configuration - (HTTP DELETE)
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.17-Delete-YouTube-configuration)
+1. list the YouTube configuration - (HTTP GET)
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.18-List-YouTube-configuration)
