@@ -9,7 +9,7 @@ PUT
 
 ## URL Params
 ### Required
-* confKey: configuration key to be removed
+* confKey: configuration key to be modified
    * Example: 4
 
 ### Optional
@@ -22,7 +22,7 @@ It is a JSON containing the following fields:
 
 ## Success Response
 ### Code
-200 Created
+200 OK
 ### Content
 The API returns the confKey identifying the configuration.
 ```javascript
