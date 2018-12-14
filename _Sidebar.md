@@ -74,5 +74,5 @@
     </details>
     <details open><summary><b>Configuration</b></summary>
 
-   1. [YouTube details](https://github.com/giulianoc/CatraMMS/wiki/YouTube-details)
+   1. [YouTube](https://github.com/giulianoc/CatraMMS/wiki/YouTube)
     </details>
