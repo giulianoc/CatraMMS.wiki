@@ -21,7 +21,27 @@ None
 ### Code
 20o OK
 ### Content
-None
+The API returns information about the contents satisfying the conditions identified by the URL parameters.
+```javascript
+{
+	"requestParameters" : 
+	{
+		"workspaceKey" : 10
+	},
+	"response" : 
+	{
+		"youTubeConf" : 
+		[
+			{
+				"confKey" : 3,
+				"label" : "My YouTube account",
+				"refreshToken" : "dkjhdkeejhefjkhlhaslkewhlfehl"
+			}
+		],
+		"numFound" : 1
+	}
+}
+```
 
 ## Error Response
 See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Common-error-responses)
