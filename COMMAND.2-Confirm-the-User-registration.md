@@ -6,7 +6,7 @@
 /catramms/v1/user/:UserKey/:ConfirmationCode
 
 ## Method 
-PUT
+GET
 
 ## URL Params
 ### Required
@@ -42,4 +42,4 @@ Assuming:
 * UserKey to be confirmed: 2
 * Confirmation Code of the User to be confirmed: 2049792014
 
-curl -k -v -X PUT https://mms-api.catrasoft.cloud/catramms/v1/user/2/2049792014
+curl -k -v -X GET https://mms-api.catrasoft.cloud/catramms/v1/user/2/2049792014
