@@ -1,7 +1,7 @@
 ## Overview
 * Create a new Workspace (disabled) in the MMS
 * An email is sent to the User containing the confirmation code. It will be used to confirm the User-Workspace and enable the Workspace ([confirm](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.2-Confirm-the-User-registration)).
-* The userKey is returned to the client
+* The workspaceKey is returned to the client
 
 ## URI
 /catramms/v1/workspace
