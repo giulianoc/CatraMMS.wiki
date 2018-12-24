@@ -15,6 +15,7 @@
 
    1. [User registration](https://github.com/giulianoc/CatraMMS/wiki/User-registration)
    1. [Login](https://github.com/giulianoc/CatraMMS/wiki/Login)
+   1. [Create Workspace](https://github.com/giulianoc/CatraMMS/wiki/Create-Workspace)
    1. [Share Workspace](https://github.com/giulianoc/CatraMMS/wiki/Share-Workspace)
    1. [Update Workspace](https://github.com/giulianoc/CatraMMS/wiki/Update-Workspace)
    1. [Update User](https://github.com/giulianoc/CatraMMS/wiki/Update-User)
