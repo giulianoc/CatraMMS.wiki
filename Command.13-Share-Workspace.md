@@ -5,15 +5,15 @@
 * The userKey is returned to the client
 
 ## URI
-/catramms/v1/workspace/:WorkspaceKey/share?:ingestWorkflow&:createProfiles&:deliveryAuthorization&:shareWorkspace
+/catramms/v1/workspace/share?:userAlreadyPresent&:ingestWorkflow&:createProfiles&:deliveryAuthorization&:shareWorkspace
 
 ## Method 
 PUT
 
 ## URL Params
 ### Required
-* WorkspaceKey=[number]
-   * example: WorkspaceKey=12
+* userAlreadyPresent=[boolean], it specifies if the sharing will be with a User that is already present in MMS or it has to be created.
+   * example: userAlreadyPresent=true
 * ingestWorkflow=[boolean]
    * example: ingestWorkflow=true
 * createProfiles=[boolean]
@@ -28,6 +28,8 @@ None
 
 
 ## Payload Data
+* In case the userAlreadyPresent parameter is false the body needs all the below fields. Otherwise only the EMail parameter is needed.
+
 ```javascript
 {
    "Name": "giuliano",
@@ -53,5 +55,5 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 
 
 ## Sample Call
-curl -k -v -X POST -d '{"Name": "Giuliano", "EMail": "giuliano@catrasoftware.it", "Password": "giuliano", "Country": "Italy" }' https://mms-api.catrasoft.cloud/catramms/v1/workspace/123/share?ingestWorkflow=true&createProfiles=false&deliveryAuthorization=false&shareWorkspace=false
+curl -k -v -X POST -d '{"Name": "Giuliano", "EMail": "giuliano@catrasoftware.it", "Password": "giuliano", "Country": "Italy" }' https://mms-api.catrasoft.cloud/catramms/v1/workspace/share?userAlreadyPresent=false&ingestWorkflow=true&createProfiles=false&deliveryAuthorization=false&shareWorkspace=false
 
