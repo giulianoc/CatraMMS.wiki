@@ -75,6 +75,10 @@
    1. [HTTP Callback](https://github.com/giulianoc/CatraMMS/wiki/HTTP-Callback)
    1. [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
     </details>
+    <details open><summary><b>Computer Vision</b></summary>
+
+   1. [Face Recognition](https://github.com/giulianoc/CatraMMS/wiki/FaceRecognition)
+    </details>
     <details open><summary><b>Configuration</b></summary>
 
    1. [YouTube](https://github.com/giulianoc/CatraMMS/wiki/YouTube)
