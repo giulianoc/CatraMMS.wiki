@@ -78,4 +78,5 @@
     <details open><summary><b>Configuration</b></summary>
 
    1. [YouTube](https://github.com/giulianoc/CatraMMS/wiki/YouTube)
+   1. [Facebook](https://github.com/giulianoc/CatraMMS/wiki/Facebook)
     </details>
