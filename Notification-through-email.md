@@ -3,5 +3,5 @@
    * EMail-Notification [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_14_EMail_JSON_format.txt) (body of the POST)
 
 * Here follows some examples (body of the POST)
-   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.23-EMail))
-   * add a new content and relative Cut using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.24-Content-and-EMail))
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_14_Example_1.txt))
+   * add a new content and relative Cut using the same workflow ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_14_Example_2.txt))
