@@ -8,4 +8,4 @@ References:
 * Content Ingestion metadata [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_01_Add_Content_JSON_Format.txt) (body of the POST)
 
 * Here follows some examples (body of the POST)
-   * ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.1-Add-a-new-content-(pull)))
+   * ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_01_Example_2.txt))
