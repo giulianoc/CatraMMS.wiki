@@ -8,6 +8,8 @@ CatraMMS, Media Management System, is a platform by which it is possible to mana
 * an array of Encoders, manage the priority of each encoding and manage dedicated Encoder
 * media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, ...)
 * delivery of contents
+* post media on socials (facebook, youtube, ...)
+* computer-vision functionalities (face recognition, ...)
 
 The **platform is already available in the cloud** and all the URLs, examples and tutorial within the wiki pages refer the MMS cloud.
 
