@@ -1,6 +1,6 @@
 * Overlay a Text on a Video, the new generated video is saved into the MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
-   * Overlay a Text on a Video [**JSON format**](https://github.com/giulianoc/CatraMMS/wiki/TASK.20-Overlay-Text-on-Video-JSON-format) (body of the POST)
+   * Overlay a Text on a Video [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_20_Overlay_Text_on_Video_JSON_format.txt) (body of the POST)
 
 * Here follows some examples (body of the POST)
    * simple ([JSON example](https://github.com/giulianoc/CatraMMS/wiki/JSON-Example.35-Overlay-Text-on-Video))
