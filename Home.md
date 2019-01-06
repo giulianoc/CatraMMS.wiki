@@ -5,7 +5,7 @@ Welcome to the CatraMMS wiki!
 CatraMMS, Media Management System, is a platform by which it is possible to manage
 * a workflow (i.e.: ingest two videos, concatenate them, cut the resulting video, overlay a logo on it, encode it using different profiles)
 * custom metadata associated to each content
-* an array of Encoders, manage the priority of each encoding and manage dedicated Encoder
+* an array of Encoders, manage the priority of each encoding and manage dedicated Encoders
 * media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, ...)
 * delivery of contents
 * post media on socials (facebook, youtube, ...)
