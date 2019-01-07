@@ -1,4 +1,4 @@
-The FaceRecognition Task receives a video as input and generates, depending on the Output parameter,
+The FaceRecognition Task receives a video as input and generates, depending on the Output parameter
 * another video (an avi video using h264 as codec without audio) that it is a copy of the input video where all the faces are highlighed with a circle or a rectangle
 * OR an image for each face met inside the input video. All these ingested images could be used to train the deep learned model to identify (so not just recognize) the face inside a video. In this scenario, it is possible to tag all the images ingested and use them in the FaceIdentification Task to identify the faces.
 
