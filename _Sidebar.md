@@ -72,7 +72,7 @@
     </details>
     <details open><summary><b>Recorder</b></summary>
 
-   1. [Live-Recorder](https://github.com/giulianoc/CatraMMS/wiki/Recorder)
+   1. [Live Recorder](https://github.com/giulianoc/CatraMMS/wiki/Recorder)
     </details>
     <details open><summary><b>Communication</b></summary>
 
