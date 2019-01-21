@@ -13,6 +13,10 @@ CatraMMS, Media Management System, is a platform by which it is possible to mana
 
 The **platform is already available in the cloud** and all the URLs, examples and tutorial within the wiki pages refer the MMS cloud.
 
+Here follow a screenshot of the Workflow Editor your can find at the [MMS Web APP](https://mms-gui.catrasoft.cloud)
+
+![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
+
 Media content might be a video, an audio, an image, a playlist.
 
 It is designed to be used as a Service where a User has to register first and then will be able to use all the features of the platform.
