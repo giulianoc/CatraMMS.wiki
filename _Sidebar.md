@@ -52,7 +52,7 @@
     </details>
     <details open><summary><b>Concat, Cut and Extract</b></summary>
 
-   1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concat-Demux)
+   1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concat-Demuxer)
    1. [Cut](https://github.com/giulianoc/CatraMMS/wiki/Cut)
    1. [Extract tracks](https://github.com/giulianoc/CatraMMS/wiki/Extract-tracks)
     </details>
