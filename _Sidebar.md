@@ -77,7 +77,7 @@
     <details open><summary><b>Communication</b></summary>
 
    1. [HTTP Callback](https://github.com/giulianoc/CatraMMS/wiki/HTTP-Callback)
-   1. [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Notification-through-email)
+   1. [Notification through email](https://github.com/giulianoc/CatraMMS/wiki/Email-Notification)
     </details>
     <details open><summary><b>Utilities</b></summary>
 
