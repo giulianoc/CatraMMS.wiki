@@ -86,7 +86,7 @@
     <details open><summary><b>Computer Vision</b></summary>
 
    1. [Face Recognition](https://github.com/giulianoc/CatraMMS/wiki/Face-Recognition)
-   1. [Face Identification](https://github.com/giulianoc/CatraMMS/wiki/FaceIdentification)
+   1. [Face Identification](https://github.com/giulianoc/CatraMMS/wiki/Face-Identification)
     </details>
     <details open><summary><b>Configuration</b></summary>
 
