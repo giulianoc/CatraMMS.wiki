@@ -81,7 +81,7 @@
     </details>
     <details open><summary><b>Utilities</b></summary>
 
-   1. [Change File Format (container)](https://github.com/giulianoc/CatraMMS/wiki/ChangeFileFormat)
+   1. [Change File Format](https://github.com/giulianoc/CatraMMS/wiki/Change-File-Format)
     </details>
     <details open><summary><b>Computer Vision</b></summary>
 
