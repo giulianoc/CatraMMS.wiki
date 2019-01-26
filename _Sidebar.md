@@ -24,6 +24,7 @@
 
    1. [Workflow](https://github.com/giulianoc/CatraMMS/wiki/Workflow)
    1. [Status of an ingestion](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.3-Ingestion-Status)
+   1. [Group Of Tasks](https://github.com/giulianoc/CatraMMS/wiki/GroupOfTasks)
     </details>
     <details open><summary><b>Add-Remove Content</b></summary>
 
