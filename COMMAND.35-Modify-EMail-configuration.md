@@ -1,8 +1,8 @@
 ## Overview
-This command is used to modify a Facebook configuration.
+This command is used to modify a EMail configuration.
 
 ## URI
-/catramms/v1/conf/facebook/:confKey
+/catramms/v1/conf/email/:confKey
 
 ## Method 
 PUT
@@ -41,4 +41,4 @@ Assuming:
 * configurationMetadata.json is a file containing the metadata about the Facebook configuration.
 * confKey: 4, the key of the configuration to be modified
 
-`curl -k -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/facebook/4`
+`curl -k -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/email/4`
