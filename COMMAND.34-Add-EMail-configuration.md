@@ -17,7 +17,7 @@ None
 ## Payload Data
 It is a JSON containing the following fields:
 * Label: a name of this configuration
-* PageToken: a token retrieved from Facebook used to generate the PageToken
+* PageToken: a token retrieved from EMail used to generate the PageToken
 
 ## Success Response
 ### Code

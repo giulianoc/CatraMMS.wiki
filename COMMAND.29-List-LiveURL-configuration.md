@@ -1,8 +1,8 @@
 ## Overview
-This command is used to list all the Facebook configurations.
+This command is used to list all the LiveURL configurations.
 
 ## URI
-/catramms/v1/conf/facebook
+/catramms/v1/conf/liveurl
 
 ## Method 
 GET
@@ -21,7 +21,7 @@ None
 ### Code
 200 OK
 ### Content
-The API returns the list of all the Facebook configuration associated to the current Workspace.
+The API returns the list of all the LiveURL configuration associated to the current Workspace.
 ```javascript
 {
 	"requestParameters" : 
@@ -51,4 +51,4 @@ Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 
-`curl -k -v -X GET -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/facebook`
+`curl -k -v -X GET -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/liveurl`

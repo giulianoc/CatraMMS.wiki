@@ -1,8 +1,8 @@
 ## Overview
-This command is used to modify a Facebook configuration.
+This command is used to modify a LiveURL configuration.
 
 ## URI
-/catramms/v1/conf/facebook/:confKey
+/catramms/v1/conf/liveurl/:confKey
 
 ## Method 
 PUT
@@ -18,7 +18,7 @@ None
 ## Payload Data
 It is a JSON containing the following fields:
 * Label: the new name of this configuration
-* PageToken: the new token retrieved from Facebook used to generate the PageToken
+* PageToken: the new token retrieved from LiveURL used to generate the PageToken
 
 ## Success Response
 ### Code
@@ -38,7 +38,7 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
-* configurationMetadata.json is a file containing the metadata about the Facebook configuration.
+* configurationMetadata.json is a file containing the metadata about the LiveURL configuration.
 * confKey: 4, the key of the configuration to be modified
 
-`curl -k -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/facebook/4`
+`curl -k -v -X PUT -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/liveurl/4`

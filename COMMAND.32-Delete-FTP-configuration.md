@@ -1,8 +1,8 @@
 ## Overview
-This command is used to delete a Facebook configuration.
+This command is used to delete a FTP configuration.
 
 ## URI
-/catramms/v1/conf/facebook/:confKey
+/catramms/v1/conf/ftp/:confKey
 
 ## Method 
 DELETE
@@ -38,4 +38,4 @@ Assuming:
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 * confKey: 4, the key of the configuration to be modified
 
-`curl -k -v -X DELETE -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/facebook/4`
+`curl -k -v -X DELETE -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/ftp/4`
