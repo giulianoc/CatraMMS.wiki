@@ -18,7 +18,11 @@ None
 ## Payload Data
 It is a JSON containing the following fields:
 * Label: the new name of this configuration
-* PageToken: the new token retrieved from FTP used to generate the PageToken
+* Server: 
+* Port: 
+* UserName: 
+* Password: 
+* RemoteDirectory: 
 
 ## Success Response
 ### Code
