@@ -17,7 +17,11 @@ None
 ## Payload Data
 It is a JSON containing the following fields:
 * Label: a name of this configuration
-* PageToken: a token retrieved from FTP used to generate the PageToken
+* Server: 
+* Port: 
+* UserName: 
+* Password: 
+* RemoteDirectory: 
 
 ## Success Response
 ### Code
@@ -37,6 +41,6 @@ See [Common Error Responses](https://github.com/giulianoc/CatraMMS/wiki/A.1-Comm
 Assuming:
 * UserKey: 5
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
-* configurationMetadata.json is a file containing the metadata about the PageToken configuration.
+* configurationMetadata.json is a file containing the metadata about the FTP configuration.
 
 `curl -k -v -X POST -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/ftp`
