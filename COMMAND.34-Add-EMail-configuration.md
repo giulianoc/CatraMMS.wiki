@@ -1,8 +1,8 @@
 ## Overview
-This command is used to create a new Facebook configuration.
+This command is used to create a new EMail configuration.
 
 ## URI
-/catramms/v1/conf/facebook
+/catramms/v1/conf/email
 
 ## Method 
 POST
@@ -39,4 +39,4 @@ Assuming:
 * APIKey: SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP
 * configurationMetadata.json is a file containing the metadata about the PageToken configuration.
 
-`curl -k -v -X POST -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/facebook`
+`curl -k -v -X POST -u 5:SU1.8ZO1O2zVeBMNv9lzZ0whABXSAdjWrR~rpcnI5eaHNO2gysrNdAv8BNoWZB1eLP -d @configurationMetadata.json -H "Content-Type: application/json" https://mms-api.catrasoft.cloud/catramms/v1/conf/email`
