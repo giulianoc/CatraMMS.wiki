@@ -93,4 +93,7 @@
 
    1. [YouTube](https://github.com/giulianoc/CatraMMS/wiki/YouTube)
    1. [Facebook](https://github.com/giulianoc/CatraMMS/wiki/Facebook)
+   1. [Live URL](https://github.com/giulianoc/CatraMMS/wiki/LiveURL)
+   1. [FTP](https://github.com/giulianoc/CatraMMS/wiki/FTP)
+   1. [E-Mail](https://github.com/giulianoc/CatraMMS/wiki/Email)
     </details>
