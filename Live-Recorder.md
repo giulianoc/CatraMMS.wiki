@@ -1,6 +1,6 @@
-The Live-Recorder Task saves the live stream in segment files, Media Items that are ingested into the MMS.
-These Media Items will have the metadata specified by the user but the following three fields:
-* Title, a custom Title is filled
+The Live-Recorder Task saves the live stream in segment files (Media Items) that are ingested into the MMS.
+The below Json format specifies the metadata associated to each Media Items, however, the following metadata are filled by the Task Manager:
+* Title, a custom Title containing the channel name (configuration label), the start and end time
 * utcChunkStartTime, this is a field added into the UserData json and represents the Start UTC time of the Media Item 
 * utcChunkEndTime, this is a field added into the UserData json and represents the End UTC time of the Media Item 
 
