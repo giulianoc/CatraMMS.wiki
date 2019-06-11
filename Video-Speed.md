@@ -1,3 +1,3 @@
 * Speeding up or Slowing down a video. The new generated video is added into the MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
-   * VideoSpeed [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_31_Video_Speed_JSON_Format.txt) (body of the POST)
+   * Video Speed [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_31_Video_Speed_JSON_Format.txt) (body of the POST)
