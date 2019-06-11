@@ -51,10 +51,11 @@
    1. [Information about the encoding profiles saved into MMS](https://github.com/giulianoc/CatraMMS/wiki/Command.11-Retrieve-information-about-the-profiles-saved-into-MMS)
    1. [Predefined MMS Encoding Profiles](https://github.com/giulianoc/CatraMMS/wiki/Predefined-encoding-profiles)
     </details>
-    <details open><summary><b>Concat, Cut and Extract</b></summary>
+    <details open><summary><b>Media activities</b></summary>
 
    1. [Concatenate videos having same codecs](https://github.com/giulianoc/CatraMMS/wiki/Concat-Demuxer)
    1. [Cut](https://github.com/giulianoc/CatraMMS/wiki/Cut)
+   1. [Video speed](https://github.com/giulianoc/CatraMMS/wiki/Video-Speed)
    1. [Extract tracks](https://github.com/giulianoc/CatraMMS/wiki/Extract-Tracks)
     </details>
     <details open><summary><b>Overlay</b></summary>
