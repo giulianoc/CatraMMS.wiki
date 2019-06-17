@@ -6,7 +6,7 @@ CatraMMS, Media Management System, is a platform by which it is possible
 * to build a workflow (i.e.: ingest two videos, concatenate them, cut the resulting video, overlay a logo on it, encode it using different profiles)
 * to add custom metadata associated to each content
 * to manage an array of Encoders, manage the priority of each encoding and manage dedicated Encoders
-* to execute media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, ...)
+* to execute media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, ...)
 * to record live IP streaming
 * to manage delivery of contents through the creation of authorisations, tokens, time to live, max retries, ...
 * to post media on socials (facebook, youtube, ...)
@@ -20,6 +20,8 @@ The **platform is already available in the cloud** and all the URLs, examples an
 Here follows a screenshot of the Workflow Editor you can find at the [MMS Cloud](https://mms-gui.catrasoft.cloud):
 
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
+
+His Web GUI is responsive and it works also on mobile.
 
 Media content might be a video, an audio, an image, a playlist.
 
