@@ -13,6 +13,9 @@ CatraMMS, Media Management System, is a platform by which it is possible
 * to post media on socials (facebook, youtube, ...)
 * to execute computer-vision functionalities (face recognition, face identification, ...)
 * to manage image processing
+* to edit video through user mark in / mark out
+* to edit audio through user mark in / mark out
+* to edit image cropping through user selection
 
 The box on the right describes all the APIs.
 
