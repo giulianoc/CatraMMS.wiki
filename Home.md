@@ -16,9 +16,9 @@ CatraMMS, Media Management System, is a platform by which it is possible
 The box on the right describes all the functionalities and relative API.
 
 The platform is composed by three components:
-* API: it is the component managing all the MMS API (ingest a new Workflow, search into the MMS repository, create a new encoding profile, ...)
-* Engine: it is the orchestrator of the platform, the component caring about the execution of all the workflows and the manager of the Encoders
-* Encoder: it is the component used for the encoding of the media
+* **API**: it is the component managing all the MMS API (ingest a new Workflow, search into the MMS repository, create a new encoding profile, ...)
+* **Engine**: it is the orchestrator of the platform, the component caring about the execution of all the workflows and the manager of the Encoders
+* **Encoder**: it is the component used for the encoding of the media
 
 There is another component, the **MMS WEB APP**. It is a GUI of the MMS platform. It uses just the MMS APIs to interact with the platform. 
 
