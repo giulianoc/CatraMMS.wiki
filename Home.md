@@ -28,7 +28,7 @@ There is another component, the **MMS WEB APP**. It is a GUI of the MMS platform
 
 The platform is **scalable**, it is possible to add any number of the above components. The work is automatically distributed among the running components. Just a sample: we can have two API servers, two Engine servers and ten encoders. It means all the API received by the platform will be distributed among the two API servers, all the management of the execution of the workflows will be automatically distributed among the two Engine servers and all the encodings will be distributed among all the ten encoder servers.
 
-The platform implements **High Availability** and it is extremely **Robust**. In the previous scenario, any stop or shutdown of any component does not create any outage of the platform and no running task is lost.
+The platform implements **High Availability** requirements and it is extremely **Robust**. In the previous scenario, any stop or shutdown of any component does not create any outage of the platform and no running task is lost.
 
 Here follow the Physical Architecture of the CatraMMS:
 
