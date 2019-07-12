@@ -15,13 +15,26 @@ CatraMMS, Media Management System, is a platform by which it is possible
 
 The box on the right describes all the functionalities and relative API.
 
+The platform is composed by three components:
+* API: it is the component managing all the MMS API (ingest a new Workflow, search into the MMS repository, create a new encoding profile, ...)
+* Engine: it is the orchestrator of the platform, the component caring about the execution of all the workflows and the manager of the Encoders
+* Encoder: it is the component used for the encoding of the media
+
+There is another component, the **MMS WEB APP**. It is a GUI of the MMS platform. It uses just the MMS APIs to interact with the platform. 
+
+The platform is **scalable**, it is possible to add any number of the above components. The work is automatically distributed among the running components. Just a sample: we can have two API servers, two Engine servers and ten encoders. It means all the API received by the platform will be distributed among the two API servers, all the management of the execution of the workflows will be automatically distributed among the two Engine servers and all the encodings will be distributed among all the ten encoder servers.
+
+The platform implements **High Availability** and it is extremely **Robust**. In the previous scenario, any stop or shutdown of a component does not create any outage of the platform and no running task is lost.
+
+Here follow the Physical Architecture of the CatraMMS:
+
+![MMS Physical Architecture](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS_Physical_Architecture.png)
+
 The **platform is already available in the cloud** and all the URLs, examples and tutorial within the wiki pages refer the MMS cloud.
 
 Here follows a screenshot of the Workflow Editor you can find at the [MMS Cloud](https://mms-gui.catrasoft.cloud):
 
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
-
-His Web GUI is responsive and it works also on mobile.
 
 Media content might be a video, an audio, an image, a playlist.
 
@@ -33,6 +46,3 @@ Actually CatraMMS is using FFMpeg to encode the contents, ImageMagick and opencv
 CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity toward the platform.
 Even a GUI/APP can be built based on the APIs.
 
-Here follow the Physical Architecture of the CatraMMS:
-
-![MMS Physical Architecture](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS_Physical_Architecture.png)
