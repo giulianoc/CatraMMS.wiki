@@ -6,6 +6,7 @@ CatraMMS, Media Management System, is a platform by which it is possible
 * to manage "WorkSpaces" for the media contents. Every "Workspace" is a repository of media contents. Example 1: a Workspace could contain all the 'News' contents, another all the 'Sport' contents, ... Example 2: a Workspace could contains all the contents of 'User A', another Workspace could contains all the contents of 'User B', ...  
 * to build a workflow (workflow sample: ingest two videos, concatenate them, cut the resulting video, overlay a logo on it, encode it using different profiles, ...)
 * to add custom metadata associated to each content
+* to manage CrossReferences among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
 * to manage an array of Encoders, priority of each encoding and dedicated Encoders for each Workspace
 * to execute media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, ...)
 * to record live IP streaming
