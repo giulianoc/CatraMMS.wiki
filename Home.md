@@ -2,21 +2,22 @@ Welcome to the CatraMMS wiki!
 
 ## Media Management System
 
-CatraMMS, Media Management System, is a platform by which it is possible
-* to manage "WorkSpaces" for the media contents. Every "Workspace" is a repository of media contents. Example 1: a Workspace could contain all the 'News' contents, another all the 'Sport' contents, ... Example 2: a Workspace could contains all the contents of 'User A', another Workspace could contains all the contents of 'User B', ...  
-* to build a workflow (workflow sample: ingest two videos, concatenate them, cut the resulting video, overlay a logo on it, encode it using different profiles, ...)
-* to add custom metadata associated to each content
-* to manage CrossReferences among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
-* to manage an array of Encoders, priority of each encoding and dedicated Encoders for each Workspace
-* to execute media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, ...)
-* to record live IP streaming
-* to manage delivery of contents through the creation of authorizations, tokens, time to live, max retries, ...
-* to post media on socials (facebook, youtube, ...)
-* to execute computer-vision functionalities (face recognition, face identification, ...)
-* to manage image processing
-* to edit video through user mark in / mark out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it. 
-* to edit audio through user mark in / mark out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it.
-* to edit image cropping through user selection. Once a crop is done, in case the crop is not accurate, it is possible easily to tune the cut to improve it.
+Media Management System functionalities
+* manage "WorkSpaces" for the media contents. Every "Workspace" is a repository of media contents. Example 1: a Workspace could contain all the 'News' contents, another all the 'Sport' contents, ... Example 2: a Workspace could contains all the contents of 'User A', another Workspace could contains all the contents of 'User B', ...  
+* manage custom workflows (workflow sample: ingest two videos, concatenate them, cut the resulting video, overlay a logo on it, encode it using different profiles, ...)
+* manage custom metadata associated to each content
+* manage CrossReferences among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
+* manage an array of Encoders, priority of each encoding and dedicated Encoders for each Workspace
+* implement media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, ...)
+* record live IP streaming
+* manage delivery of contents through the creation of authorizations, tokens, time to live, max retries, ...
+* post media on socials (facebook, youtube, ...)
+* implement computer-vision (face recognition, face identification, ...)
+* implement image processing
+* player
+   * edit video through user mark in-out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it. 
+   * edit audio through user mark in-out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it.
+   * edit image cropping through user selection. Once a crop is done, in case the crop is not accurate, it is possible easily to tune the cut to improve it.
 
 The box on the right describes all the APIs.
 
