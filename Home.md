@@ -14,9 +14,9 @@ CatraMMS, Media Management System, is a platform by which it is possible
 * to post media on socials (facebook, youtube, ...)
 * to execute computer-vision functionalities (face recognition, face identification, ...)
 * to manage image processing
-* to edit video through user mark in / mark out. Once a cut is done, in case it is not accurate, this functionality includes the option to tune the cut to improve it. 
-* to edit audio through user mark in / mark out. Once a cut is done, in case it is not accurate, this functionality includes the option to tune the cut to improve it.
-* to edit image cropping through user selection. Once a crop is done, in case it is not accurate, this functionality includes the option to tune the cut to improve it.
+* to edit video through user mark in / mark out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it. 
+* to edit audio through user mark in / mark out. Once a cut is done, in case the cut is not accurate, it is possible easily to tune the cut to improve it.
+* to edit image cropping through user selection. Once a crop is done, in case the crop is not accurate, it is possible easily to tune the cut to improve it.
 
 The box on the right describes all the APIs.
 
