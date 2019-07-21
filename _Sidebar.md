@@ -62,6 +62,7 @@
 
    1. [Overlay an Image on a Video](https://github.com/giulianoc/CatraMMS/wiki/Overlay-Image-on-Video)
    1. [Overlay a Text on a Video](https://github.com/giulianoc/CatraMMS/wiki/Overlay-Text-on-Video)
+   1. [Picture In Picture](https://github.com/giulianoc/CatraMMS/wiki/Picture-In-Picture)
     </details>
     <details open><summary><b>Frame Processing</b></summary>
 
