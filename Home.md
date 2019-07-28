@@ -20,7 +20,7 @@ Media Management System functionalities
    * edit image cropping through user selection. Once a crop is done, in case the crop is not accurate, it is possible easily to tune the cut to improve it.
 * library available (actually only a java version is available)
    * to call easily any MMS API
-   * to help building complex Workflow
+   * to help building by a program any complex Workflow
 
 The box on the right describes all the APIs.
 
