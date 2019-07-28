@@ -22,7 +22,7 @@ Media Management System functionalities
    * to call easily any MMS API
    * to help building by a program any complex Workflow
 
-The box on the right describes all the APIs.
+The box on the right describes all the REST APIs.
 
 The platform is composed by three components:
 * **API**: it is the component managing all the MMS API (ingest a new Workflow, search into the MMS repository, create a new encoding profile, ...)
