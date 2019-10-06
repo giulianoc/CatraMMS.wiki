@@ -5,8 +5,9 @@ The below Json format specifies the metadata associated to each Media Items, how
 * utcChunkEndTime, this is a field added into the UserData json and represents the End UTC time of the Media Item 
 
 The Workflow ingested by the Task Manager to add the generated Chunks will have the following variables:
-* CurrentUtcChunkStartTime, UTC Start Time of the current chunk
-* PreviousUtcChunkStartTime, UTC Start Time of the previous chunk
+* CurrentUtcChunkStartTime, integer, UTC Start Time of the current chunk
+* PreviousUtcChunkStartTime, integer, UTC Start Time of the previous chunk
+* currentUtcChunkStartTime_HHMISS, string, Local Time having the HH:MI:SS format
 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live-Recorder [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_29_Live_Recorder_JSON_Format.txt) (body of the POST)
