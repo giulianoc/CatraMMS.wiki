@@ -35,7 +35,7 @@ The platform is **scalable**, it is possible to add any number of the above comp
 
 The platform implements **High Availability** requirements and it is extremely **Robust**. In the previous scenario, any stop or shutdown of any component does not create any outage of the platform and no running task is lost.
 
-Here follow the Physical Architecture of the CatraMMS:
+Here follow a ![presentation of the MMS](https://github.com/giulianoc/CatraMMS/blob/master/docs/MediaManagementSystem.pptx) and the Physical Architecture of the CatraMMS:
 
 ![MMS Physical Architecture](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMS_Physical_Architecture.png)
 
