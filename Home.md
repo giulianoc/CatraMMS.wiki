@@ -50,7 +50,7 @@ Media content might be a video, an audio, an image, a playlist.
 It is designed to be used as a Service where a User has to register first and then will be able to use all the features of the platform.
 Once a User is registered, a Workspace is created for him and all the created contents will be associated to the Workspace.
 
-Actually CatraMMS is using FFMpeg to encode the contents, ImageMagick and opencv for image processing and computer vision functionalities.
+Currently CatraMMS is using FFMpeg to encode the contents, ImageMagick and opencv for image processing and computer vision functionalities.
 
 CatraMMS provides a detailed **REST APIs** from which it is possible to do any kind of activity toward the platform.
 Even a GUI/APP can be built based on the APIs.
