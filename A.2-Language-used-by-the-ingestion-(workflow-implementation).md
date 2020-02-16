@@ -1,16 +1,25 @@
 ```javascript
 __WORKFLOW__:
-    {      
+    {
         // optional                                                                                                                                                                                                                    
         "Label": "name of the Process/ingestion",                                                                                             
+
+        // optional                                                                                                                                                                                                                    
+        "Description": "description of the Process/ingestion",                                                                                             
 
         // optional, default is Workflow
         "Type": "Workflow",
    
         // any variable defined here can be used (${VarName1}) in any task                                                                                             
-	"Variables": {  
-	    "VarName1": "value 1",
-	    "VarName2": "value 2",
+	"Variables": [
+            {  
+	        "VarName1": "value 1",
+	        "Description": "description 1"
+            },
+            {  
+	        "VarName2": "value 2",
+	        "Description": "description 2"
+            },
 	    ...
 	},
 
