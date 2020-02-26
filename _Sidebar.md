@@ -29,6 +29,10 @@
     <details open><summary><b>Workflow As Library</b></summary>
 
    1. [Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Workflow-As-Library)
+   1. [Add a Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Add-a-Workflow-As-Library)
+   1. [Update a Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Update-a-Workflow-As-Library)
+   1. [Delete a Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Delete-a-Workflow-As-Library)
+   1. [Use a Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Use-a-Workflow-As-Library)
     </details>
     <details open><summary><b>Add-Remove Content</b></summary>
 
