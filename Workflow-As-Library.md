@@ -1,11 +1,11 @@
-A 'Workflow As Library' is a Workflow that is registered into MMS and can be used as it is a Task in another Workflow.
+A 'Workflow As Library' is a Workflow that is registered into MMS and can be used as a Task in another Workflow.
 
 Let's do an example: 
-assume we have a Workflow retrieving a Picture from a video. This workflow is made by several Tasks, a Task looking for a Face into the Video, if it fails (onError), we have a Task getting a Picture at a specified instance (i.e.: 30 seconds since the starting of the Video). Then we have the encoding of the Picture...
+assume we have a Workflow retrieving a Picture from a video. This workflow is composed by several Tasks, a Task looking for a Face into the Video, if it fails, OnError event, there is another Task getting a Picture at a specified instance (i.e.: 30 seconds since the starting of the Video). Then we have the encoding of the Picture...
 Let's call this Workflow 'Picture Of a Video'.
 
-Let's assume we have another Workflow registering a live feed and generating a chunk (video) every 60 seconds.
+Now, let's assume we have another Workflow registering a live feed and generating a chunk (video) every 60 seconds.
 We want to have a picture for every chunk/video generated during the registration.
 
-To achieve this, we will register the 'Picture Of a Video' Workflow as 'Workflow As Library' into the MMS.
+To achieve this, we will register the 'Picture Of a Video' Workflow into the MMS as 'Workflow As Library' .
 Then we use it into the new Workflow as we usually do with a normal Task.
