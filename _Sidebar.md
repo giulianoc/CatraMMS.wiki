@@ -28,7 +28,7 @@
     </details>
     <details open><summary><b>Workflow As Library</b></summary>
 
-   1. [Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/WorkflowAsLibrary)
+   1. [Workflow as Library](https://github.com/giulianoc/CatraMMS/wiki/Workflow-As-Library)
     </details>
     <details open><summary><b>Add-Remove Content</b></summary>
 
