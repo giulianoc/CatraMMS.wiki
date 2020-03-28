@@ -87,6 +87,7 @@
     <details open><summary><b>Recorder</b></summary>
 
    1. [Live Recorder](https://github.com/giulianoc/CatraMMS/wiki/Live-Recorder)
+   1. [Live Cut](https://github.com/giulianoc/CatraMMS/wiki/Live-Cut)
     </details>
     <details open><summary><b>Communication</b></summary>
 
