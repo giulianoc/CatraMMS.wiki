@@ -8,4 +8,4 @@ Now, let's assume we have another Workflow registering a live feed and generatin
 We want to have a picture for every chunk/video generated during the registration.
 
 To achieve this, we will register the 'Best Picture Of a Video' Workflow into the MMS as 'Workflow As Library'.
-Then we use it into the new Workflow as we usually do with a normal Task.
+Then we use it into the new Workflow as we usually do with any normal Task.
