@@ -2,7 +2,7 @@ GroupOfTasks is a special Type used when the Workflow has to execute a list of T
 
 The Tasks could be executed in Parallel or Sequentially setting the 'ExecutionType' parameter.
 
-   * Group Of Tasks [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_0_roupOfTasks_JSON_format.txt) (body of the POST)
+   * Group Of Tasks [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_00_GroupOfTasks_JSON_format.txt) (body of the POST)
 
 * Here follows some examples (body of the POST)
    * simple ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_00_Example_1.txt))
