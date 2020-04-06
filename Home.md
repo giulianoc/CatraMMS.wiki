@@ -10,7 +10,7 @@ Media Management System functionalities
 * manage CrossReferences among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
 * manage an array of Encoders, priority of each encoding and dedicated Encoders for each Workspace
 * implement media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, picture in picture, ...)
-* record live IP streaming
+* record live IP streaming (https://youtu.be/W2f7pYncWF4)
 * implement a proxy for live IP streaming toward CDN or making live streaming available through HLS/DASH requests
 * manage delivery of contents through the creation of authorizations, tokens, time to live, max retries, ...
 * post media on socials (facebook, youtube, ...)
