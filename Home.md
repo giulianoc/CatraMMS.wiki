@@ -25,7 +25,7 @@ Media Management System functionalities
    * to call easily any MMS REST API
    * to help building by a program any complex Workflow
 
-Video describing the MMS platform can be found here: https://www.youtube.com/playlist?list=PLGEL22XaKJSUFgonUaeoG5iPnBonKtP9g
+Videos describing the MMS platform can be found here: https://www.youtube.com/playlist?list=PLGEL22XaKJSUFgonUaeoG5iPnBonKtP9g
 
 The box on the right describes all the REST APIs.
 
