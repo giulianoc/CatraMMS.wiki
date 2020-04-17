@@ -11,7 +11,7 @@ Media Management System functionalities
 * manage an array of Encoders, priority of each encoding and dedicated Encoders for each Workspace
 * implement media functionalities (i.e.: encoding, cut, concatenate, overlay, slideShow, video speed down, picture in picture, ...)
 * ingest VOD and Live YouTube contents
-* record live IP streaming (https://youtu.be/W2f7pYncWF4)
+* record live IP streaming, even from YouTube (https://youtu.be/W2f7pYncWF4)
 * implement a proxy for live IP streaming toward CDN or making live streaming available through HLS/DASH requests
 * manage delivery of contents through the creation of authorizations, tokens, time to live, max retries, ...
 * post media on socials (facebook, youtube, ...)
