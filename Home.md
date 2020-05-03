@@ -51,6 +51,7 @@ Here follows some screenshots of the CatraMMS you can find at the [MMS Cloud](ht
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/MediaItems.png)
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/Player.png)
+![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/ProgramsTimeline.png)
 
 Media content might be a video, an audio, an image, a playlist.
 
