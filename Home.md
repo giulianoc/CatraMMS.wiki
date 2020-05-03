@@ -46,9 +46,11 @@ Here follow a [presentation of the MMS](https://github.com/giulianoc/CatraMMS/bl
 
 The **platform is already available in the cloud** and all the URLs, examples and tutorial within the wiki pages refer the MMS cloud.
 
-Here follows a screenshot of the Workflow Editor you can find at the [MMS Cloud](https://mms-gui.catrasoft.cloud):
+Here follows some screenshots of the CatraMMS you can find at the [MMS Cloud](https://mms-gui.catrasoft.cloud):
 
+![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/MediaItems.png)
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
+![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/Player.png)
 
 Media content might be a video, an audio, an image, a playlist.
 
