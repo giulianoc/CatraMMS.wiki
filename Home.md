@@ -25,6 +25,7 @@ Media Management System functionalities
 * library available (actually only a java version is available)
    * to call easily any MMS REST API
    * to help building by a program any complex Workflow
+* support for ldap integration (if needed)
 
 Videos describing the MMS platform can be found here: https://www.youtube.com/playlist?list=PLGEL22XaKJSUFgonUaeoG5iPnBonKtP9g
 
