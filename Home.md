@@ -66,5 +66,5 @@ CatraMMS provides a detailed **REST APIs** from which it is possible to do any k
 Even a GUI/APP can be built based on the APIs.
 
 Here follows a screenshot of the performance of the MMS deployed by a customer for a service in USA:
-![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMSInUSA-2020-05-24-09-57-34.png)
+![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/MMSInUSA.png)
 
