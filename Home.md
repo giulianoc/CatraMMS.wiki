@@ -1,6 +1,6 @@
 Welcome to the CatraMMS wiki!
 * **https://mms-gui.catrasoft.cloud**: this is a link to the CatraMMS deployed in cloud where it is possible to test any functionality
-* : this is the email address to be used to have any kind of support
+* [mms.technical.support@catrasoft.cloud](mailto:mms.technical.support@catrasoft.cloud): this is the email address to be used to have any kind of support
 
 ## Media Management System
 
