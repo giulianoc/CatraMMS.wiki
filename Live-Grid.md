@@ -1,4 +1,4 @@
-* Live Grid receives a list of live streaming as input and generates one live streaming as output that it is a composition of the input live streaming. The new output live streaming can be delivered using HLS or through a CDN.
+* Live Grid receives a list of live streaming as input and generates one live streaming as output that it is a composition of the input live streaming. The new output live streaming can be delivered using the HLS protocol.
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live Grid [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_37_Live_Grid_JSON_Format.txt) (body of the POST)
 
