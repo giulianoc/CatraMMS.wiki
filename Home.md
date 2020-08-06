@@ -19,7 +19,7 @@ Media Management System functionalities
 * **record live IP streaming**, even from YouTube
 * live Recorder **Virtual VOD**
 * implement a **proxy for live IP streaming** toward CDN or making live streaming available through HLS/DASH requests
-* **Live-Grid** to compose/merge several videos in one video (useful for example for monitoring/surveillance)
+* **Live-Grid (Live-Mosaic)** to compose/merge several videos in one video (useful for example for monitoring/surveillance)
 * manage delivery of contents through the creation of **authorizations**, tokens, time to live, max retries, ...
 * **post media on socials** (facebook, youtube, ...)
 * implement **computer-vision** (face recognition, face identification, ...)
