@@ -48,6 +48,7 @@
    1. [FTP of a Content](https://github.com/giulianoc/CatraMMS/wiki/FTP-Delivery)
    1. [Local copy of a Content](https://github.com/giulianoc/CatraMMS/wiki/Local-Copy)
    1. [Live Proxy](https://github.com/giulianoc/CatraMMS/wiki/Live-Proxy)
+   1. [Awaiting the beginning](https://github.com/giulianoc/CatraMMS/wiki/Awaiting-The-Beginning)
     </details>
     <details open><summary><b>Social Network Delivery</b></summary>
 
