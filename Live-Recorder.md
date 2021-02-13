@@ -8,6 +8,9 @@ The Workflow ingested by the Task Manager to add the generated Chunks will have 
 * CurrentUtcChunkStartTime, integer, UTC Start Time of the current chunk
 * PreviousUtcChunkStartTime, integer, UTC Start Time of the previous chunk
 * currentUtcChunkStartTime_HHMISS, string, Local Time having the HH:MI:SS format
+* DeliveryCode, integer, delivery code of the Live Recorder
+* IngestionJobLabel, string, ingestion job label of the Live Recorder
+
 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live-Recorder [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_29_Live_Recorder_JSON_Format.txt) (body of the POST)
