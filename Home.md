@@ -3,7 +3,7 @@ Welcome to the CatraMMS wiki!
 MMS (Media Management System) is a software platform permitting a centralized management of media contents.
 
 * **https://gui.cloud-mms.com**: this is a link to the CatraMMS deployed in cloud where it is possible to test any functionality
-* [mms.technical.support@catrasoft.cloud](mailto:mms.technical.support@catrasoft.cloud): this is the email address to be used to have any kind of support
+* [technical.support@cloud-mms.com](mailto:technical.support@cloud-mms.com): this is the email address to be used to have any kind of support
 
 ## Media Management System
 
