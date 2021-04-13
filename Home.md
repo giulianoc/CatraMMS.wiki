@@ -56,7 +56,7 @@ Here follow a [presentation of the MMS](https://github.com/giulianoc/CatraMMS/bl
 
 The **platform is already available in the cloud** and all the URLs, examples and tutorial within the wiki pages refer the MMS cloud.
 
-Here follows some screenshots of the CatraMMS you can find at the [MMS Cloud](https://mms-gui.catrasoft.cloud):
+Here follows some screenshots of the CatraMMS you can find at the [MMS Cloud](https://gui.cloud-mms.com):
 
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/MediaItems.png)
 ![WorkflowEditor](https://github.com/giulianoc/CatraMMS/blob/master/docs/WorkflowEditor.png)
