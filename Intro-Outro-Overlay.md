@@ -10,7 +10,7 @@
 * This task will mute (default behavior) the audio of the intro and outro videos during the overlay.
 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
-   * Overlay of Intro and Outro videos on the main video [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_39_Intro_Outro_Overlay_JSON_format.txt) (body of the POST)
+   * Overlay of Intro and Outro videos on the main video [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_39_Intro_Outro_Overlay_JSON_Format.txt) (body of the POST)
 
 * Here follows some examples (body of the POST)
    * simple ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_39_Example_1.txt))
