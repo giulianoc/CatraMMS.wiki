@@ -1,6 +1,6 @@
 * This task creates a video that is the composition of the intro, main and outro videos.
 
-![Intro Outro Overlay](https://github.com/giulianoc/CatraMMS/blob/master/docs/Task_39_Intro_Outro_Overlay.png)
+![Intro Outro Overlay](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_39_Intro_Outro_Overlay.png)
 
 
 * The last part of the intro video is overlayed with the initial part of the main video
