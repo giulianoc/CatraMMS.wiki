@@ -1,4 +1,4 @@
-Welcome to the CatraMMS wiki!
+Welcome to the CatraMMS wiki, a Media Processing & Workflow automation.
 
 MMS (Media Management System) is a software platform permitting a centralized management of media contents.
 
