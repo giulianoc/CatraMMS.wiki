@@ -16,7 +16,7 @@ Media Management System functionalities
 * manage **custom metadata** associated to each content
 * manage **CrossReferences** among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
 * manage an **array of Encoders**, priority of each encoding and dedicated Encoders for each Workspace
-* implement **media functionalities** (i.e.: encoding, cut (FrameAccurate or KeyFrameSeeking), concatenate, overlay, slideShow, video speed down, picture in picture, ...)
+* implement **media functionalities** (i.e.: encoding, cut (KeyFrameSeeking, FrameAccurateWithoutEncoding and FrameAccurateWithEncoding), concatenate, overlay, slideShow, video speed down, picture in picture, ...)
 * multi tracks support in any fuctionalities (LiveRecorder, Concat, Cut, ChangeFileFormat, ...)
 * integrated with Kaltura
 * ingest **VOD and Live YouTube** contents
