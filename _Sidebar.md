@@ -50,7 +50,7 @@
    1. [Live Proxy](https://github.com/giulianoc/CatraMMS/wiki/Live-Proxy)
    1. [VOD Proxy](https://github.com/giulianoc/CatraMMS/wiki/VOD-Proxy)
    1. [Awaiting The Beginning](https://github.com/giulianoc/CatraMMS/wiki/Awaiting-The-Beginning)
-   1. [Check Media](https://github.com/giulianoc/CatraMMS/wiki/Check-Media)
+   1. [Check Streaming](https://github.com/giulianoc/CatraMMS/wiki/Check-Streaming)
     </details>
     <details open><summary><b>Social Network Delivery</b></summary>
 
