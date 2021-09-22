@@ -16,13 +16,14 @@ Media Management System functionalities
 * manage **custom metadata** associated to each content
 * manage **CrossReferences** among the Media Contents (i.e.: ImageOfVideo, ImageOfAudio, FaceOfVideo, CutOfVideo, CutOfAudio, ...)
 * manage an **array of Encoders**, priority of each encoding and dedicated Encoders for each Workspace
-* implement **media functionalities** (i.e.: encoding, cut (KeyFrameSeeking, FrameAccurateWithoutEncoding and FrameAccurateWithEncoding), concatenate, overlay, slideShow, video speed down, picture in picture, ...)
+* implement **media functionalities** (i.e.: encoding, cut (KeyFrameSeeking, FrameAccurateWithoutEncoding and FrameAccurateWithEncoding), concatenate, overlay, slideShow, video speed down, picture in picture, check streaming for monitoring, ...)
 * multi tracks support in any fuctionalities (LiveRecorder, Concat, Cut, ChangeFileFormat, ...)
+* multi bitrate support
 * integrated with Kaltura
 * ingest **VOD and Live YouTube** contents
 * **record live IP streaming**, even from YouTube
 * live Recorder **Virtual VOD**
-* implement a **proxy for live IP streaming** toward CDN or making live streaming available through HLS/DASH requests
+* implement a **proxy for live IP streaming and Media On Demand** toward CDN or making live streaming available through HLS/DASH requests
 * **Live-Grid (Live-Mosaic)** to compose/merge several videos in one video (useful for example for monitoring/surveillance)
 * manage delivery of contents through the creation of **authorizations** by path or by parameter (tokens, time to live, max retries)
 * **post media on socials** (facebook, youtube, ...)
