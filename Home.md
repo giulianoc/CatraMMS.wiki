@@ -6,6 +6,7 @@ MMS (Media Management System) is a software platform permitting a centralized ma
 
 * **https://mms-gui.cloud-mms.com**: this is a link to the CatraMMS deployed in cloud where it is possible to test any functionality
 * [mms.technical.support@cloud-mms.com](mailto:mms.technical.support@cloud-mms.com): this is the email address to be used to have any kind of support
+* [MMS REST API](https://app.swaggerhub.com/apis-docs/giulianoc/MediaManagementService)
 
 ## Media Management System
 
