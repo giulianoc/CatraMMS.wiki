@@ -1,0 +1,8 @@
+* Countdown is a live video created by this task to be delivered waiting for an event.
+It gets a Picture as input and creates a live video showing the picture with a countdown up to the beginning of the event.
+The live video can be delivered to a CDN or through a live HLS format
+   * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
+   * Countdown [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_38_Countdown_JSON_Format.txt) (body of the POST)
+
+* Here follows some examples (body of the POST)
+   * simple ([JSON example](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_38_Example_1.txt))
