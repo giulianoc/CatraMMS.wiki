@@ -25,6 +25,7 @@ Media Management System functionalities
 * **record live IP streaming**, even from YouTube
 * live Recorder **Virtual VOD**
 * implement a **proxy for live IP streaming and Media On Demand** toward CDN or making live streaming available through HLS/DASH requests
+* Certified CDN: CDN77, AWS
 * **Live-Grid (Live-Mosaic)** to compose/merge several videos in one video (useful for example for monitoring/surveillance)
 * manage delivery of contents through the creation of **authorizations** by path or by parameter (tokens, time to live, max retries)
 * **post media on socials** (facebook, youtube, ...)
