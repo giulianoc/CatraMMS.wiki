@@ -73,7 +73,7 @@
    1. [Cut](https://github.com/giulianoc/CatraMMS/wiki/Cut)
    1. [Video speed](https://github.com/giulianoc/CatraMMS/wiki/Video-Speed)
    1. [Extract tracks](https://github.com/giulianoc/CatraMMS/wiki/Extract-Tracks)
-   1. [Add silent audio](https://github.com/giulianoc/CatraMMS/wiki/AddSilendAudio)
+   1. [Add silent audio](https://github.com/giulianoc/CatraMMS/wiki/Add-Silend-Audio)
     </details>
     <details open><summary><b>Overlay</b></summary>
 
