@@ -1,11 +1,6 @@
 The Live-Recorder Task saves the live stream in segment files or chunks (Media Items) that are ingested into the MMS.
 Therefore, the output of the Live-Recorder task are the chunks generated periodically.
 
-<The below Json format specifies the metadata associated to each Media Items, however, the following metadata are filled by the Task Manager:
-* Title, a custom Title containing the channel name (configuration label), the start and end time
-* utcChunkStartTime, this is a field added into the UserData json and represents the Start UTC time of the Media Item 
-* utcChunkEndTime, this is a field added into the UserData json and represents the End UTC time of the Media Item 
-
 The Workflow ingested by the MMS Task Manager to add the generated Chunks                              
 will have the following variables:                                                                     
 * currentUtcChunkStartTime, integer, UTC Start Time of the current chunk                               
@@ -13,6 +8,11 @@ will have the following variables:
 * previousUtcChunkStartTime, integer, UTC Start Time of the previous chunk                             
 * recordingCode, integer, delivery code of the Live Recorder                                           
 * ingestionJobLabel, string, ingestion job label of the Live Recorder                                  
+
+<The below Json format specifies the metadata associated to each Media Items, however, the following metadata are filled by the Task Manager:
+* Title, a custom Title containing the channel name (configuration label), the start and end time
+* utcChunkStartTime, this is a field added into the UserData json and represents the Start UTC time of the Media Item 
+* utcChunkEndTime, this is a field added into the UserData json and represents the End UTC time of the Media Item 
 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live-Recorder [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_29_Live_Recorder_JSON_Format.txt) (body of the POST)
