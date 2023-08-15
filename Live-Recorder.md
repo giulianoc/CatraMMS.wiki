@@ -1,6 +1,7 @@
 The Live-Recorder Task saves the live stream in segment files, therefore this task periodically:
 * generates a segment/chunk (Media Items)
 * ingests the chunk into the MMS
+
 When the Live-Recorder task finishes, the output of this task are all the chunks generated
 
 The Workflow ingested by the MMS Task Manager to add the generated chunks
