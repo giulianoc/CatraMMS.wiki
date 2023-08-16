@@ -3,7 +3,7 @@ The Live-Recorder Task saves the live stream in segment files, therefore this ta
 * ingests the chunk into the MMS
 * an event is generated for each ingested chunk
 
-When the Live-Recorder task finishes, the output of this task are all the chunks generated
+When the Live-Recorder task finishes, the output of this task are all the chunks generated. Since the onSuccess event is used to process each generated segment, the output of this task (all the chunks) can be retrieved connecting a Group-Of-Tasks to it.
 
 The Workflow ingested by the MMS Task Manager to add the generated chunks
 will have the following variables:
