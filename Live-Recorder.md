@@ -5,6 +5,8 @@ The Live-Recorder Task saves the live stream in segment files, therefore this ta
 
 When the Live-Recorder task finishes, the output of this task are all the chunks generated. Since the onSuccess event is used to process each generated segment, the output of this task (all the chunks) can be retrieved connecting a Group-Of-Tasks to it.
 
+![Live Recorder example](https://github.com/giulianoc/CatraMMS/blob/master/docs/Live-Recorder_example.png)
+
 The Workflow ingested by the MMS Task Manager to add the generated chunks
 will have the following variables:
 * currentUtcChunkStartTime, integer, UTC Start Time of the current chunk
