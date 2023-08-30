@@ -1,4 +1,4 @@
-The Live-Recorder Task saves the live stream in segment files, therefore this task periodically:
+The Live-Recorder Task saves the live stream in segment, therefore this task periodically:
 * generates a segment/chunk (Media Items)
 * create a Workflow to ingest the chunk into the MMS
 * an 'onSuccess' event is generated for each ingested chunk
