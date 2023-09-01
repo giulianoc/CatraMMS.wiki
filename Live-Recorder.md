@@ -1,6 +1,6 @@
-The Live-Recorder Task saves the live stream in segments, therefore this task periodically:
-* generates a segment/chunk (Media Items)
-* create a Workflow to ingest the chunk into the MMS
+The Live-Recorder Task saves the live stream in segments/chunks, therefore this task periodically:
+* generates a chunk
+* create a Workflow to ingest the chunk into the MMS (it will be a new Media Item)
 * an 'onSuccess' event is generated for each ingested chunk
 
 When the Live-Recorder task finishes, the output of this task are all the chunks generated. Since the onSuccess event is used to process each generated segment, the output of this task (all the chunks) can be retrieved connecting a Group-Of-Tasks to it.
