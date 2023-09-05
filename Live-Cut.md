@@ -2,6 +2,8 @@ Live-Cut performs a cut on a recording that is still in progress or already fini
 It works on the Chunks of the recording.
 Live-Cut generates a new Workflow to concatenate all the chunks needed and then performs a cut to generate the new Media Item.
 
+![Live Cut](https://github.com/giulianoc/CatraMMS/blob/master/docs/Live-Cut-Example.png)
+
 * Cut a live feed and add the new generated video into the MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live Cut [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_36_Live_Cut_JSON_Format.txt) (body of the POST)
