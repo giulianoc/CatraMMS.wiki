@@ -1,6 +1,6 @@
 Live-Cut performs a cut on a recording that is still in progress or already finished.
 It works on the Chunks of the recording.
-Live-Cut generates a new Workflow to concatenate all the chunks needed and then performs a cut to generate the new Media Item.
+Live-Cut generates a new Workflow to concatenate all the chunks needed for the Live-Cut and then performs a cut to generate the new Media Item.
 
 ![Live Cut](https://github.com/giulianoc/CatraMMS/blob/master/docs/Live-Cut-Example.png)
 
