@@ -1,4 +1,4 @@
-* Concatenate videos having same codecs and add the new generated video into the MMS
+* Concatenate videos having same codecs details and add the new generated video into the MMS
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Concat Demuxer [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_07_Concat_Demuxer_JSON_format.txt) (body of the POST)
 
