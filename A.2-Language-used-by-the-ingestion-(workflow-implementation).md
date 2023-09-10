@@ -1,74 +1,85 @@
 ```javascript
 __WORKFLOW__:
     {
-        // optional                                                                                                                                                                                                                    
-        "Label": "name of the Process/ingestion",                                                                                             
-
-        // optional                                                                                                                                                                                                                    
-        "Description": "description of the Process/ingestion",                                                                                             
-
-        // optional, default is Workflow
-        "Type": "Workflow",
-   
         // any variable defined here can be used (${VarName1}) in any task                                                                                             
-	"Variables": [
+	"variables":
+        [
             {  
-	        "VarName1": "value 1",
-	        "Description": "description 1"
+	        "varName1": "value 1",
+	        "description": "description 1"
             },
             {  
-	        "VarName2": "value 2",
-	        "Description": "description 2"
+	        "varName2": "value 2",
+	        "description": "description 2"
             },
 	    ...
-	},
+	],
 
-        "Task": __TASK__
+        // optional                                                                                                                                                                                                                    
+        "label": "name of the Process/ingestion",                                                                                             
+
+        // optional                                                                                                                                                                                                                    
+        "description": "description of the Process/ingestion",                                                                                             
+
+        // optional, default is Workflow
+        "type": "Workflow",
+   
+        "task": __TASK__
     }
 
 __TASK__:
     {                                                                                                 
-        "Label": "name of the task",    
+        "label": "name of the task",    
              
         // One of the types defined by CatraMMS, i.e.: Add-Content, Encode,
         // Concat-Demux, Cut, EMail-Notification, ...
-        "Type": "...",
+        "type": "...",
 
         // The parameters depend on the Type of Task
-        "Parameters": {
+        "parameters": 
+        {
             .....                                                                             
         },                                                                                                    
-        "OnSuccess": {
-            "Task": __TASK__
+        "onSuccess": 
+        {
+            "task": __TASK__
         },
-        "OnError": {
-            "Task": __TASK__
+        "onError": 
+        {
+            "task": __TASK__
         },
-        "OnComplete": {
-            "Task": __TASK__
+        "onComplete": 
+        {
+            "task": __TASK__
         }                                                                                                   
     }                                                                                                         
 
 // A special 'Type' of a Task is "GroupOfTasks", in this case Task will be:
-"Task": {
-    "Type": "GroupOfTasks",
-    "Parameters": {
+"task": 
+{
+    "type": "GroupOfTasks",
+    "parameters": 
+    {
         // mandatory: parallel or sequential
-        "ExecutionType": "parallel",
+        "executionType": "parallel",
 
-        "Tasks": [
+        "tasks": 
+        [
             __TASK__,
             __TASK__
             ...
         ],                                                                                                         
-        "OnSuccess": {
-            "Task": __TASK__
+        "onSuccess": 
+        {
+            "task": __TASK__
         },                                                                                                   
-        "OnError": {
-            "Task": __TASK__
+        "onError": 
+        {
+            "task": __TASK__
         },                                                                                                   
-        "OnComplete": {
-            "Task": __TASK__
+        "onComplete": 
+        {
+            "task": __TASK__
         }                                                                                                   
     }
 }                                                                                                      
