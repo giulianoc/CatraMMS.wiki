@@ -1,5 +1,5 @@
 ```javascript
-__WORKFLOW__:
+__WORKFLOW__ json object:
     {
         // any variable defined here can be used (${VarName1}) in any task
         // optional                                                                                             
@@ -28,7 +28,7 @@ __WORKFLOW__:
         "task": __TASK__
     }
 
-__TASK__:
+__TASK__ json object:
     {                                                                                                 
         "label": "name of the task",    
              
