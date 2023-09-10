@@ -43,17 +43,17 @@ __TASK__:
         },                                                                                                    
         "onSuccess": 
         {
-            // this task, by default, inherits the inputs of the parent task 
+            // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
         "onError": 
         {
-            // this task, by default, inherits the inputs of the parent task 
+            // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
         "onComplete": 
         {
-            // this task, by default, inherits the inputs of the parent task 
+            // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         }                                                                                                   
     }                                                                                                         
@@ -75,17 +75,17 @@ __TASK__:
         ],                                                                                                         
         "onSuccess": 
         {
-            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
+            // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
         },                                                                                                   
         "onError": 
         {
-            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
+            // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
         },                                                                                                   
         "onComplete": 
         {
-            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
+            // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field
             "task": __TASK__
         }                                                                                                   
     }
