@@ -1,6 +1,6 @@
-MMS provides two options to add a content into the system:
-* [Pull option](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull) where the binary of the content is downloaded by the MMS
-* [Push option](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Push) where the binary of the content is uploaded by the Client through HTTP
+The json language used to define a Workflow is very simple, there are two main objects:
+* the Workflow json object having a reference to the root task
+* the Task json object identifying the task to be done, his parameters and the tasks to be executed in case of success, error and complete events
 
 ```javascript
 __WORKFLOW__ json object:
