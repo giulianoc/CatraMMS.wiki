@@ -17,7 +17,7 @@ __WORKFLOW__:
 	],
 
         // optional                                                                                                                                                                                                                    
-        "label": "name of the Process/ingestion",                                                                                             
+        "label": "name of the Workflow",                                                                                             
 
         // optional                                                                                                                                                                                                                    
         "description": "description of the Process/ingestion",                                                                                             
