@@ -43,14 +43,17 @@ __TASK__:
         },                                                                                                    
         "onSuccess": 
         {
+            // this task, by default, inherits the inputs of the parent task 
             "task": __TASK__
         },
         "onError": 
         {
+            // this task, by default, inherits the inputs of the parent task 
             "task": __TASK__
         },
         "onComplete": 
         {
+            // this task, by default, inherits the inputs of the parent task 
             "task": __TASK__
         }                                                                                                   
     }                                                                                                         
@@ -71,14 +74,17 @@ __TASK__:
         ],                                                                                                         
         "onSuccess": 
         {
+            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
             "task": __TASK__
         },                                                                                                   
         "onError": 
         {
+            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
             "task": __TASK__
         },                                                                                                   
         "onComplete": 
         {
+            // this task, by default, inherits the inputs of all the tasks defined by 'tasks' 
             "task": __TASK__
         }                                                                                                   
     }
