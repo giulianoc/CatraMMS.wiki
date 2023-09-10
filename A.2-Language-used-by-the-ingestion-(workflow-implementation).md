@@ -1,7 +1,8 @@
 ```javascript
 __WORKFLOW__:
     {
-        // any variable defined here can be used (${VarName1}) in any task                                                                                             
+        // any variable defined here can be used (${VarName1}) in any task
+        // optional                                                                                             
 	"variables":
         [
             {  
@@ -60,7 +61,6 @@ __TASK__:
     "type": "GroupOfTasks",
     "parameters": 
     {
-        // mandatory: parallel or sequential
         "executionType": "parallel",
 
         "tasks": 
