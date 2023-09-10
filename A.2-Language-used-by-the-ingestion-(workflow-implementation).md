@@ -1,6 +1,9 @@
 The json language used to define a Workflow is very simple, there are two main objects:
 * the Workflow json object having a reference to the root task
-* the Task json object identifying the task to be done, his parameters and the tasks to be executed in case of success, error and complete events
+* the Task json object identifying the task to be done. The Task contains three main information
+  * the type field identifies the type of the task (concat, cut, ...)
+  * the parameter fields needed to execute the task
+  * the task to be executed in case of success, error and complete events
 
 ```javascript
 __WORKFLOW__ json object:
