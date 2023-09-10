@@ -64,6 +64,7 @@ __TASK__:
     "type": "GroupOfTasks",
     "parameters": 
     {
+        // parallel or sequential
         "executionType": "parallel",
 
         "tasks": 
