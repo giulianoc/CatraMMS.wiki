@@ -12,61 +12,65 @@ The json language used to define a Workflow is very simple, there are two main o
 __WORKFLOW__ json object:
     {
         // any variable defined here can be used (${VarName1}) in any task
-        // optional                                                                                             
+        // optional
 	"variables":
         [
-            {  
+            {
 	        "varName1": "value 1",
 	        "description": "description 1"
             },
-            {  
+            {
 	        "varName2": "value 2",
 	        "description": "description 2"
             },
 	    ...
 	],
 
-        // optional                                                                                                                                                                                                                    
-        "label": "name of the Workflow",                                                                                             
+        // optional
+        "label": "name of the Workflow",
 
-        // optional                                                                                                                                                                                                                    
-        "description": "description of the Process/ingestion",                                                                                             
+        // optional
+        "description": "description of the Process/ingestion",
 
         // optional, default is Workflow
         "type": "Workflow",
-   
+
+        // first task to be executed
         "task": __TASK__
     }
 
 __TASK__ json object:
-    {                                                                                                 
-        "label": "name of the task",    
-             
+    {
+        "label": "name of the task",
+
         // One of the types defined by CatraMMS, i.e.: Add-Content, Encode,
         // Concat-Demux, Cut, EMail-Notification, ...
         "type": "...",
 
-        // The parameters depend on the Type of Task
+        // The parameters used to execute the task, they depend on the Type of Task
         "parameters": 
         {
-            .....                                                                             
-        },                                                                                                    
+            .....
+        },
+        // task executed in case of success
         "onSuccess": 
         {
             // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
+        // task executed in case of error
         "onError": 
         {
             // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
+        // task executed in any case
         "onComplete": 
         {
             // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
-        }                                                                                                   
-    }                                                                                                         
+        }
+    }
 
 // A special 'Type' of a Task is "GroupOfTasks", in this case Task will be:
 "task": 
@@ -82,18 +86,21 @@ __TASK__ json object:
             __TASK__,
             __TASK__
             ...
-        ],                                                                                                         
+        ],
+        // task executed in case of success
         "onSuccess": 
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
-        },                                                                                                   
+        },
+        // task executed in case of error
         "onError": 
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
-        },                                                                                                   
-        "onComplete": 
+        },
+        // task executed in any case
+        "onComplete":
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field
             "task": __TASK__
