@@ -7,6 +7,8 @@ It could also create a live HLS stream whose delivery will be managed by the Cat
 
 The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be a RTMP server.
 
+![Live Proxy example](https://github.com/giulianoc/CatraMMS/blob/master/docs/Live-Proxy-example.png)
+
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live Proxy [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_34_Live_Proxy_JSON_Format.txt) (body of the POST)
 
