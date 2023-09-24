@@ -2,6 +2,7 @@ Live Proxy gets a live feed as input and proxy it to a destination that could be
 * CDN77
 * CDN AWS
 * RTMP server
+
 It could also create a live HLS stream whose delivery will be managed by the CatraMMS.
 
 The Live-Proxy output could manage also more than one output, for example one output could be the CDN and another output could be the RTMP server.
