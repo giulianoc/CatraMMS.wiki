@@ -5,7 +5,7 @@ Live Proxy gets a live feed as input and proxy it to a destination that could be
 
 It could also create a live HLS stream whose delivery will be managed by the CatraMMS.
 
-The Live-Proxy output could manage also more than one output, for example one output could be the CDN and another output could be the RTMP server.
+The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be the RTMP server.
 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Live Proxy [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_34_Live_Proxy_JSON_Format.txt) (body of the POST)
