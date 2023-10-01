@@ -1,5 +1,5 @@
 Live Proxy gets a live feed as input and proxy it to a destination that could be:
-* CDN77
+* CDN 77
 * CDN AWS
 * RTMP server
 
