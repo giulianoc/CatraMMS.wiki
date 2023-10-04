@@ -4,7 +4,7 @@ The json language used to define a Workflow is very simple, there are two main o
   * a list of variables. In case several tasks of the Workflow use the save value, it can be created a variable and the tasks can refer just to this variable
   * a reference to the first task of the Workflow that will be executed
 * the Task json object having the following main information
-  * the type field identifies the activity the task has to be done (concat, cut, ...)
+  * the type field identifies the activity the task has to be done (i.e.: concat, cut, ...)
   * the parameter fields needed to execute the task
   * the task to be executed in case of success, error and complete events
 
