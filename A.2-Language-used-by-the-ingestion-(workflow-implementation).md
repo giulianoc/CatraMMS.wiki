@@ -41,6 +41,7 @@ __WORKFLOW__ json object:
 
 __TASK__ json object:
     {
+        // optional
         "label": "name of the task",
 
         // One of the types defined by CatraMMS, i.e.: Add-Content, Encode,
@@ -53,18 +54,21 @@ __TASK__ json object:
             .....
         },
         // task executed in case of success
+        // optional
         "onSuccess": 
         {
             // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
         // task executed in case of error
+        // optional
         "onError": 
         {
             // this task, by default, receives as input, the output of the parent task 
             "task": __TASK__
         },
         // task executed in any case
+        // optional
         "onComplete": 
         {
             // this task, by default, receives as input, the output of the parent task 
@@ -88,18 +92,21 @@ __TASK__ json object:
             ...
         ],
         // task executed in case of success
+        // optional
         "onSuccess": 
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
         },
         // task executed in case of error
+        // optional
         "onError": 
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field 
             "task": __TASK__
         },
         // task executed in any case
+        // optional
         "onComplete":
         {
             // this task, by default, receives as input, the output of all the tasks defined by the above 'tasks' json field
