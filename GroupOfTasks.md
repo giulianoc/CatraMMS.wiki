@@ -1,5 +1,6 @@
 GroupOfTasks is a special Type used when the Workflow has to execute a list of Tasks.
 The Group-Of-Tasks receives the output of all the executed Tasks.
+The output received by the Group-Of-Tasks follows the order specified into the Workflow.
 
 The Tasks could be executed in Parallel or Sequentially setting the 'ExecutionType' parameter.
 
