@@ -1,4 +1,4 @@
-The Add-Content task allows the upload of a content (file).
+The Add-Content task allows the upload of a content (binary media file).
 
 This task provides two options to add a content into the system:
 * [Pull option](https://github.com/giulianoc/CatraMMS/wiki/Add-a-new-content-Pull) where the binary of the content is downloaded by the MMS by a URL
