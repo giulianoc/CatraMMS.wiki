@@ -5,11 +5,16 @@ Live Proxy gets a live feed as input and proxy it to a destination that could be
 
 It could also create a live HLS stream whose delivery will be managed by the CatraMMS.
 
-The output stream could be also changed adding a processing, like for example:
+The output stream could be also changed adding a processing or a filter like:
 * an encoding
-* a text overlay
 * a change of the audio volume
-* ...
+* a black detect. In this case this task emit an onError event every time black is detected.
+* a black frame. In this case this task emit an onError event every time black is detected.
+* a crop
+* a draw box
+* a freeze detect. In this case this task emit an onError event every time black is detected.
+* a silent detect. In this case this task emit an onError event every time black is detected.
+* a text overlay
 
 The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be a RTMP server.
 
