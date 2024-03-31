@@ -1,4 +1,4 @@
-* VOD Proxy gets as input one or more VODs. VOD Proxy supports all the output functionalities described into the [https://github.com/giulianoc/CatraMMS/wiki/Live-Proxy](Live-Proxy) task.
+* VOD Proxy gets as input one or more VODs. VOD Proxy supports all the output functionalities described into the [Live-Proxy](https://github.com/giulianoc/CatraMMS/wiki/Live-Proxy) task.
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * VOD Proxy [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_40_VOD_Proxy_JSON_Format.txt) (body of the POST)
 
