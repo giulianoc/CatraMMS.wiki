@@ -9,11 +9,11 @@ The output stream could be also changed adding a processing or a filter like:
 * an encoding
 * a change of the audio volume
 * a black detect. In this case this task emit an onError event every time black is detected.
-* a black frame. In this case this task emit an onError event every time black is detected.
+* a black frame. In this case this task emit an onError event every time a black frame is detected.
 * a crop
 * a draw box
-* a freeze detect. In this case this task emit an onError event every time black is detected.
-* a silent detect. In this case this task emit an onError event every time black is detected.
+* a freeze detect. In this case this task emit an onError event every time a freeze is detected.
+* a silent detect. In this case this task emit an onError event every time a silent is detected.
 * a text overlay
 
 The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be a RTMP server.
