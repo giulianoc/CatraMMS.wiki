@@ -1,4 +1,4 @@
-* VOD Proxy gets as input one or more VODs and proxy it to a CDN or create a live HLS format for client requests
+* VOD Proxy gets as input one or more VODs. VOD Proxy supports all the output functionalities described into the Live-Proxy task.
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * VOD Proxy [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_40_VOD_Proxy_JSON_Format.txt) (body of the POST)
 
