@@ -16,7 +16,7 @@ The output stream could be also changed adding a processing or a filter like:
 * a silent detect. Every time a silent is detected (*)
 * a text overlay
 
-(*) this task emits an onError event and creates a new Workflow with the Task connected to the onError event.
+(*) this task emits an onError event and creates a new Workflow with the Tasks connected to the onError event.
 
 The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be a RTMP server.
 
