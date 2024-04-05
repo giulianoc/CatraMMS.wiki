@@ -12,9 +12,10 @@ The output stream could be also changed adding a processing or a filter like:
 * a black frame. In this case this task emits an onError event every time a black frame is detected and creates a new Workflow with the Task connected to the onError event.
 * a crop
 * a draw box
-* a freeze detect. In this case this task emits an onError event every time a freeze is detected and creates a new Workflow with the Task connected to the onError event.
-* a silent detect. In this case this task emits an onError event every time a silent is detected and creates a new Workflow with the Task connected to the onError event.
+* a freeze detect. Every time a freeze is detected (*).
+* a silent detect. Every time a silent is detected (*).
 * a text overlay
+(*) this task emits an onError event and creates a new Workflow with the Task connected to the onError event.
 
 The Live-Proxy could manage also more than one output, for example one output could be a CDN and another output could be a RTMP server.
 
