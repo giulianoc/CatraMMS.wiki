@@ -8,12 +8,12 @@ It could also create a live HLS stream whose delivery will be managed by the Cat
 The output stream could be also changed adding a processing or a filter like:
 * an encoding
 * a change of the audio volume
-* a black detect. In this case this task emits an onError event every time black is detected and creates a new Workflow with the Task connected to the onError event.
-* a black frame. In this case this task emits an onError event every time a black frame is detected and creates a new Workflow with the Task connected to the onError event.
+* a black detect. Every time black is detected (*)
+* a black frame. Every time a black frame is detected (*)
 * a crop
 * a draw box
-* a freeze detect. Every time a freeze is detected (*).
-* a silent detect. Every time a silent is detected (*).
+* a freeze detect. Every time a freeze is detected (*)
+* a silent detect. Every time a silent is detected (*)
 * a text overlay
 
 (*) this task emits an onError event and creates a new Workflow with the Task connected to the onError event.
