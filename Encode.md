@@ -2,7 +2,8 @@ Encode a video, audio or image.
 
 It is possible to specify a single encoding profile or a set of profiles, in this last case several encodings will be executed and several media files will be generated.
 
-* 
+The encoding will be done by an Encoder selected among the default pool associated to the Workspace or it is possible to specify the pool of Encoders to be used.
+
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Encode [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_12_Encode_JSON_format.txt) (body of the POST)
 
