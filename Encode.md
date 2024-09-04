@@ -1,6 +1,6 @@
 Encode a video, audio or image.
 
-By the 'Encoding profile type' parameter, it is possible to select a single encoding profile or a set of profiles
+It is possible to specify a single encoding profile or a set of profiles, in this last case several encodings will be executed and several media files will be generated.
 
 * 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
