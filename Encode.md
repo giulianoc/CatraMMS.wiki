@@ -1,4 +1,7 @@
-* Encode a video, audio or image. By the 'Encoding profile type' parameter, tt is possible to select a single encoding profile or a set of profiles
+Encode a video, audio or image.
+By the 'Encoding profile type' parameter, it is possible to select a single encoding profile or a set of profiles
+
+* 
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Encode [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_12_Encode_JSON_format.txt) (body of the POST)
 
