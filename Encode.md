@@ -4,6 +4,12 @@ It is possible to specify a single encoding profile or a set of profiles, in thi
 
 The encoding will be done by an Encoder selected among the default pool associated to the Workspace or it is possible to specify the pool of Encoders to be used.
 
+It is also possible to specify a filter to be applied during the encoding. Example of filters are:
+* overlay text
+* draw box
+* crop
+* ...
+
    * [command details](https://github.com/giulianoc/CatraMMS/wiki/COMMAND.6-Ingestion-a-new-Command) (HTTP POST)
    * Encode [**JSON format**](https://github.com/giulianoc/CatraMMS/blob/master/docs/TASK_12_Encode_JSON_format.txt) (body of the POST)
 
