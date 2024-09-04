@@ -1,4 +1,5 @@
 Encode a video, audio or image.
+
 By the 'Encoding profile type' parameter, it is possible to select a single encoding profile or a set of profiles
 
 * 
