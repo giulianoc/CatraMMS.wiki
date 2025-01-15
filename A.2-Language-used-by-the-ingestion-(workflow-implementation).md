@@ -35,6 +35,9 @@ __WORKFLOW__ json object:
         // optional, default is Workflow
         "type": "Workflow",
 
+        // optional, default is false (MMSGUI just does not show it by default)
+        "hidden": false,
+
         // first task to be executed
         "task": __TASK__
     }
